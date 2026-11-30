@@ -1,12 +1,12 @@
 {
   "summary": "Collection in progress",
   "state": "running",
-  "message": "Weibo: fetching 数码王小机, page 2.",
+  "message": "Weibo: reading full text for a new post from 智慧芯片案内人.",
   "stage": "weibo_discovery",
-  "updated_at": "2026-11-30T06:19:49Z",
+  "updated_at": "2026-11-30T06:20:20Z",
   "started_at": "2026-11-30T06:10:00Z",
   "counts": {
-    "weibo_candidates": 33
+    "weibo_candidates": 42
   },
   "stored_totals": {
     "stories": 4855,
@@ -21,18 +21,6 @@
     "Editorial exclusions": 1689
   },
   "events": [
-    {
-      "at": "2026-11-30T06:11:01Z",
-      "message": "Weibo: fetching 智慧芯片案内人, page 1."
-    },
-    {
-      "at": "2026-11-30T06:11:27Z",
-      "message": "Weibo: fetching 智慧芯片案内人, page 2."
-    },
-    {
-      "at": "2026-11-30T06:12:57Z",
-      "message": "Weibo: fetch failed for 智慧芯片案内人 (ReadTimeout)."
-    },
     {
       "at": "2026-11-30T06:12:57Z",
       "message": "Weibo: 智慧芯片案内人 — 10 posts in collection window, 10 new."
@@ -100,6 +88,18 @@
     {
       "at": "2026-11-30T06:18:46Z",
       "message": "Weibo: fetching 数码王小机, page 2."
+    },
+    {
+      "at": "2026-11-30T06:20:17Z",
+      "message": "Weibo: fetch failed for 数码王小机 (ReadTimeout)."
+    },
+    {
+      "at": "2026-11-30T06:20:17Z",
+      "message": "Weibo: 数码王小机 — 9 posts in collection window, 9 new."
+    },
+    {
+      "at": "2026-11-30T06:20:17Z",
+      "message": "Weibo: reading full text for a new post from 智慧芯片案内人."
     }
   ]
 }
