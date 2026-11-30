@@ -32917,6 +32917,61 @@
           "at": "2026-11-30T06:23:13Z",
           "stage": "fetch",
           "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-11-30T06:23:38Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 1830 bytes, 24.7s."
+        },
+        {
+          "at": "2026-11-30T06:23:38Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: reading full text for a new post from 数码王小机."
+        },
+        {
+          "at": "2026-11-30T06:23:38Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-11-30T06:23:52Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 1653 bytes, 13.6s."
+        },
+        {
+          "at": "2026-11-30T06:23:52Z",
+          "stage": "x_discovery",
+          "message": "Twitter API: fetching @jukan05 in the requested window."
+        },
+        {
+          "at": "2026-11-30T06:23:52Z",
+          "stage": "x_discovery",
+          "message": "Twitter API: @jukan05 returned 46 posts."
+        },
+        {
+          "at": "2026-11-30T06:23:52Z",
+          "stage": "x_discovery",
+          "message": "Twitter API: fetching @zephyr_z9 in the requested window."
+        },
+        {
+          "at": "2026-11-30T06:23:52Z",
+          "stage": "x_discovery",
+          "message": "Twitter API: @zephyr_z9 returned 8 posts."
+        },
+        {
+          "at": "2026-11-30T06:23:52Z",
+          "stage": "x_discovery",
+          "message": "Twitter API: fetching @dnystedt in the requested window."
+        },
+        {
+          "at": "2026-11-30T06:23:53Z",
+          "stage": "x_discovery",
+          "message": "Twitter API: @dnystedt returned 17 posts."
+        },
+        {
+          "at": "2026-11-30T06:23:53Z",
+          "stage": "x_discovery",
+          "message": "Twitter API: fetching @pequityresearch in the requested window."
         }
       ],
       "usage": [
@@ -33073,10 +33128,24 @@
           "requests": 1,
           "cost_usd": null,
           "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
         }
       ],
-      "updated_at": "2026-11-30T06:23:13Z",
-      "stage": "weibo_discovery"
+      "updated_at": "2026-11-30T06:23:53Z",
+      "stage": "x_discovery"
     }
   ]
 }
