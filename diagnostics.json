@@ -28510,10 +28510,695 @@
           "at": "2026-12-01T05:30:01Z",
           "stage": "fetch",
           "message": "www.ctee.com.tw: fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:04Z",
+          "stage": "fetch",
+          "message": "www.ctee.com.tw: HTTP 200, 85574 bytes, 3.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:04Z",
+          "stage": "web_discovery",
+          "message": "CTEE: 5 candidates (ok)."
+        },
+        {
+          "at": "2026-12-01T05:30:04Z",
+          "stage": "web_discovery",
+          "message": "Reading TheLec."
+        },
+        {
+          "at": "2026-12-01T05:30:05Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:06Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 119894 bytes, 1.6s."
+        },
+        {
+          "at": "2026-12-01T05:30:07Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:07Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 130070 bytes, 0.6s."
+        },
+        {
+          "at": "2026-12-01T05:30:08Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:09Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 125079 bytes, 0.6s."
+        },
+        {
+          "at": "2026-12-01T05:30:09Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:09Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 124606 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:10Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:10Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 125429 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:10Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:11Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 124824 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:11Z",
+          "stage": "web_discovery",
+          "message": "TheLec: 19 candidates (ok)."
+        },
+        {
+          "at": "2026-12-01T05:30:11Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: TheLec"
+        },
+        {
+          "at": "2026-12-01T05:30:11Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:12Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 129065 bytes, 0.6s."
+        },
+        {
+          "at": "2026-12-01T05:30:12Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: TheLec"
+        },
+        {
+          "at": "2026-12-01T05:30:12Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:12Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 124291 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:12Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: TheLec"
+        },
+        {
+          "at": "2026-12-01T05:30:13Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:13Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 126184 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:13Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: TheLec"
+        },
+        {
+          "at": "2026-12-01T05:30:13Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:14Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 127133 bytes, 0.6s."
+        },
+        {
+          "at": "2026-12-01T05:30:14Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: TheLec"
+        },
+        {
+          "at": "2026-12-01T05:30:14Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:14Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 124017 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:14Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: TheLec"
+        },
+        {
+          "at": "2026-12-01T05:30:15Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:15Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 127263 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:15Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: TheLec"
+        },
+        {
+          "at": "2026-12-01T05:30:15Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:15Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 124847 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:15Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: TheLec"
+        },
+        {
+          "at": "2026-12-01T05:30:15Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:16Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 127216 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:16Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: TheLec"
+        },
+        {
+          "at": "2026-12-01T05:30:16Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:16Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 129561 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:16Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: TheLec"
+        },
+        {
+          "at": "2026-12-01T05:30:16Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:17Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 125023 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:17Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: TheLec"
+        },
+        {
+          "at": "2026-12-01T05:30:17Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:17Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 123344 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:17Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: TheLec"
+        },
+        {
+          "at": "2026-12-01T05:30:17Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:17Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 128800 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:17Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: TheLec"
+        },
+        {
+          "at": "2026-12-01T05:30:17Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:18Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 129555 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:18Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: TheLec"
+        },
+        {
+          "at": "2026-12-01T05:30:18Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:18Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 124872 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:18Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: TheLec"
+        },
+        {
+          "at": "2026-12-01T05:30:19Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:19Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 127221 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:19Z",
+          "stage": "web_discovery",
+          "message": "Reading Tom’s Hardware."
+        },
+        {
+          "at": "2026-12-01T05:30:19Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:19Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 1561439 bytes, 0.2s."
+        },
+        {
+          "at": "2026-12-01T05:30:20Z",
+          "stage": "web_discovery",
+          "message": "Tom’s Hardware: 10 candidates (partial)."
+        },
+        {
+          "at": "2026-12-01T05:30:20Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-01T05:30:20Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:20Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 2859904 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:21Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-01T05:30:21Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:21Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 2166982 bytes, 0.2s."
+        },
+        {
+          "at": "2026-12-01T05:30:22Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-01T05:30:22Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:22Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 2056617 bytes, 0.2s."
+        },
+        {
+          "at": "2026-12-01T05:30:22Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-01T05:30:22Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:23Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 6151486 bytes, 1.1s."
+        },
+        {
+          "at": "2026-12-01T05:30:26Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-01T05:30:26Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:26Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 2076206 bytes, 0.2s."
+        },
+        {
+          "at": "2026-12-01T05:30:26Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-01T05:30:26Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:26Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 2077534 bytes, 0.2s."
+        },
+        {
+          "at": "2026-12-01T05:30:27Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-01T05:30:27Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:27Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 1923551 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:30:28Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-01T05:30:28Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:28Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 1945296 bytes, 0.1s."
+        },
+        {
+          "at": "2026-12-01T05:30:28Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-01T05:30:28Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:29Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 1919560 bytes, 0.1s."
+        },
+        {
+          "at": "2026-12-01T05:30:29Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-01T05:30:29Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:30:29Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 1926966 bytes, 0.2s."
+        },
+        {
+          "at": "2026-12-01T05:30:29Z",
+          "stage": "web_discovery",
+          "message": "Reading Ijiwei."
+        },
+        {
+          "at": "2026-12-01T05:30:30Z",
+          "stage": "fetch",
+          "message": "ijiwei.com: direct fetch started."
         }
       ],
-      "usage": [],
-      "updated_at": "2026-12-01T05:30:01Z",
+      "usage": [
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        }
+      ],
+      "updated_at": "2026-12-01T05:30:30Z",
       "stage": "web_discovery"
     }
   ]
