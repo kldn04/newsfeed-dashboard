@@ -32708,6 +32708,21 @@
           "at": "2026-12-01T06:18:29Z",
           "stage": "fetch",
           "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-01T06:18:47Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 90359 bytes, 17.5s."
+        },
+        {
+          "at": "2026-12-01T06:18:47Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetching 数码王小机, page 2."
+        },
+        {
+          "at": "2026-12-01T06:18:47Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
         }
       ],
       "usage": [
@@ -32787,9 +32802,16 @@
           "requests": 1,
           "cost_usd": null,
           "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
         }
       ],
-      "updated_at": "2026-12-01T06:18:29Z",
+      "updated_at": "2026-12-01T06:18:47Z",
       "stage": "weibo_discovery"
     }
   ]
