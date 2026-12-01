@@ -1,9 +1,9 @@
 {
-  "summary": "Twitter & Weibo ready · Web collection in progress",
-  "state": "running",
-  "message": "OpenAI background job accepted; tracking its saved job ID.",
-  "stage": "summarising",
-  "updated_at": "2026-12-01T06:59:38Z",
+  "summary": "Twitter & Weibo ready · Web needs attention",
+  "state": "failed",
+  "message": "Web collection stopped (RuntimeError); saved progress retained.",
+  "stage": "failed",
+  "updated_at": "2026-12-01T06:59:48Z",
   "started_at": "2026-12-01T05:30:01Z",
   "counts": {
     "openai_calls": 1,
@@ -24,10 +24,6 @@
     "Editorial exclusions": 1774
   },
   "events": [
-    {
-      "at": "2026-12-01T05:34:54Z",
-      "message": "EET China: 9 candidates (ok)."
-    },
     {
       "at": "2026-12-01T05:34:55Z",
       "message": "Reading IDC."
@@ -103,6 +99,10 @@
     {
       "at": "2026-12-01T06:29:42Z",
       "message": "OpenAI background job accepted; tracking its saved job ID."
+    },
+    {
+      "at": "2026-12-01T06:59:48Z",
+      "message": "Web collection stopped (RuntimeError); saved progress retained."
     }
   ]
 }
