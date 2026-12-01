@@ -29290,6 +29290,146 @@
           "at": "2026-12-01T05:33:06Z",
           "stage": "fetch",
           "message": "www.trendforce.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:33:06Z",
+          "stage": "fetch",
+          "message": "www.trendforce.com: direct HTTP 200, 71411 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:33:06Z",
+          "stage": "fetch",
+          "message": "www.trendforce.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:33:06Z",
+          "stage": "fetch",
+          "message": "www.trendforce.com: direct HTTP 200, 70139 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-01T05:33:07Z",
+          "stage": "web_discovery",
+          "message": "TrendForce: 4 candidates (ok)."
+        },
+        {
+          "at": "2026-12-01T05:33:07Z",
+          "stage": "web_discovery",
+          "message": "Reading ZDNet Korea."
+        },
+        {
+          "at": "2026-12-01T05:33:07Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:33:10Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 71899 bytes, 2.5s."
+        },
+        {
+          "at": "2026-12-01T05:33:10Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:33:13Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 75312 bytes, 2.6s."
+        },
+        {
+          "at": "2026-12-01T05:33:13Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:33:15Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 71715 bytes, 2.6s."
+        },
+        {
+          "at": "2026-12-01T05:33:16Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:33:18Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 72361 bytes, 2.3s."
+        },
+        {
+          "at": "2026-12-01T05:33:18Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:33:20Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 76445 bytes, 2.0s."
+        },
+        {
+          "at": "2026-12-01T05:33:21Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:33:23Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 75983 bytes, 2.3s."
+        },
+        {
+          "at": "2026-12-01T05:33:23Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:33:26Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 73659 bytes, 2.3s."
+        },
+        {
+          "at": "2026-12-01T05:33:26Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:33:28Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 74945 bytes, 2.0s."
+        },
+        {
+          "at": "2026-12-01T05:33:28Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:33:30Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 75910 bytes, 2.0s."
+        },
+        {
+          "at": "2026-12-01T05:33:30Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:33:33Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 68344 bytes, 2.3s."
+        },
+        {
+          "at": "2026-12-01T05:33:33Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-01T05:33:35Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 72021 bytes, 2.0s."
+        },
+        {
+          "at": "2026-12-01T05:33:35Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
         }
       ],
       "usage": [
@@ -29650,9 +29790,87 @@
           "component": "Fetch",
           "requests": 1,
           "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
         }
       ],
-      "updated_at": "2026-12-01T05:33:06Z",
+      "updated_at": "2026-12-01T05:33:35Z",
       "stage": "web_discovery"
     }
   ]
