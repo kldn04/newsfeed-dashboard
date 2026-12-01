@@ -33093,6 +33093,56 @@
           "at": "2026-12-01T06:24:56Z",
           "stage": "summarising",
           "message": "OpenAI background job accepted; tracking its saved job ID."
+        },
+        {
+          "at": "2026-12-01T06:26:20Z",
+          "stage": "usage",
+          "message": "Weibo OpenAI response received."
+        },
+        {
+          "at": "2026-12-01T06:26:20Z",
+          "stage": "validation",
+          "message": "OpenAI batch received; applying local format and link checks."
+        },
+        {
+          "at": "2026-12-01T06:26:20Z",
+          "stage": "validation",
+          "message": "Repairing 4 rejected stories in one targeted Halcyon call; valid results retained."
+        },
+        {
+          "at": "2026-12-01T06:26:20Z",
+          "stage": "summarising",
+          "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates."
+        },
+        {
+          "at": "2026-12-01T06:26:21Z",
+          "stage": "summarising",
+          "message": "OpenAI background job accepted; tracking its saved job ID."
+        },
+        {
+          "at": "2026-12-01T06:26:42Z",
+          "stage": "usage",
+          "message": "Editorial repair OpenAI response received."
+        },
+        {
+          "at": "2026-12-01T06:26:42Z",
+          "stage": "validation",
+          "message": "OpenAI batch received; applying local format and link checks."
+        },
+        {
+          "at": "2026-12-01T06:26:42Z",
+          "stage": "validation",
+          "message": "Batch complete: 17 stories ready."
+        },
+        {
+          "at": "2026-12-01T06:26:42Z",
+          "stage": "summarising",
+          "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates."
+        },
+        {
+          "at": "2026-12-01T06:26:44Z",
+          "stage": "summarising",
+          "message": "OpenAI background job accepted; tracking its saved job ID."
         }
       ],
       "usage": [
@@ -33292,9 +33342,33 @@
           "post_resources": 93,
           "cost_usd": 0.465,
           "cost_basis": "Upper estimate at $0.005 per unique post resource, including references. Profile reads and billing adjustments not included."
+        },
+        {
+          "provider": "OpenAI",
+          "component": "Weibo",
+          "model": "gpt-6-luna",
+          "input_tokens": 20346,
+          "output_tokens": 12077,
+          "reasoning_tokens": 9000,
+          "cached_tokens": 0,
+          "cache_write_tokens": 20343,
+          "cost_usd": 0.008581674999999999,
+          "cost_basis": "Estimated USD; gpt-6-luna input $0.1/M, cached $0.01/M, cache write $0.125/M, output $0.5/M. Reasoning included in output."
+        },
+        {
+          "provider": "OpenAI",
+          "component": "Editorial repair",
+          "model": "gpt-6-luna",
+          "input_tokens": 2882,
+          "output_tokens": 1568,
+          "reasoning_tokens": 885,
+          "cached_tokens": 0,
+          "cache_write_tokens": 2879,
+          "cost_usd": 0.0011441749999999999,
+          "cost_basis": "Estimated USD; gpt-6-luna input $0.1/M, cached $0.01/M, cache write $0.125/M, output $0.5/M. Reasoning included in output."
         }
       ],
-      "updated_at": "2026-12-01T06:24:56Z",
+      "updated_at": "2026-12-01T06:26:44Z",
       "stage": "summarising"
     }
   ]
