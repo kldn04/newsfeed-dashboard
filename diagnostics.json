@@ -30782,6 +30782,11 @@
           "at": "2026-12-01T06:29:42Z",
           "stage": "summarising",
           "message": "OpenAI background job accepted; tracking its saved job ID."
+        },
+        {
+          "at": "2026-12-01T06:59:48Z",
+          "stage": "failed",
+          "message": "Web collection stopped (RuntimeError); saved progress retained."
         }
       ],
       "usage": [
@@ -32477,8 +32482,8 @@
           "cost_usd": 0
         }
       ],
-      "updated_at": "2026-12-01T06:29:42Z",
-      "stage": "summarising"
+      "updated_at": "2026-12-01T06:59:48Z",
+      "stage": "failed"
     },
     {
       "started_at": "2026-12-01T06:10:00Z",
