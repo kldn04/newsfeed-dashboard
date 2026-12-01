@@ -32898,6 +32898,21 @@
           "at": "2026-12-01T06:23:36Z",
           "stage": "fetch",
           "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-01T06:23:52Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 2013 bytes, 16.3s."
+        },
+        {
+          "at": "2026-12-01T06:23:52Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: reading full text for a new post from 数码王小机."
+        },
+        {
+          "at": "2026-12-01T06:23:53Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
         }
       ],
       "usage": [
@@ -33061,9 +33076,16 @@
           "requests": 1,
           "cost_usd": null,
           "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
         }
       ],
-      "updated_at": "2026-12-01T06:23:36Z",
+      "updated_at": "2026-12-01T06:23:53Z",
       "stage": "weibo_discovery"
     }
   ]
