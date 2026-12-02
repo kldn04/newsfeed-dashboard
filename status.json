@@ -1,15 +1,19 @@
 {
   "summary": "Collection in progress",
   "state": "running",
-  "message": "Twitter API: @qq_timmy returned 6 posts.",
-  "stage": "x_discovery",
-  "updated_at": "2026-12-02T06:20:45Z",
+  "message": "OpenAI background job accepted; tracking its saved job ID.",
+  "stage": "summarising",
+  "updated_at": "2026-12-02T06:21:15Z",
   "started_at": "2026-12-02T06:10:01Z",
   "counts": {
     "weibo_candidates": 35,
     "x_candidates": 64,
     "twitter_api_requests": 13,
-    "twitter_posts_fetched": 104
+    "twitter_posts_fetched": 104,
+    "openai_calls": 1,
+    "input_tokens_estimated": 16232,
+    "input_text_shortened": false,
+    "openai_generation_attempts": 1
   },
   "stored_totals": {
     "stories": 5061,
@@ -24,14 +28,6 @@
     "Editorial exclusions": 1774
   },
   "events": [
-    {
-      "at": "2026-12-02T06:20:41Z",
-      "message": "Twitter API: fetching @pequityresearch in the requested window."
-    },
-    {
-      "at": "2026-12-02T06:20:41Z",
-      "message": "Twitter API: @pequityresearch returned 17 posts."
-    },
     {
       "at": "2026-12-02T06:20:41Z",
       "message": "Twitter API: fetching @intelfabs in the requested window."
@@ -103,6 +99,14 @@
     {
       "at": "2026-12-02T06:20:43Z",
       "message": "Twitter API: @qq_timmy returned 6 posts."
+    },
+    {
+      "at": "2026-12-02T06:20:46Z",
+      "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates."
+    },
+    {
+      "at": "2026-12-02T06:20:48Z",
+      "message": "OpenAI background job accepted; tracking its saved job ID."
     }
   ]
 }
