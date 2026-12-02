@@ -3,7 +3,7 @@
   "state": "running",
   "message": "OpenAI background job accepted; tracking its saved job ID.",
   "stage": "summarising",
-  "updated_at": "2026-12-02T06:22:16Z",
+  "updated_at": "2026-12-02T06:22:46Z",
   "started_at": "2026-12-02T06:10:01Z",
   "counts": {
     "weibo_candidates": 35,
@@ -11,14 +11,19 @@
     "twitter_api_requests": 13,
     "twitter_posts_fetched": 104,
     "openai_calls": 1,
-    "input_tokens_estimated": 16232,
+    "input_tokens_estimated": 33033,
     "input_text_shortened": false,
-    "openai_generation_attempts": 1
+    "openai_generation_attempts": 1,
+    "openai_tokens": 29922,
+    "openai_input_tokens": 15703,
+    "openai_output_tokens": 14219,
+    "eligible": 13,
+    "held": 0
   },
   "stored_totals": {
     "stories": 5061,
     "evidence": 16456,
-    "model_cache": 228,
+    "model_cache": 229,
     "reviews": 1782
   },
   "review_categories": {
@@ -28,22 +33,6 @@
     "Editorial exclusions": 1774
   },
   "events": [
-    {
-      "at": "2026-12-02T06:20:41Z",
-      "message": "Twitter API: fetching @intelfabs in the requested window."
-    },
-    {
-      "at": "2026-12-02T06:20:42Z",
-      "message": "Twitter API: @intelfabs returned 3 posts."
-    },
-    {
-      "at": "2026-12-02T06:20:42Z",
-      "message": "Twitter API: fetching @ryanhingshing in the requested window."
-    },
-    {
-      "at": "2026-12-02T06:20:42Z",
-      "message": "Twitter API: @ryanhingshing returned 0 posts."
-    },
     {
       "at": "2026-12-02T06:20:42Z",
       "message": "Twitter API: fetching @sssjeffpu in the requested window."
@@ -106,6 +95,22 @@
     },
     {
       "at": "2026-12-02T06:20:48Z",
+      "message": "OpenAI background job accepted; tracking its saved job ID."
+    },
+    {
+      "at": "2026-12-02T06:22:41Z",
+      "message": "OpenAI batch received; applying local format and link checks."
+    },
+    {
+      "at": "2026-12-02T06:22:42Z",
+      "message": "Batch complete: 13 stories ready."
+    },
+    {
+      "at": "2026-12-02T06:22:42Z",
+      "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates."
+    },
+    {
+      "at": "2026-12-02T06:22:43Z",
       "message": "OpenAI background job accepted; tracking its saved job ID."
     }
   ]
