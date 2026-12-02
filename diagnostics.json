@@ -28346,6 +28346,31 @@
           "at": "2026-12-02T06:20:48Z",
           "stage": "summarising",
           "message": "OpenAI background job accepted; tracking its saved job ID."
+        },
+        {
+          "at": "2026-12-02T06:22:41Z",
+          "stage": "usage",
+          "message": "Weibo OpenAI response received."
+        },
+        {
+          "at": "2026-12-02T06:22:42Z",
+          "stage": "validation",
+          "message": "OpenAI batch received; applying local format and link checks."
+        },
+        {
+          "at": "2026-12-02T06:22:42Z",
+          "stage": "validation",
+          "message": "Batch complete: 13 stories ready."
+        },
+        {
+          "at": "2026-12-02T06:22:42Z",
+          "stage": "summarising",
+          "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates."
+        },
+        {
+          "at": "2026-12-02T06:22:43Z",
+          "stage": "summarising",
+          "message": "OpenAI background job accepted; tracking its saved job ID."
         }
       ],
       "usage": [
@@ -28496,9 +28521,21 @@
           "post_resources": 104,
           "cost_usd": 0.52,
           "cost_basis": "Upper estimate at $0.005 per unique post resource, including references. Profile reads and billing adjustments not included."
+        },
+        {
+          "provider": "OpenAI",
+          "component": "Weibo",
+          "model": "gpt-6-luna",
+          "input_tokens": 15703,
+          "output_tokens": 14219,
+          "reasoning_tokens": 12056,
+          "cached_tokens": 0,
+          "cache_write_tokens": 15700,
+          "cost_usd": 0.009072299999999998,
+          "cost_basis": "Estimated USD; gpt-6-luna input $0.1/M, cached $0.01/M, cache write $0.125/M, output $0.5/M. Reasoning included in output."
         }
       ],
-      "updated_at": "2026-12-02T06:20:48Z",
+      "updated_at": "2026-12-02T06:22:43Z",
       "stage": "summarising"
     }
   ]
