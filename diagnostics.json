@@ -27946,6 +27946,31 @@
           "at": "2026-12-02T06:11:51Z",
           "stage": "fetch",
           "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-02T06:13:21Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: ReadTimeout."
+        },
+        {
+          "at": "2026-12-02T06:13:21Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetch failed for 集微网官方微博 (ReadTimeout)."
+        },
+        {
+          "at": "2026-12-02T06:13:21Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: 集微网官方微博 — 8 posts in collection window, 8 new."
+        },
+        {
+          "at": "2026-12-02T06:13:21Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetching 芯智讯官微, page 1."
+        },
+        {
+          "at": "2026-12-02T06:13:22Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
         }
       ],
       "usage": [
@@ -27983,9 +28008,16 @@
           "requests": 1,
           "cost_usd": null,
           "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
         }
       ],
-      "updated_at": "2026-12-02T06:11:51Z",
+      "updated_at": "2026-12-02T06:13:22Z",
       "stage": "weibo_discovery"
     }
   ]
