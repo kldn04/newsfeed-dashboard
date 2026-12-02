@@ -1,20 +1,24 @@
 {
   "summary": null,
-  "state": "failed",
-  "message": "Web collection stopped (RuntimeError); saved progress retained.",
-  "stage": "failed",
-  "updated_at": "2026-12-01T06:59:48Z",
-  "started_at": "2026-12-01T05:30:01Z",
+  "state": "idle",
+  "message": "Web stories added to the current edition.",
+  "stage": "complete",
+  "updated_at": "2026-12-02T05:30:14Z",
+  "started_at": "2026-12-02T05:30:01Z",
   "counts": {
     "openai_calls": 1,
     "input_tokens_estimated": 278124,
     "input_text_shortened": false,
-    "openai_generation_attempts": 1
+    "openai_tokens": 298440,
+    "openai_input_tokens": 274722,
+    "openai_output_tokens": 23718,
+    "eligible": 35,
+    "held": 0
   },
   "stored_totals": {
-    "stories": 5035,
+    "stories": 5061,
     "evidence": 16357,
-    "model_cache": 227,
+    "model_cache": 228,
     "reviews": 1782
   },
   "review_categories": {
@@ -25,84 +29,44 @@
   },
   "events": [
     {
-      "at": "2026-12-01T05:34:55Z",
-      "message": "Reading IDC."
+      "at": "2026-12-02T05:30:01Z",
+      "message": "Starting web edition."
     },
     {
-      "at": "2026-12-01T05:34:56Z",
-      "message": "IDC: 0 dated articles captured (ok)."
+      "at": "2026-12-02T05:30:01Z",
+      "message": "Reusing saved web checkpoint; no repeat fetch or completed compilation."
     },
     {
-      "at": "2026-12-01T05:34:56Z",
-      "message": "Reading Counterpoint Research."
+      "at": "2026-12-02T05:30:01Z",
+      "message": "Reusing saved primary checkpoint; no repeat fetch or completed compilation."
     },
     {
-      "at": "2026-12-01T05:34:57Z",
-      "message": "Counterpoint Research: 0 dated articles captured (failed)."
-    },
-    {
-      "at": "2026-12-01T05:34:57Z",
-      "message": "Reading Seoul Economic Daily."
-    },
-    {
-      "at": "2026-12-01T05:35:30Z",
-      "message": "Seoul Economic Daily: 22 dated articles captured (partial)."
-    },
-    {
-      "at": "2026-12-01T05:35:30Z",
-      "message": "Reading Asia Economy."
-    },
-    {
-      "at": "2026-12-01T05:36:06Z",
-      "message": "Asia Economy: 0 dated articles captured (partial)."
-    },
-    {
-      "at": "2026-12-01T05:36:06Z",
-      "message": "Reading Hankook Ilbo."
-    },
-    {
-      "at": "2026-12-01T05:36:23Z",
-      "message": "Hankook Ilbo: 12 dated articles captured (partial)."
-    },
-    {
-      "at": "2026-12-01T05:36:23Z",
-      "message": "Reading ETNews."
-    },
-    {
-      "at": "2026-12-01T05:37:21Z",
-      "message": "ETNews: 23 dated articles captured (ok)."
-    },
-    {
-      "at": "2026-12-01T05:37:21Z",
-      "message": "Reading MoneyToday."
-    },
-    {
-      "at": "2026-12-01T05:37:44Z",
-      "message": "MoneyToday: 40 dated articles captured (partial)."
-    },
-    {
-      "at": "2026-12-01T05:37:44Z",
-      "message": "Reading Economic Daily (UDN)."
-    },
-    {
-      "at": "2026-12-01T05:38:05Z",
-      "message": "Economic Daily (UDN): 21 dated articles captured (partial)."
-    },
-    {
-      "at": "2026-12-01T05:38:05Z",
+      "at": "2026-12-02T05:30:01Z",
       "message": "Web scrape saved; waiting for the social edition before final compilation and merge."
     },
     {
-      "at": "2026-12-01T06:29:40Z",
+      "at": "2026-12-02T05:30:02Z",
+      "message": "Reusing saved web-prior checkpoint; no repeat fetch or completed compilation."
+    },
+    {
+      "at": "2026-12-02T05:30:05Z",
       "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates."
     },
     {
-      "at": "2026-12-01T06:29:42Z",
-      "message": "OpenAI background job accepted; tracking its saved job ID."
+      "at": "2026-12-02T05:30:07Z",
+      "message": "OpenAI batch received; applying local format and link checks."
     },
     {
-      "at": "2026-12-01T06:59:48Z",
-      "message": "Web collection stopped (RuntimeError); saved progress retained."
+      "at": "2026-12-02T05:30:07Z",
+      "message": "Batch complete: 35 stories ready."
+    },
+    {
+      "at": "2026-12-02T05:30:08Z",
+      "message": "Publishing web edition."
+    },
+    {
+      "at": "2026-12-02T05:30:14Z",
+      "message": "Web stories added to the current edition."
     }
   ]
 }
