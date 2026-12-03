@@ -4,7 +4,7 @@
   "generated_at": "2026-12-03T06:10:00Z",
   "next_refresh_at": "2026-12-04T06:10:00Z",
   "window": {
-    "start": "2026-12-02T06:10:00Z",
+    "start": "2026-12-02T05:30:01Z",
     "end": "2026-12-03T06:10:00Z",
     "weekend_coverage": false
   },
@@ -25,113 +25,6 @@
     "qq_timmy"
   ],
   "source_status": [
-    {
-      "name": "CTEE",
-      "status": "ok",
-      "discovered": 5
-    },
-    {
-      "name": "TheLec",
-      "status": "ok",
-      "discovered": 19
-    },
-    {
-      "name": "Tom’s Hardware",
-      "status": "partial",
-      "discovered": 10
-    },
-    {
-      "name": "Ijiwei",
-      "status": "partial",
-      "discovered": 20
-    },
-    {
-      "name": "TrendForce",
-      "status": "ok",
-      "discovered": 4
-    },
-    {
-      "name": "ZDNet Korea",
-      "status": "ok",
-      "discovered": 6
-    },
-    {
-      "name": "EET China",
-      "status": "ok",
-      "discovered": 9
-    },
-    {
-      "name": "IDC",
-      "status": "ok",
-      "discovered": 0,
-      "captured": 0,
-      "retrieval_failures": 0,
-      "undated": 0,
-      "previews": 0
-    },
-    {
-      "name": "Counterpoint Research",
-      "status": "failed",
-      "discovered": 0,
-      "captured": 0,
-      "retrieval_failures": 0,
-      "undated": 0,
-      "previews": 0
-    },
-    {
-      "name": "Seoul Economic Daily",
-      "status": "partial",
-      "discovered": 27,
-      "captured": 22,
-      "retrieval_failures": 0,
-      "undated": 0,
-      "previews": 0
-    },
-    {
-      "name": "Asia Economy",
-      "status": "partial",
-      "discovered": 14,
-      "captured": 0,
-      "retrieval_failures": 0,
-      "undated": 0,
-      "previews": 0
-    },
-    {
-      "name": "Hankook Ilbo",
-      "status": "partial",
-      "discovered": 18,
-      "captured": 12,
-      "retrieval_failures": 0,
-      "undated": 0,
-      "previews": 0
-    },
-    {
-      "name": "ETNews",
-      "status": "ok",
-      "discovered": 36,
-      "captured": 23,
-      "retrieval_failures": 0,
-      "undated": 0,
-      "previews": 0
-    },
-    {
-      "name": "MoneyToday",
-      "status": "partial",
-      "discovered": 40,
-      "captured": 40,
-      "retrieval_failures": 0,
-      "undated": 0,
-      "previews": 0
-    },
-    {
-      "name": "Economic Daily (UDN)",
-      "status": "partial",
-      "discovered": 21,
-      "captured": 21,
-      "retrieval_failures": 0,
-      "undated": 0,
-      "previews": 4
-    },
     {
       "name": "Weibo · 手机晶片达人",
       "status": "ok",
@@ -254,24 +147,133 @@
       "status": "ok",
       "discovered": 6,
       "retrieval": "x_api"
+    },
+    {
+      "name": "CTEE",
+      "status": "ok",
+      "discovered": 6
+    },
+    {
+      "name": "TheLec",
+      "status": "partial",
+      "discovered": 20
+    },
+    {
+      "name": "Tom’s Hardware",
+      "status": "ok",
+      "discovered": 9
+    },
+    {
+      "name": "Ijiwei",
+      "status": "partial",
+      "discovered": 20
+    },
+    {
+      "name": "TrendForce",
+      "status": "ok",
+      "discovered": 3
+    },
+    {
+      "name": "ZDNet Korea",
+      "status": "ok",
+      "discovered": 10
+    },
+    {
+      "name": "EET China",
+      "status": "ok",
+      "discovered": 8
+    },
+    {
+      "name": "IDC",
+      "status": "ok",
+      "discovered": 0,
+      "captured": 0,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 0
+    },
+    {
+      "name": "Counterpoint Research",
+      "status": "failed",
+      "discovered": 0,
+      "captured": 0,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 0
+    },
+    {
+      "name": "Seoul Economic Daily",
+      "status": "partial",
+      "discovered": 29,
+      "captured": 23,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 0
+    },
+    {
+      "name": "Asia Economy",
+      "status": "partial",
+      "discovered": 14,
+      "captured": 0,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 0
+    },
+    {
+      "name": "Hankook Ilbo",
+      "status": "partial",
+      "discovered": 11,
+      "captured": 10,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 0
+    },
+    {
+      "name": "ETNews",
+      "status": "partial",
+      "discovered": 40,
+      "captured": 35,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 1
+    },
+    {
+      "name": "MoneyToday",
+      "status": "partial",
+      "discovered": 40,
+      "captured": 38,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 0
+    },
+    {
+      "name": "Economic Daily (UDN)",
+      "status": "partial",
+      "discovered": 15,
+      "captured": 15,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 3
     }
   ],
   "partial": true,
   "x_digest_ids": [
-    "84da22bcaac3846490f0",
-    "2655afee894c76a779ae",
     "bad0645ff9ba853454ec",
+    "84da22bcaac3846490f0",
+    "c71926cc9b08086c9a42",
     "cdc7016ed58f28e009d8",
     "3003f3147d01fd841ee3",
-    "59f3535c423ed3f1d056",
     "bfbf31821dc5a636de6b",
     "781816e63d3da9a70e41",
+    "cd8b418ce72a3bc44cbe",
     "f236222129cc26ae3cf5",
+    "2655afee894c76a779ae",
     "aade3837056168a27d76",
-    "ca8cd5ec4e7af3ea7156",
-    "4d23dd841f4603639955",
     "81a15e3ee192233e77a2",
-    "c71926cc9b08086c9a42",
+    "ca8cd5ec4e7af3ea7156",
+    "59f3535c423ed3f1d056",
+    "4d23dd841f4603639955",
+    "a5b98005b241983eff55",
     "dae444caea4c3a62cf83",
     "ab1ba86a329b5d797713",
     "f256a1470fe9b62ec316",
@@ -281,7 +283,6 @@
     "fb691b3c09c458d5a3aa",
     "c9548e03c2738710e7e4",
     "86596126409b4f3e546a",
-    "a5b98005b241983eff55",
     "302c644c0489c3514b52",
     "e92974aa1d141edd97f5",
     "8583935f7903a6f2dd41",
@@ -881,6 +882,543 @@
       "source_category": "Twitter"
     },
     {
+      "id": "1877960cb0793bd0fc01",
+      "headline": "LG Innotek begins supplying its lower-emission smart IC substrate to IDEMIA",
+      "bullets": [
+        "LG Innotek will supply its EcoNova smart IC substrate to French payments and security company IDEMIA, which serves more than 1,500 financial institutions and fintech companies.",
+        "LG Innotek says its new material eliminates gold and palladium plating, cuts manufacturing-process carbon emissions by about half and raises durability roughly threefold.",
+        "The company has 20 Korean patents and plans to expand to card manufacturers in North America and Europe."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "LG Innotek"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "IDEMIA"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Advanced Packaging · Substrates · Supply Chain",
+      "categories": [
+        "Advanced Packaging",
+        "Substrates",
+        "Supply Chain"
+      ],
+      "importance": 61,
+      "priority": "High",
+      "score_reason": "A new customer supply agreement advances a differentiated IC-substrate product into global payment markets.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.hankookilbo.com/news/article/A2026120314160005238",
+          "name": "Hankook Ilbo",
+          "published_at": "2026-12-03T05:30:00Z"
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261203092808",
+          "name": "ZDNet Korea",
+          "published_at": "2026-12-03T00:41:31Z"
+        },
+        {
+          "url": "https://www.mt.co.kr/industry/2026/12/03/2026120308451577772",
+          "name": "MoneyToday",
+          "published_at": "2026-12-03T00:33:57Z"
+        },
+        {
+          "url": "https://m.etnews.com/20261203000076",
+          "name": "ETNews",
+          "published_at": "2026-12-03T00:50:48Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T05:30:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "6658b07d7a908a70e4cf",
+      "headline": "SK Group directs its 2027 reorganization toward semiconductors and AI infrastructure",
+      "bullets": [
+        "SK Group said its 2027 restructuring will concentrate resources on semiconductors, AI infrastructure and energy solutions, and expand global operations and intelligence functions.",
+        "The group plans 112 new executive appointments, including 32 people born in the 1980s. SK Hynix will establish overseas AI R&D centers, while SK Telecom is expanding its AI-data-center organization.",
+        "SK Innovation is creating a strategy office for energy solutions. The group also assigned an executive to its global R&D support team."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SK Group"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SK Hynix"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SK Telecom"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SK Innovation"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · DRAM · Supply Chain",
+      "categories": [
+        "Compute",
+        "DRAM",
+        "Supply Chain"
+      ],
+      "importance": 65,
+      "priority": "High",
+      "score_reason": "The group-wide changes set strategy and leadership priorities across major semiconductor and AI-infrastructure businesses.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.mt.co.kr/industry/2026/12/03/2026120313094114308",
+          "name": "MoneyToday",
+          "published_at": "2026-12-03T04:16:00Z"
+        },
+        {
+          "url": "https://m.etnews.com/20261203000262",
+          "name": "ETNews",
+          "published_at": "2026-12-03T04:53:42Z"
+        },
+        {
+          "url": "https://sedaily.com/article/20122312",
+          "name": "Seoul Economic Daily",
+          "published_at": "2026-12-03T05:13:56Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T05:13:56Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "4236be6efa5d95ba7bf6",
+      "headline": "Former SK Hynix sales executive named CEO of semiconductor test-socket maker ISC",
+      "bullets": [
+        "SKC appointed former SK Hynix vice president Lee Sang-rak as CEO of ISC, its semiconductor test-socket investment subsidiary.",
+        "Lee joined SK Hynix in 1992 and most recently led global sales and marketing. SKC said the appointment is intended to strengthen ISC’s global sales capabilities and execution."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SKC"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "ISC"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SK Hynix"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 58,
+      "priority": "Medium",
+      "score_reason": "A leadership change at a semiconductor testing supplier, with an experienced global-sales executive taking the helm.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261203135926",
+          "name": "ZDNet Korea",
+          "published_at": "2026-12-03T05:11:14Z"
+        },
+        {
+          "url": "https://m.etnews.com/20261203000260",
+          "name": "ETNews",
+          "published_at": "2026-12-03T04:52:48Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T05:11:14Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "e31ca2a277dd39c94563",
+      "headline": "SK Hynix reorganizes around customized AI memory, advanced packaging and new capacity",
+      "bullets": [
+        "SK Hynix is creating dedicated US teams for major global technology customers to develop customized memory alongside customers’ next-generation AI systems, and new AI R&D centers in the US, Japan and Taiwan.",
+        "The company is moving advanced-packaging research under its Future Technology Research Institute and adding an early-R&D group for new devices and materials.",
+        "SK Hynix is also establishing a Yongin Fab organization ahead of the first cleanroom opening in February 2027 and a construction team for expansions in Yongin, Cheongju and Indiana. It named 32 new executives."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SK Hynix"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · DRAM · Advanced Packaging · Supply Chain",
+      "categories": [
+        "Compute",
+        "DRAM",
+        "Advanced Packaging",
+        "Supply Chain"
+      ],
+      "importance": 86,
+      "priority": "Critical",
+      "score_reason": "The reorganization combines customer-specific memory development, advanced-packaging research and several production expansions.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261203131220",
+          "name": "ZDNet Korea",
+          "published_at": "2026-12-03T04:56:06Z"
+        },
+        {
+          "url": "https://sedaily.com/article/20122309",
+          "name": "Seoul Economic Daily",
+          "published_at": "2026-12-03T05:10:49Z"
+        },
+        {
+          "url": "https://m.etnews.com/20261203000251",
+          "name": "ETNews",
+          "published_at": "2026-12-03T04:43:34Z"
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261203132401",
+          "name": "ZDNet Korea",
+          "published_at": "2026-12-03T04:24:01Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T05:10:49Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "4fc1554fba067b8794ff",
+      "headline": "SK Ecoplant creates a standalone AI data-center division",
+      "bullets": [
+        "SK Ecoplant has established a standalone AI data-center division to strengthen design and construction capabilities.",
+        "The division will coordinate with the company’s semiconductor and engineering-and-technology units; the company also integrated SK Eco Engineering into its energy-infrastructure division.",
+        "SK Ecoplant said it aims to strengthen end-to-end delivery for large AI-infrastructure projects."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SK Ecoplant"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 57,
+      "priority": "Medium",
+      "score_reason": "The restructuring targets delivery capability for large AI data-center and semiconductor infrastructure projects.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.etnews.com/20261203000276",
+          "name": "ETNews",
+          "published_at": "2026-12-03T05:00:42Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T05:00:42Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "165c26672407208646c0",
+      "headline": "SK Telecom combines its mobile and AI businesses and streamlines AI data centers",
+      "bullets": [
+        "SK Telecom is replacing its separate mobile-network and AI in-house-company structures with a unified business organization led by Han Myung-jin.",
+        "The company is reorganizing AI-data-center operations around an AI DC division and SK Hyper, while creating an AX 추진본부 to coordinate AI transformation.",
+        "SK Telecom said the changes are intended to speed AI-data-center decisions and strengthen cooperation with global technology companies."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SK Telecom"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 58,
+      "priority": "Medium",
+      "score_reason": "The organizational change is intended to accelerate a major telecom operator’s AI-data-center business and partnerships.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://sedaily.com/article/20122295",
+          "name": "Seoul Economic Daily",
+          "published_at": "2026-12-03T04:50:42Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T04:50:42Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "145843e69336bcff583d",
+      "headline": "OpenAI and Salesforce bring CRM workflows into ChatGPT and dots",
+      "bullets": [
+        "OpenAI and Salesforce expanded their partnership to bring sales, marketing and revenue-operations workflows into ChatGPT and OpenAI’s dots agent.",
+        "A new Salesforce plugin is intended to let users review pipeline risks, prepare meetings and update opportunities using Salesforce data; users retain approval control over records and actions.",
+        "Salesforce will make ChatGPT Enterprise and Codex available to its developers and knowledge workers. The article says the arrangement is being tested."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "OpenAI"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Salesforce"
+        }
+      ],
+      "topic_tier": 3,
+      "topic": "Compute · Models · Supply Chain",
+      "categories": [
+        "Compute",
+        "Models",
+        "Supply Chain"
+      ],
+      "importance": 67,
+      "priority": "High",
+      "score_reason": "The partnership brings an AI lab’s models and agent into core enterprise workflows and expands access within a major software company.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://ijiwei.com/n/1150730",
+          "name": "Ijiwei",
+          "published_at": "2026-12-03T04:45:05Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T04:45:05Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "558ebfca1e13c7ab3735",
+      "headline": "OpenAI expands its dots agent to paid ChatGPT plans worldwide",
+      "bullets": [
+        "OpenAI expanded its dots personal-agent service globally to ChatGPT Plus, Pro, Business Standard and Business Premium subscribers; it is enabled by default for Enterprise users, with availability extended to the EEA, UK and Switzerland.",
+        "OpenAI says users can assign ongoing tasks through ChatGPT, phone, Slack and messaging channels, and connect more than 10,000 plugins.",
+        "Enterprise access is free through Jan. 13, 2027, and begins billing Jan. 14. The company says important actions require user approval and warns that dots can make errors."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "OpenAI"
+        }
+      ],
+      "topic_tier": 3,
+      "topic": "Models",
+      "categories": [
+        "Models"
+      ],
+      "importance": 70,
+      "priority": "High",
+      "score_reason": "The rollout materially expands access to a persistent agent and clarifies its integrations, safeguards and charging schedule.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://ijiwei.com/n/1150729",
+          "name": "Ijiwei",
+          "published_at": "2026-12-03T04:43:04Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T04:43:04Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "c3e14ad698ec658425b4",
+      "headline": "Qualcomm backs 15 Asia-Pacific startups developing edge-AI products",
+      "bullets": [
+        "Qualcomm provided six months of technical support, development hardware and commercialization mentoring to 15 edge-AI startups in South Korea, Japan and Singapore.",
+        "The startups presented applications in robotics, healthcare, industrial automation, agriculture, smart infrastructure and transport; Qualcomm says it is also helping them pursue overseas markets."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Qualcomm"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · DRAM · Supply Chain",
+      "categories": [
+        "Compute",
+        "DRAM",
+        "Supply Chain"
+      ],
+      "importance": 61,
+      "priority": "High",
+      "score_reason": "The program connects a major chip supplier’s platforms with a broad set of edge-AI product developers.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=66301",
+          "name": "TheLec",
+          "published_at": "2026-12-03T04:33:21Z"
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261203114333",
+          "name": "ZDNet Korea",
+          "published_at": "2026-12-03T02:43:54Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T04:33:21Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "b2198aa2c2a26a0ddb22",
+      "headline": "AMD and HPE expand AI partnership to rack-scale systems and memory optimization",
+      "bullets": [
+        "AMD and HPE are expanding their collaboration from servers to rack-scale AI systems, with HPE among the first OEMs to ship AMD’s Helios rack.",
+        "The companies plan to integrate HPE storage and Juniper networking into Helios and are developing liquid-cooling reference designs with Schneider Electric. HPE expects to offer AMD-based Helios systems for agentic AI from Q2 2027.",
+        "HPE also plans to ship six-generation AMD EPYC ProLiant servers in the first half of 2027, with AMD’s MEXT software intended to reduce DRAM requirements by moving infrequently used pages to NVMe storage."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "AMD"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "HPE"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Schneider Electric"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · DRAM · Advanced Packaging · Supply Chain",
+      "categories": [
+        "Compute",
+        "DRAM",
+        "Advanced Packaging",
+        "Supply Chain"
+      ],
+      "importance": 72,
+      "priority": "High",
+      "score_reason": "The partnership covers rack-scale AI systems, networking, storage, cooling and software designed to ease memory constraints.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=66297",
+          "name": "TheLec",
+          "published_at": "2026-12-03T04:33:06Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T04:33:06Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "ee840be6ec8e8a7c8c16",
+      "headline": "WSTS raises its 2027 semiconductor-market growth forecast to 44.1%",
+      "bullets": [
+        "WSTS forecast the global semiconductor market to reach $1.803 trillion in 2026, up 126.6%, and $2.599 trillion in 2027, up 44.1%.",
+        "For 2027, WSTS projects memory growth of 50%, logic growth of 48.7%, microcomponents such as CPUs up 33%, and analog up 12%. It estimates memory revenue at $1.535 trillion and logic at $690.7 billion.",
+        "WSTS raised its 2027 growth forecast from 26.6% in June, citing AI infrastructure investment, AI-enabled devices and higher-performance chip demand."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "WSTS"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Analog · Compute · DRAM · NAND · Supply Chain",
+      "categories": [
+        "Analog",
+        "Compute",
+        "DRAM",
+        "NAND",
+        "Supply Chain"
+      ],
+      "importance": 74,
+      "priority": "High",
+      "score_reason": "The revised forecast is a major market-wide outlook covering memory, logic, CPUs and analog chips.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=66303",
+          "name": "TheLec",
+          "published_at": "2026-12-03T04:31:55Z"
+        },
+        {
+          "url": "https://www.hankookilbo.com/news/article/A2026120211320001847",
+          "name": "Hankook Ilbo",
+          "published_at": "2026-12-02T06:15:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T04:31:55Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
       "id": "86596126409b4f3e546a",
       "headline": "Shanghaojin questions the role of Trump and Lutnick family members in chip sales",
       "bullets": [
@@ -934,6 +1472,230 @@
       "updated_at": "2026-12-03T06:10:00Z",
       "revision": 1,
       "source_category": "Twitter"
+    },
+    {
+      "id": "7083a948d59a74c7123e",
+      "headline": "Rapidus reportedly delays high-performance 2nm AI-chip production to fiscal 2028 or later",
+      "bullets": [
+        "A Nikkei report summarized by Taiwan’s Economic Daily says Japan’s Rapidus will split its 2nm production ramp into stages: standard chips remain targeted for the second half of fiscal 2027, while high-performance AI chips may not enter mass production until fiscal 2028 or later.",
+        "The reports cite customer requirements, delayed high-performance PDK development, SRAM and transistor-integration challenges, and yield ramp difficulties at its Hokkaido site.",
+        "The delay could extend Rapidus’s pre-revenue investment period and complicate its customer and financing plans; the schedule and technical issues remain attributed reporting."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Rapidus"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "TSMC"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Foundry · Supply Chain",
+      "categories": [
+        "Foundry",
+        "Supply Chain"
+      ],
+      "importance": 70,
+      "priority": "High",
+      "score_reason": "The reported delay affects a major national foundry effort and its ability to compete for AI-chip customers.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://money.udn.com/money/story/5612/9917696",
+          "name": "Economic Daily (UDN)",
+          "published_at": "2026-12-03T04:30:09Z"
+        },
+        {
+          "url": "https://ijiwei.com/n/1150688",
+          "name": "Ijiwei",
+          "published_at": "2026-12-03T03:11:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T04:30:09Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "9f033e95a358c5fe1989",
+      "headline": "Industry sees ABF-substrate shortages widening sharply in 2027",
+      "bullets": [
+        "Industry estimates reported by Taiwan’s Economic Daily put the ABF-substrate supply gap at about 1% in 2026, widening to 26%–34% in 2027 and potentially 50% in 2028.",
+        "The report says growing AI GPU, ASIC and server-CPU packages require larger substrates and more layers, while several Taiwanese and Japanese suppliers are expanding capacity.",
+        "Some high-end product lines or quarterly peaks could reach gross margins of 50% or more in 2027, according to industry estimates; this is not a forecast for entire companies."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Unimicron"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Kinsus Interconnect Technology"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Nan Ya PCB"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Zhen Ding Technology"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Advanced Packaging · Substrates · Supply Chain",
+      "categories": [
+        "Advanced Packaging",
+        "Substrates",
+        "Supply Chain"
+      ],
+      "importance": 73,
+      "priority": "High",
+      "score_reason": "The forecasted gap affects a critical advanced-packaging input used in AI and server processors.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://money.udn.com/money/story/5612/9917679",
+          "name": "Economic Daily (UDN)",
+          "published_at": "2026-12-03T04:26:07Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T04:26:07Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "0c58bc86d43be2af52f3",
+      "headline": "ST’s Allan Lagasca sees factories as humanoid robots’ first viable market",
+      "bullets": [
+        "STMicroelectronics executive Allan Lagasca said structured manufacturing environments are the most promising early commercial setting for humanoid robots, emphasizing return on investment over humanoid appearance.",
+        "He described a distributed edge-AI architecture using local processors for fast control and higher-level systems for planning, alongside ST microcontrollers, NPU, sensors and power devices.",
+        "Lagasca said cost, reliability, dexterous-hand standards and functional safety remain barriers; he cited ST’s deployment of a RoBee robot at a semiconductor packaging-and-test plant as a production-line validation effort."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "STMicroelectronics"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Analog · Compute · Supply Chain",
+      "categories": [
+        "Analog",
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 64,
+      "priority": "High",
+      "score_reason": "The executive’s analysis connects edge compute, power semiconductors and system integration to industrial robot deployment.",
+      "verification": "opinion",
+      "sources": [
+        {
+          "url": "https://ijiwei.com/n/1150702",
+          "name": "Ijiwei",
+          "published_at": "2026-12-03T03:38:33Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T03:38:33Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "38510b0e17f29866ed28",
+      "headline": "Nissan Chemical plans a China plant for locally produced semiconductor materials",
+      "bullets": [
+        "Japan’s Nissan Chemical plans to invest about ¥10 billion in a Jiangsu factory through a wholly owned subsidiary, with production of lithography anti-reflective coatings and multilayer materials targeted for 2030.",
+        "The report says Nissan Chemical holds close to half the global anti-reflective-coating market and is responding to Chinese customers seeking local supply.",
+        "The company expects the new facility to focus on mature-process materials; it also says semiconductor materials are a major source of its profits."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Nissan Chemical"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Materials & Inputs · China Supply Chain · Supply Chain",
+      "categories": [
+        "Materials & Inputs",
+        "China Supply Chain",
+        "Supply Chain"
+      ],
+      "importance": 67,
+      "priority": "High",
+      "score_reason": "A leading global materials supplier plans a significant localization investment in a major semiconductor market.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://ijiwei.com/n/1150695",
+          "name": "Ijiwei",
+          "published_at": "2026-12-03T03:30:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T03:30:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "80609aebc5ececffa641",
+      "headline": "Tesla reportedly drops vehicle AI4.5 chip plan amid memory-bandwidth constraints",
+      "bullets": [
+        "The Information reported, in an EET China recap, that Tesla abandoned its planned vehicle-focused AI4.5 chip after encountering memory-bandwidth problems and cost pressure.",
+        "Elon Musk had previously described AI4.5 as a modest upgrade requiring LPDDR5X and said the planned memory configuration was reduced from 32GB to 24GB; Tesla has not publicly verified the reported cancellation.",
+        "The recap says vehicles are expected to continue using AI4, while AI5 is intended for Optimus. It notes that claims about AI4.5’s usable memory bandwidth remain unverified."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Tesla"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · DRAM · Supply Chain",
+      "categories": [
+        "Compute",
+        "DRAM",
+        "Supply Chain"
+      ],
+      "importance": 72,
+      "priority": "High",
+      "score_reason": "A reported chip cancellation links an important automotive compute program to memory bandwidth and cost constraints.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.eet-china.com/news/202612036702.html",
+          "name": "EET China",
+          "published_at": "2026-12-03T03:19:16Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T03:19:16Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
     },
     {
       "id": "84da22bcaac3846490f0",
@@ -1009,6 +1771,56 @@
       "source_category": "Twitter"
     },
     {
+      "id": "d80206e6cf9fb47e7a7d",
+      "headline": "Netherlands resists proposed US semiconductor-equipment export rules with EU backing",
+      "bullets": [
+        "The Netherlands opposed a proposed US MATCH Act at an EU trade-ministers meeting, with Germany, France, Belgium, Portugal and Sweden also voicing support for The Hague’s position, according to EET China.",
+        "The proposed bill would restrict exports of advanced semiconductor manufacturing equipment and related maintenance services to China, including through extraterritorial provisions; its final text and scope remain uncertain.",
+        "The report says the Netherlands’ concern reflects potential consequences for ASML’s exports, installation and service, as well as suppliers in Germany."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "ASML"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "United States"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Netherlands"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "WFE · China Supply Chain · Supply Chain",
+      "categories": [
+        "WFE",
+        "China Supply Chain",
+        "Supply Chain"
+      ],
+      "importance": 77,
+      "priority": "High",
+      "score_reason": "The dispute could affect advanced equipment exports and servicing across a critical European supply chain.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.eet-china.com/news/202612034818.html",
+          "name": "EET China",
+          "published_at": "2026-12-03T03:02:18Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T03:02:18Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
       "id": "e11cabef5b4063137ca2",
       "headline": "Possible Nvidia hearing outcomes range from board oversight to export penalties",
       "bullets": [
@@ -1077,63 +1889,6 @@
           "text_truncated": false
         }
       ]
-    },
-    {
-      "id": "81a15e3ee192233e77a2",
-      "headline": "XAVIS to lead R&D for sub-30nm X-ray inspection equipment",
-      "bullets": [
-        "XAVIS was selected to lead a five-year R&D project developing AI Fourier-ptychographic X-ray inspection equipment targeting sub-30nm spatial resolution.",
-        "The project covers inspection uses including through-glass vias and multilayer bonding for advanced semiconductor packaging, as well as battery materials.",
-        "The program totals about KRW 11.09 billion across seven institutions; the government contribution allocated to XAVIS is KRW 2.75 billion."
-      ],
-      "companies": [
-        {
-          "ticker": "254120.KQ",
-          "aliases": [],
-          "name": "XAVIS"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "WFE · Advanced Packaging · Supply Chain",
-      "categories": [
-        "WFE",
-        "Advanced Packaging",
-        "Supply Chain"
-      ],
-      "importance": 60,
-      "priority": "High",
-      "score_reason": "The government-backed project targets inspection of advanced packaging structures and specifies a multiyear development program.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2128314617709666763",
-          "name": "@qq_timmy",
-          "published_at": "2026-12-03T02:25:21Z"
-        },
-        {
-          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900590",
-          "name": "dart.fss.or.kr",
-          "published_at": null
-        },
-        {
-          "url": "https://www.donga.com/news/Economy/article/all/20261203/135135280/1",
-          "name": "www.donga.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2128314617709666763",
-          "handle": "qq_timmy",
-          "published_at": "2026-12-03T02:25:21Z"
-        }
-      ],
-      "published_at": "2026-12-03T02:25:21Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-03T06:10:00Z",
-      "updated_at": "2026-12-03T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
     },
     {
       "id": "be5fffaaca8091c2df89",
@@ -1234,6 +1989,233 @@
       "updated_at": "2026-12-03T06:10:00Z",
       "revision": 1,
       "source_category": "Twitter"
+    },
+    {
+      "id": "cbbf1575bb1270583891",
+      "headline": "Samsung Electronics forms a robotics team for semiconductor-factory automation",
+      "bullets": [
+        "Samsung Electronics has formed a robotics team to automate tasks in its semiconductor factories that still require human handling, according to an ETNews video report.",
+        "The supplied report gives no team size, deployment timetable or details of the targeted operations."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Samsung Electronics"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "WFE · China Supply Chain · Supply Chain",
+      "categories": [
+        "WFE",
+        "China Supply Chain",
+        "Supply Chain"
+      ],
+      "importance": 58,
+      "priority": "Medium",
+      "score_reason": "The initiative targets further automation inside a major semiconductor manufacturer’s production facilities.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.etnews.com/20261202000526",
+          "name": "ETNews",
+          "published_at": "2026-12-03T02:00:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T02:00:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "81a15e3ee192233e77a2",
+      "headline": "XAVIS begins development of 30nm X-ray CT inspection equipment",
+      "bullets": [
+        "XAVIS has started a government-supported project to develop an industrial X-ray CT inspection system targeting 30nm resolution, with up to five years for development and KRW10 billion in government research funding.",
+        "The system is intended to detect fine internal cracks in advanced-package structures such as through-glass vias, as well as defects in battery materials; AI image reconstruction is part of the planned speed improvements.",
+        "The project aims to bring nanoscale inspection out of specialized research facilities and into production settings. This is a development target, not a finished product."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "XAVIS"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "WFE · Advanced Packaging · Supply Chain",
+      "categories": [
+        "WFE",
+        "Advanced Packaging",
+        "Supply Chain"
+      ],
+      "importance": 68,
+      "priority": "High",
+      "score_reason": "The project targets inspection bottlenecks in advanced packaging and aims for production-line use of nanoscale imaging.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.etnews.com/20261203000135",
+          "name": "ETNews",
+          "published_at": "2026-12-03T01:33:00Z"
+        },
+        {
+          "url": "https://x.com/qq_timmy/status/2128314617709666763",
+          "name": "@qq_timmy",
+          "published_at": "2026-12-03T02:25:21Z"
+        },
+        {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900590",
+          "name": "dart.fss.or.kr",
+          "published_at": null
+        },
+        {
+          "url": "https://www.donga.com/news/Economy/article/all/20261203/135135280/1",
+          "name": "www.donga.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/qq_timmy/status/2128314617709666763",
+          "handle": "qq_timmy",
+          "published_at": "2026-12-03T02:25:21Z"
+        }
+      ],
+      "published_at": "2026-12-03T01:33:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T06:10:00Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 2
+    },
+    {
+      "id": "a1ba6d126040f9e17c0d",
+      "headline": "Chinese technology groups reassess Nvidia spending in favor of domestic AI chips",
+      "bullets": [
+        "Reuters, citing four people, says Tencent, Alibaba and ByteDance are revising 2027 budgets to redirect some planned spending on Nvidia chips and computing services toward domestic alternatives after tighter US export controls.",
+        "Tencent had planned at least RMB30 billion for Nvidia chips and related hardware in 2027 and is assessing shifting up to half of that budget; Alibaba and ByteDance also plan to increase domestic-chip spending. The companies have not confirmed final budget changes.",
+        "The report says Nvidia has told partners to pause shipments of servers containing its high-end chips to Malaysia, Singapore, Thailand and Indonesia, pending further compliance review."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Tencent"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Alibaba"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "ByteDance"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Nvidia"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · China Supply Chain · Supply Chain",
+      "categories": [
+        "Compute",
+        "China Supply Chain",
+        "Supply Chain"
+      ],
+      "importance": 78,
+      "priority": "High",
+      "score_reason": "The reported spending shift could materially redirect AI-accelerator demand and domestic supply-chain investment.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.eet-china.com/news/202612032413.html",
+          "name": "EET China",
+          "published_at": "2026-12-03T01:20:16Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-03T01:20:16Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "bad0645ff9ba853454ec",
+      "headline": "Terafab weighs a potential $40 billion order for 100 ASML EUV tools",
+      "bullets": [
+        "EET China, citing Wccftech, says Tesla and SpaceX’s Terafab project is considering as many as 100 ASML EUV lithography tools by 2030, a potential $40 billion purchase at an estimated $400 million per tool; no order is confirmed.",
+        "The same report cites a long-term target of one million wafers per month by 2032, including 700,000 memory and 300,000 logic wafers, and an ambition to integrate maskmaking, lithography, advanced packaging and testing.",
+        "Terafab is reportedly also discussing a contingency role for Intel Foundry if its own site is delayed. The project remains at an early stage, with equipment delivery and construction risks."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Terafab"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Tesla"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SpaceX"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "ASML"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Intel"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "WFE · Foundry · Advanced Packaging · Supply Chain",
+      "categories": [
+        "WFE",
+        "Foundry",
+        "Advanced Packaging",
+        "Supply Chain"
+      ],
+      "importance": 86,
+      "priority": "Critical",
+      "score_reason": "The reported equipment demand and ambitious integrated-fab capacity would be exceptionally large if realized, but remain speculative.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.eet-china.com/news/202612038476.html",
+          "name": "EET China",
+          "published_at": "2026-12-03T01:19:47Z"
+        },
+        {
+          "url": "https://x.com/qq_timmy/status/2128283312351523128",
+          "name": "@qq_timmy",
+          "published_at": "2026-12-03T00:20:57Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/qq_timmy/status/2128283312351523128",
+          "handle": "qq_timmy",
+          "published_at": "2026-12-03T00:20:57Z"
+        }
+      ],
+      "published_at": "2026-12-03T01:19:47Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T06:10:00Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 2
     },
     {
       "id": "bfbf31821dc5a636de6b",
@@ -1491,84 +2473,6 @@
       "source_category": "Twitter"
     },
     {
-      "id": "2655afee894c76a779ae",
-      "headline": "Samsung Foundry's Taylor fab is fully booked, with profitability forecast from 2028",
-      "bullets": [
-        "Media reports say Samsung Foundry's Taylor Fab 1 is fully booked, equipment installation is complete and mass production is expected to begin early next year; Tesla's 2nm AI chip is among the planned products.",
-        "The division is nearing break-even, but depreciation on the more-than-$17 billion fab is expected to weigh on results; meaningful profitability is forecast from 2028.",
-        "The same report says AI and high-performance computing now account for more than 30% of foundry revenue, while HBM4 uses Samsung 4nm base dies and HBM5 is expected to move to 2nm."
-      ],
-      "companies": [
-        {
-          "ticker": "005930.KS",
-          "aliases": [],
-          "name": "Samsung Electronics"
-        },
-        {
-          "ticker": "TSLA",
-          "aliases": [],
-          "name": "Tesla"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Compute · DRAM · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Compute",
-        "DRAM",
-        "Supply Chain"
-      ],
-      "importance": 81,
-      "priority": "Critical",
-      "score_reason": "A fully allocated advanced-node fab and delayed profitability are material capacity and earnings developments.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/jukan05/status/2128260277032595489",
-          "name": "@jukan05",
-          "published_at": "2026-12-02T22:49:25Z"
-        },
-        {
-          "url": "https://www.mt.co.kr/industry/2026/12/03/2026120215594629571",
-          "name": "www.mt.co.kr",
-          "published_at": null
-        },
-        {
-          "url": "https://x.com/dnystedt/status/2128280300656689593",
-          "name": "@dnystedt",
-          "published_at": "2026-12-03T00:08:59Z"
-        },
-        {
-          "url": "https://x.com/qq_timmy/status/2128285067709726831",
-          "name": "@qq_timmy",
-          "published_at": "2026-12-03T00:27:56Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/jukan05/status/2128260277032595489",
-          "handle": "jukan05",
-          "published_at": "2026-12-02T22:49:25Z"
-        },
-        {
-          "url": "https://x.com/dnystedt/status/2128280300656689593",
-          "handle": "dnystedt",
-          "published_at": "2026-12-03T00:08:59Z"
-        },
-        {
-          "url": "https://x.com/qq_timmy/status/2128285067709726831",
-          "handle": "qq_timmy",
-          "published_at": "2026-12-03T00:27:56Z"
-        }
-      ],
-      "published_at": "2026-12-03T00:27:56Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-03T06:10:00Z",
-      "updated_at": "2026-12-03T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
       "id": "029b6c3a9a248b7348a5",
       "headline": "Foxconn reports a cyberattack and says operations remain unaffected",
       "bullets": [
@@ -1611,127 +2515,6 @@
         }
       ],
       "published_at": "2026-12-03T00:23:54Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-03T06:10:00Z",
-      "updated_at": "2026-12-03T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "bad0645ff9ba853454ec",
-      "headline": "Terafab may require up to 100 ASML EUV tools in a potential $40 billion order",
-      "bullets": [
-        "A roundup citing The Information says Terafab may need up to 100 ASML EUV tools by 2030. At an estimated $400 million each, the potential order would be about $40 billion; no order is confirmed.",
-        "The same roundup cites plans for a Texas semiconductor campus and a target of 1 million wafer starts per month by 2032, including 700,000 memory and 300,000 logic wafers.",
-        "The reported plans also include integrating maskmaking, lithography, advanced packaging and testing, and an ambition to produce 1 terawatt of AI compute annually. One ASML delivery was reportedly shifted from late 2026 to early 2027."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Terafab"
-        },
-        {
-          "ticker": "ASML",
-          "aliases": [],
-          "name": "ASML"
-        },
-        {
-          "ticker": "TSLA",
-          "aliases": [],
-          "name": "Tesla"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "SpaceX"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "WFE · Foundry · Compute · DRAM · Advanced Packaging · Supply Chain",
-      "categories": [
-        "WFE",
-        "Foundry",
-        "Compute",
-        "DRAM",
-        "Advanced Packaging",
-        "Supply Chain"
-      ],
-      "importance": 79,
-      "priority": "High",
-      "score_reason": "The reported scale of Terafab's possible equipment demand and manufacturing goals would be significant for fab-equipment capacity.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2128283312351523128",
-          "name": "@qq_timmy",
-          "published_at": "2026-12-03T00:20:57Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2128283312351523128",
-          "handle": "qq_timmy",
-          "published_at": "2026-12-03T00:20:57Z"
-        }
-      ],
-      "published_at": "2026-12-03T00:20:57Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-03T06:10:00Z",
-      "updated_at": "2026-12-03T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "c71926cc9b08086c9a42",
-      "headline": "Intel could reportedly become a foundry fallback for Tesla if Terafab slips",
-      "bullets": [
-        "A roundup citing The Information says Tesla and Terafab could use Intel Foundry for Tesla custom chips if Terafab's schedule slips.",
-        "The report is a contingency scenario; the post does not say that Intel has received an order."
-      ],
-      "companies": [
-        {
-          "ticker": "INTC",
-          "aliases": [],
-          "name": "Intel"
-        },
-        {
-          "ticker": "TSLA",
-          "aliases": [],
-          "name": "Tesla"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Terafab"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Compute · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 59,
-      "priority": "Medium",
-      "score_reason": "The reported contingency could affect foundry sourcing for Tesla's custom chips, but no order is confirmed.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2128283312351523128",
-          "name": "@qq_timmy",
-          "published_at": "2026-12-03T00:20:57Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2128283312351523128",
-          "handle": "qq_timmy",
-          "published_at": "2026-12-03T00:20:57Z"
-        }
-      ],
-      "published_at": "2026-12-03T00:20:57Z",
       "date_precision": "time",
       "first_seen_at": "2026-12-03T06:10:00Z",
       "updated_at": "2026-12-03T06:10:00Z",
@@ -1970,61 +2753,6 @@
       "source_category": "Twitter"
     },
     {
-      "id": "a5b98005b241983eff55",
-      "headline": "Jensen Huang may attend Trump's TSMC expansion celebration in Phoenix",
-      "bullets": [
-        "MS NOW reports, citing an unnamed source, that Nvidia CEO Jensen Huang is considering joining President Trump at a TSMC expansion celebration in Phoenix.",
-        "The reported attendance is tentative; the supplied post does not confirm that Huang will attend."
-      ],
-      "companies": [
-        {
-          "ticker": "NVDA",
-          "aliases": [],
-          "name": "Nvidia"
-        },
-        {
-          "ticker": "TSM",
-          "aliases": [],
-          "name": "TSMC"
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Foundry · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Supply Chain"
-      ],
-      "importance": 45,
-      "priority": "Medium",
-      "score_reason": "This is a tentative executive-attendance report tied to a TSMC expansion event, with limited operational detail.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2128281594448511061",
-          "name": "@dnystedt",
-          "published_at": "2026-12-03T00:14:08Z"
-        },
-        {
-          "url": "https://www.ms.now/news/trump-huang-nividia-chips-china-semiconductor-spy",
-          "name": "www.ms.now",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2128281594448511061",
-          "handle": "dnystedt",
-          "published_at": "2026-12-03T00:14:08Z"
-        }
-      ],
-      "published_at": "2026-12-03T00:14:08Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-03T06:10:00Z",
-      "updated_at": "2026-12-03T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
       "id": "7912bc03d58d6d4138f7",
       "headline": "The U.S. attorney general says Nvidia is not a criminal-investigation target",
       "bullets": [
@@ -2126,58 +2854,6 @@
       "source_category": "Twitter"
     },
     {
-      "id": "59f3535c423ed3f1d056",
-      "headline": "Nanya plans a 3D packaging plant and a 30,000-wafer-per-month fab ramp",
-      "bullets": [
-        "Nanya Technology reportedly plans an advanced 3D semiconductor-packaging plant in Pingtung, Taiwan, and has filed to lease about 2 million square feet of science-park land. The report gives no investment amount or construction timing.",
-        "Separately, Nanya's Fab 5A is expected to begin wafer starts in the second half of 2027 and reach 30,000 wafers per month in 2028."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Nanya Technology"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · DRAM · Advanced Packaging · Supply Chain",
-      "categories": [
-        "Compute",
-        "DRAM",
-        "Advanced Packaging",
-        "Supply Chain"
-      ],
-      "importance": 75,
-      "priority": "High",
-      "score_reason": "The plans combine new advanced packaging capacity with a dated memory-fab ramp.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2128280594706845893",
-          "name": "@dnystedt",
-          "published_at": "2026-12-03T00:10:09Z"
-        },
-        {
-          "url": "https://www.ctee.com.tw/news/20261203700309-430501",
-          "name": "www.ctee.com.tw",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2128280594706845893",
-          "handle": "dnystedt",
-          "published_at": "2026-12-03T00:10:09Z"
-        }
-      ],
-      "published_at": "2026-12-03T00:10:09Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-03T06:10:00Z",
-      "updated_at": "2026-12-03T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
       "id": "766ca12d5eedaff8a603",
       "headline": "Jukan questions Grok's apparent reliance on Opus 5.5 for agentic AI",
       "bullets": [
@@ -2225,6 +2901,199 @@
       "updated_at": "2026-12-03T06:10:00Z",
       "revision": 1,
       "source_category": "Twitter"
+    },
+    {
+      "id": "c71926cc9b08086c9a42",
+      "headline": "Tesla reportedly discusses Intel Foundry as a fallback if Terafab is delayed",
+      "bullets": [
+        "The Information, as summarized by ZDNet Korea, says Tesla and Intel discussed using Intel Foundry to make Tesla AI chips if Terafab’s production schedule slips.",
+        "The discussions reportedly cover chips for autonomous driving while Terafab builds its own manufacturing capacity; no foundry order is confirmed.",
+        "The report says Tesla has also discussed TSMC, but that prospect may have weakened as the companies differ over process-technology control."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Tesla"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Intel"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "TSMC"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Foundry · Compute · Supply Chain",
+      "categories": [
+        "Foundry",
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 78,
+      "priority": "High",
+      "score_reason": "A potential foundry relationship between Tesla and Intel would be strategically significant, though discussions remain unconfirmed.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261203014508",
+          "name": "ZDNet Korea",
+          "published_at": "2026-12-02T23:39:12Z"
+        },
+        {
+          "url": "https://x.com/qq_timmy/status/2128283312351523128",
+          "name": "@qq_timmy",
+          "published_at": "2026-12-03T00:20:57Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/qq_timmy/status/2128283312351523128",
+          "handle": "qq_timmy",
+          "published_at": "2026-12-03T00:20:57Z"
+        }
+      ],
+      "published_at": "2026-12-02T23:39:12Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T06:10:00Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 2
+    },
+    {
+      "id": "d57511be93d13c1a90f9",
+      "headline": "Lawmakers say Nvidia’s Jensen Huang acknowledged chip diversions to China",
+      "bullets": [
+        "Nvidia CEO Jensen Huang acknowledged in a US House interview that some Nvidia chips had been diverted to China, according to lawmakers’ statements and coverage of the closed-door hearing.",
+        "Lawmakers accused Huang of “willful blindness” on export-control and national-security issues; Huang reportedly said Nvidia complied with US law and that he relied on the company’s general counsel for compliance.",
+        "The reports also say Huang lacked recall of details about Megaspeed. The claims are attributed to lawmakers and media coverage; the interview transcript was not supplied."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Nvidia"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Megaspeed"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · China Supply Chain · Supply Chain",
+      "categories": [
+        "Compute",
+        "China Supply Chain",
+        "Supply Chain"
+      ],
+      "importance": 80,
+      "priority": "Critical",
+      "score_reason": "Congressional scrutiny of chip diversions could affect Nvidia, export-control enforcement and China-related semiconductor sales.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.etnews.com/20261203000009",
+          "name": "ETNews",
+          "published_at": "2026-12-02T23:12:02Z"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
+          "name": "Tom’s Hardware",
+          "published_at": "2026-12-02T12:53:04Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2127948342747435192",
+          "name": "@pequityresearch",
+          "published_at": "2026-12-02T02:09:54Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2127953361706099141",
+          "name": "@pequityresearch",
+          "published_at": "2026-12-02T02:29:51Z"
+        },
+        {
+          "url": "https://x.com/i/web/status/2127948342747435192",
+          "name": "x.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/pequityresearch/status/2127948342747435192",
+          "handle": "pequityresearch",
+          "published_at": "2026-12-02T02:09:54Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2127953361706099141",
+          "handle": "pequityresearch",
+          "published_at": "2026-12-02T02:29:51Z"
+        }
+      ],
+      "published_at": "2026-12-02T23:12:02Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-02T06:10:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 2
+    },
+    {
+      "id": "7d3b9167b077f28c3e2a",
+      "headline": "US Justice Department subpoenas Nvidia in probe of alleged chip smuggling",
+      "bullets": [
+        "The US Justice Department subpoenaed Nvidia in a probe into alleged AI-chip smuggling to China involving customer Megaspeed, according to reports cited by ETNews.",
+        "Attorney General Todd Blanche said Nvidia was not a target and was cooperating; the company also said it was responding to government information requests.",
+        "The report says the House and Senate were pursuing separate inquiries into chip export controls and related matters."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Nvidia"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Megaspeed"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · China Supply Chain · Supply Chain",
+      "categories": [
+        "Compute",
+        "China Supply Chain",
+        "Supply Chain"
+      ],
+      "importance": 73,
+      "priority": "High",
+      "score_reason": "A federal investigation and congressional inquiries pose material compliance and export-control implications for a leading AI-chip supplier.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.etnews.com/20261203000007",
+          "name": "ETNews",
+          "published_at": "2026-12-02T23:03:33Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2127955581864464618",
+          "name": "@pequityresearch",
+          "published_at": "2026-12-02T02:38:40Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/pequityresearch/status/2127955581864464618",
+          "handle": "pequityresearch",
+          "published_at": "2026-12-02T02:38:40Z"
+        }
+      ],
+      "published_at": "2026-12-02T23:03:33Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-02T06:10:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 2
     },
     {
       "id": "f236222129cc26ae3cf5",
@@ -2354,6 +3223,76 @@
       "source_category": "Twitter"
     },
     {
+      "id": "e614ed59cc4a9ae6e762",
+      "headline": "TrendForce reports 25.2% quarterly growth in NAND suppliers’ revenue",
+      "bullets": [
+        "TrendForce said global NAND suppliers’ combined third-quarter 2026 revenue was $86.25 billion, up 25.2% sequentially, as AI-server demand for enterprise SSDs strengthened.",
+        "Kioxia’s revenue rose 40% quarter over quarter, returning it to third place; Samsung remained first and SK Hynix second, according to the coverage.",
+        "TrendForce expects NAND prices to rise further in Q4 2026. It said long-term contracts had already secured about half of next year’s production for most suppliers, while higher component costs were weighing on lower-end phone and PC demand."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "TrendForce"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Samsung Electronics"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SK Hynix"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Kioxia"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Micron Technology"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SanDisk"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · NAND · Supply Chain",
+      "categories": [
+        "Compute",
+        "NAND",
+        "Supply Chain"
+      ],
+      "importance": 70,
+      "priority": "High",
+      "score_reason": "Standalone TrendForce-based market research documents strong enterprise-storage demand, supplier rankings and price direction.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://sedaily.com/article/20122019",
+          "name": "Seoul Economic Daily",
+          "published_at": "2026-12-02T21:30:00Z"
+        },
+        {
+          "url": "https://www.ctee.com.tw/news/20261203700175-430501",
+          "name": "CTEE",
+          "published_at": "2026-12-02T16:00:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-02T21:30:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
       "id": "781816e63d3da9a70e41",
       "headline": "Jefferies forecasts rapid growth in installed compute capacity through 2028",
       "bullets": [
@@ -2397,6 +3336,211 @@
       "updated_at": "2026-12-03T06:10:00Z",
       "revision": 1,
       "source_category": "Twitter"
+    },
+    {
+      "id": "4a07fd5c2c0cc082a76c",
+      "headline": "AMD warns memory costs will pressure client products and redirect supply toward servers",
+      "bullets": [
+        "AMD CTO Mark Papermaster said rising memory prices would weigh on the company’s client product lineup and forecast sequential declines in client-market units next year.",
+        "He said weaker client demand could free up more memory for servers. AMD CFO Jean Hu separately said the company expects to double data-center revenue next year and more than double data-center GPU revenue."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "AMD"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · DRAM · Supply Chain",
+      "categories": [
+        "Compute",
+        "DRAM",
+        "Supply Chain"
+      ],
+      "importance": 67,
+      "priority": "High",
+      "score_reason": "The comments connect a major memory shortage to client-compute demand and server allocation.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage",
+          "name": "Tom’s Hardware",
+          "published_at": "2026-12-02T21:00:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-02T21:00:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "2655afee894c76a779ae",
+      "headline": "Samsung’s Taylor fab is fully booked, with foundry profits forecast from 2028",
+      "bullets": [
+        "Samsung Semiconductor Foundry’s Taylor Fab 1 is expected to begin mass production early next year, and the report says its production capacity is already allocated to customers.",
+        "The article says depreciation on Samsung’s more-than-$17 billion investment will weigh on results from next year, with foundry profitability expected from 2028.",
+        "The fab is expected to make 2nm chips including Tesla AI processors. Samsung’s 4nm-based HBM4 base dies and a planned 2nm HBM5 base die could also support foundry utilization."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Samsung Electronics"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Tesla"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · DRAM · Supply Chain",
+      "categories": [
+        "Compute",
+        "DRAM",
+        "Supply Chain"
+      ],
+      "importance": 69,
+      "priority": "High",
+      "score_reason": "The report updates capacity allocation, a major US fab’s ramp and the expected path to profitability.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.mt.co.kr/industry/2026/12/03/2026120215594629571",
+          "name": "www.mt.co.kr",
+          "published_at": null
+        },
+        {
+          "url": "https://x.com/jukan05/status/2128260277032595489",
+          "name": "@jukan05",
+          "published_at": "2026-12-02T22:49:25Z"
+        },
+        {
+          "url": "https://x.com/dnystedt/status/2128280300656689593",
+          "name": "@dnystedt",
+          "published_at": "2026-12-03T00:08:59Z"
+        },
+        {
+          "url": "https://x.com/qq_timmy/status/2128285067709726831",
+          "name": "@qq_timmy",
+          "published_at": "2026-12-03T00:27:56Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/jukan05/status/2128260277032595489",
+          "handle": "jukan05",
+          "published_at": "2026-12-02T22:49:25Z"
+        },
+        {
+          "url": "https://x.com/dnystedt/status/2128280300656689593",
+          "handle": "dnystedt",
+          "published_at": "2026-12-03T00:08:59Z"
+        },
+        {
+          "url": "https://x.com/qq_timmy/status/2128285067709726831",
+          "handle": "qq_timmy",
+          "published_at": "2026-12-03T00:27:56Z"
+        }
+      ],
+      "published_at": "2026-12-02T20:30:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T06:10:00Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 2
+    },
+    {
+      "id": "363eca4fe01155679e38",
+      "headline": "AI-server suppliers face cash-flow strain as export reviews delay shipments",
+      "bullets": [
+        "A Nikkei report summarized by Taiwan’s Economic Daily says nine of the ten tracked AI-server suppliers recorded negative cumulative free cash flow in the first three quarters, while all ten had inventories at multi-year highs.",
+        "The report says tighter US export reviews have delayed shipments, with some orders awaiting re-clearance for eight weeks or more. Suppliers are reportedly requiring 50%–100% customer prepayments in some cases.",
+        "Negative free cash flow does not by itself mean losses or insolvency; Foxconn said operating cash flow was sufficient for its needs."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Nvidia"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Foxconn"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Quanta Computer"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Wistron"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Wiwynn"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Pegatron"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Inventec"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Compal"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Super Micro Computer"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Gigabyte"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "ASUS"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · China Supply Chain · Supply Chain",
+      "categories": [
+        "Compute",
+        "China Supply Chain",
+        "Supply Chain"
+      ],
+      "importance": 74,
+      "priority": "High",
+      "score_reason": "The reported cash and shipment pressures affect a broad group of major AI-server suppliers and customers.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://money.udn.com/money/story/5612/9916602",
+          "name": "Economic Daily (UDN)",
+          "published_at": "2026-12-02T20:08:03Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-02T20:08:03Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
     },
     {
       "id": "ab1ba86a329b5d797713",
@@ -2508,6 +3652,71 @@
       "source_category": "Twitter"
     },
     {
+      "id": "5914d30364140aaa6e70",
+      "headline": "TrendForce sees HBM prices rising 122% next year as memory supply stays tight",
+      "bullets": [
+        "TrendForce’s forecast, reported by MoneyToday, puts next year’s HBM average selling price 122% above this year’s, with HBM4 rising from 31% to 51% of shipments.",
+        "The same report says KB Securities sees DRAM demand coverage at only 50%–60% and NAND at 60%–70%; it forecasts Samsung’s HBM average selling price rising about 150% next year.",
+        "A separate report says memory inventories have fallen below ten days. These are attributed estimates and market reports, not independently verified measurements."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "TrendForce"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Samsung Electronics"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SK Hynix"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "KB Securities"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · DRAM · NAND",
+      "categories": [
+        "Compute",
+        "DRAM",
+        "NAND"
+      ],
+      "importance": 70,
+      "priority": "High",
+      "score_reason": "The pricing forecast and reported supply coverage point to persistent tightness in a critical AI-memory market.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://sedaily.com/article/20121828",
+          "name": "Seoul Economic Daily",
+          "published_at": "2026-12-02T06:05:50Z"
+        },
+        {
+          "url": "https://www.mt.co.kr/industry/2026/12/03/2026120219324029871",
+          "name": "MoneyToday",
+          "published_at": "2026-12-02T18:44:00Z"
+        },
+        {
+          "url": "https://www.mt.co.kr/industry/2026/12/02/2026120213300880685",
+          "name": "MoneyToday",
+          "published_at": "2026-12-02T07:50:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-02T18:44:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
       "id": "cdc7016ed58f28e009d8",
       "headline": "Chinese companies reportedly ordered more than 10 million Nvidia RTX PRO 5500 chips",
       "bullets": [
@@ -2557,6 +3766,341 @@
       "updated_at": "2026-12-03T06:10:00Z",
       "revision": 1,
       "source_category": "Twitter"
+    },
+    {
+      "id": "a5b98005b241983eff55",
+      "headline": "Trump and Nvidia’s Jensen Huang may attend TSMC’s Arizona groundbreaking",
+      "bullets": [
+        "CTEE, citing MS NOW and an unnamed source, says President Trump and Nvidia CEO Jensen Huang are considering appearing together at TSMC’s Arizona expansion groundbreaking on Friday, Dec. 4.",
+        "Their attendance and any private meeting remain unconfirmed; other technology executives were also invited."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "TSMC"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Nvidia"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Foundry · Compute · Supply Chain",
+      "categories": [
+        "Foundry",
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 55,
+      "priority": "Medium",
+      "score_reason": "A high-profile but tentative appearance at a major foundry expansion event.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.ctee.com.tw/news/20261203700437-430501",
+          "name": "CTEE",
+          "published_at": "2026-12-02T16:00:00Z"
+        },
+        {
+          "url": "https://x.com/dnystedt/status/2128281594448511061",
+          "name": "@dnystedt",
+          "published_at": "2026-12-03T00:14:08Z"
+        },
+        {
+          "url": "https://www.ms.now/news/trump-huang-nividia-chips-china-semiconductor-spy",
+          "name": "www.ms.now",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/dnystedt/status/2128281594448511061",
+          "handle": "dnystedt",
+          "published_at": "2026-12-03T00:14:08Z"
+        }
+      ],
+      "published_at": "2026-12-02T16:00:00Z",
+      "date_precision": "day",
+      "first_seen_at": "2026-12-03T06:10:00Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 2
+    },
+    {
+      "id": "055a6437a390ab6d3cee",
+      "headline": "AWS says Trainium4 will deliver 10× its predecessor’s compute performance",
+      "bullets": [
+        "AWS CEO Matt Garman said Trainium4 is expected to deliver ten times the compute performance of its predecessor; Trainium4-based systems are planned to enter production in the second half of 2027.",
+        "AWS also reiterated plans to deploy an additional two million Nvidia GPUs over the next two years. The supplied report gives no further Trainium4 specifications."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Amazon Web Services"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Nvidia"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · DRAM · Supply Chain",
+      "categories": [
+        "Compute",
+        "DRAM",
+        "Supply Chain"
+      ],
+      "importance": 80,
+      "priority": "Critical",
+      "score_reason": "A major hyperscaler disclosed a large performance target, a production timetable and substantial GPU deployment plans.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.ctee.com.tw/news/20261203700080-430501",
+          "name": "CTEE",
+          "published_at": "2026-12-02T16:00:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-02T16:00:00Z",
+      "date_precision": "day",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "59f3535c423ed3f1d056",
+      "headline": "Nanya leases land for a planned 3D packaging and test plant",
+      "bullets": [
+        "Nanya Technology leased about 56,200 pyeong of land in Pingtung for a planned 3D wafer-packaging and testing plant; the reported land-use asset is about NT$647 million.",
+        "The company did not disclose the plant’s capital expenditure or capacity. The report says Nanya’s existing monthly capacity is about 60,000–65,000 wafers and is fully loaded.",
+        "The report also cites long-term supply agreements covering an estimated 50%–70% of Nanya’s shipments."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Nanya Technology"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "DRAM · Advanced Packaging · Supply Chain",
+      "categories": [
+        "DRAM",
+        "Advanced Packaging",
+        "Supply Chain"
+      ],
+      "importance": 66,
+      "priority": "High",
+      "score_reason": "The site lease adds a distinct new facility milestone to existing coverage of Nanya’s capacity plans.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.ctee.com.tw/news/20261203700309-430501",
+          "name": "www.ctee.com.tw",
+          "published_at": null
+        },
+        {
+          "url": "https://x.com/dnystedt/status/2128280594706845893",
+          "name": "@dnystedt",
+          "published_at": "2026-12-03T00:10:09Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/dnystedt/status/2128280594706845893",
+          "handle": "dnystedt",
+          "published_at": "2026-12-03T00:10:09Z"
+        }
+      ],
+      "published_at": "2026-12-02T16:00:00Z",
+      "date_precision": "day",
+      "first_seen_at": "2026-12-03T06:10:00Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 2
+    },
+    {
+      "id": "879e5e496a25f8e7768a",
+      "headline": "Marvell raises fiscal 2028 revenue outlook above $22 billion",
+      "bullets": [
+        "Marvell reported better-than-expected fiscal 2027 third-quarter results and raised its fiscal 2028 revenue outlook to more than $22 billion, according to CTEE.",
+        "The report says Marvell expects fiscal 2028 data-center and custom-chip revenue to each more than double year over year.",
+        "The supplied coverage does not provide the quarter’s reported revenue or detailed forecast assumptions."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Marvell"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 72,
+      "priority": "High",
+      "score_reason": "The raised outlook reflects strong demand for data-center and custom-compute silicon at a major chip supplier.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.ctee.com.tw/news/20261203700087-430501",
+          "name": "CTEE",
+          "published_at": "2026-12-02T16:00:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-02T16:00:00Z",
+      "date_precision": "day",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "526f5bcda63109d19c20",
+      "headline": "Nvidia and SpaceX design an orbital AI-computing platform based on Vera Rubin",
+      "bullets": [
+        "Nvidia and SpaceX announced an orbital computing platform based on Nvidia’s Vera Rubin NVL72, with 72 Rubin GPUs and 36 Vera CPUs linked by NVLink.",
+        "The system is designed for radiation tolerance, error recovery and reduced size; Nvidia says it can deliver similar compute density in one-third the volume of a ground system. SpaceX will provide satellite infrastructure and Nvidia the accelerated-computing platform.",
+        "The companies say the system will process satellite data in orbit for applications including disaster response and climate monitoring. The report gives no deployment date."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Nvidia"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SpaceX"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · Advanced Packaging · Supply Chain",
+      "categories": [
+        "Compute",
+        "Advanced Packaging",
+        "Supply Chain"
+      ],
+      "importance": 77,
+      "priority": "High",
+      "score_reason": "The collaboration extends a next-generation AI-compute platform into a new deployment environment.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=66244",
+          "name": "TheLec",
+          "published_at": "2026-12-02T13:51:41Z"
+        },
+        {
+          "url": "https://x.com/qq_timmy/status/2127922341124645306",
+          "name": "@qq_timmy",
+          "published_at": "2026-12-02T00:26:35Z"
+        },
+        {
+          "url": "https://x.com/qq_timmy/status/2127915517075914995",
+          "name": "@qq_timmy",
+          "published_at": "2026-12-01T23:59:28Z"
+        },
+        {
+          "url": "https://x.com/i/web/status/2127873079305277699",
+          "name": "x.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/qq_timmy/status/2127922341124645306",
+          "handle": "qq_timmy",
+          "published_at": "2026-12-02T00:26:35Z"
+        },
+        {
+          "url": "https://x.com/qq_timmy/status/2127915517075914995",
+          "handle": "qq_timmy",
+          "published_at": "2026-12-01T23:59:28Z"
+        }
+      ],
+      "published_at": "2026-12-02T13:51:41Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-02T06:10:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 2
+    },
+    {
+      "id": "03a013a805f6a6b6dd79",
+      "headline": "Nvidia and Cerebras develop a disaggregated inference system",
+      "bullets": [
+        "Nvidia and Cerebras plan a disaggregated inference system that assigns prompt processing to Nvidia GB300 NVL72 systems and token generation to Cerebras CS-3 wafer-scale engines.",
+        "Nvidia’s Dynamo software will coordinate the systems; the companies say the architecture is intended to increase throughput per megawatt and token-generation speed.",
+        "Initial solutions were expected through Cerebras Cloud by the end of 2026, with customer data-center deployments also underway. The companies plan to extend the system to Vera Rubin and later Cerebras products."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Nvidia"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Cerebras"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 72,
+      "priority": "High",
+      "score_reason": "The partnership combines two distinct compute architectures to target inference throughput and efficiency.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=66280",
+          "name": "TheLec",
+          "published_at": "2026-12-02T13:51:30Z"
+        },
+        {
+          "url": "https://x.com/dnystedt/status/2127942165657796995",
+          "name": "@dnystedt",
+          "published_at": "2026-12-02T01:45:22Z"
+        },
+        {
+          "url": "https://x.com/jukan05/status/2127834918751535306",
+          "name": "@jukan05",
+          "published_at": "2026-12-01T18:39:12Z"
+        },
+        {
+          "url": "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-nvidia-collaborate-accelerate-agentic-inference",
+          "name": "investors.cerebras.ai",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/dnystedt/status/2127942165657796995",
+          "handle": "dnystedt",
+          "published_at": "2026-12-02T01:45:22Z"
+        },
+        {
+          "url": "https://x.com/jukan05/status/2127834918751535306",
+          "handle": "jukan05",
+          "published_at": "2026-12-01T18:39:12Z"
+        }
+      ],
+      "published_at": "2026-12-02T13:51:30Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-02T06:10:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 2
     },
     {
       "id": "dcec04184e0f895134fc",
@@ -2799,6 +4343,349 @@
           "text_truncated": false
         }
       ]
+    },
+    {
+      "id": "ccc72c4f8c5554f92e67",
+      "headline": "Samsung targets next year for a 4MW AI-data-center cooling unit",
+      "bullets": [
+        "Samsung Electronics is developing a 4MW coolant distribution unit for AI data centers through its HVAC subsidiary FläktGroup, with mass production targeted for next year.",
+        "The unit is designed for liquid-cooled systems serving high-power AI racks; the report says Nvidia’s Vera Rubin racks are expected to draw 230kW each.",
+        "The article says FläktGroup is seeking customer certification. LG Electronics is also pursuing a 4MW CDU, while Carrier has announced a 5MW product."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Samsung Electronics"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "FläktGroup"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Nvidia"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "LG Electronics"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 68,
+      "priority": "High",
+      "score_reason": "The new cooling capacity addresses the sharp increase in power and thermal demands of next-generation AI racks.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://sedaily.com/article/20121972",
+          "name": "Seoul Economic Daily",
+          "published_at": "2026-12-02T09:09:47Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-02T09:09:47Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "77c094681f4e31fc454a",
+      "headline": "Amazon launches open-weight Ergo and details its Trainium3SR inference system",
+      "bullets": [
+        "AWS unveiled Ergo, an open-weight model with 1.1 trillion total parameters and 55 billion active per token, designed for enterprise agents and software development.",
+        "AWS says Ergo is 50% faster and 10% cheaper per software-development task than Moonshot AI’s Kimi K3.1 Pro in its own test; the article gives results of 14.3 minutes and $1.41 per task for Ergo versus 21.7 minutes and $1.58 for Kimi.",
+        "AWS also announced Trainium3SR, an inference system pairing Trainium3 prompt processing with SRAM-based token generation. AWS says Ergo can reach up to 2,200 tokens per second on the system."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Amazon Web Services"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Moonshot AI"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · Models",
+      "categories": [
+        "Compute",
+        "Models"
+      ],
+      "importance": 73,
+      "priority": "High",
+      "score_reason": "The announcement combines a major cloud provider’s new open-weight model with a specialized inference system and comparative performance claims.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.hankookilbo.com/news/article/A2026120217060005763",
+          "name": "Hankook Ilbo",
+          "published_at": "2026-12-02T08:52:00Z"
+        },
+        {
+          "url": "https://x.com/qq_timmy/status/2127921870452457599",
+          "name": "@qq_timmy",
+          "published_at": "2026-12-02T00:24:43Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2127830595841712381",
+          "name": "@zephyr_z9",
+          "published_at": "2026-12-01T18:22:01Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2127949432457191696",
+          "name": "@zephyr_z9",
+          "published_at": "2026-12-02T02:14:14Z"
+        },
+        {
+          "url": "http://aboutamazon.com/amazon-ergo",
+          "name": "aboutamazon.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/qq_timmy/status/2127921870452457599",
+          "handle": "qq_timmy",
+          "published_at": "2026-12-02T00:24:43Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2127830595841712381",
+          "handle": "zephyr_z9",
+          "published_at": "2026-12-01T18:22:01Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2127949432457191696",
+          "handle": "zephyr_z9",
+          "published_at": "2026-12-02T02:14:14Z"
+        }
+      ],
+      "published_at": "2026-12-02T08:52:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-02T06:10:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 2
+    },
+    {
+      "id": "39b9f2620a33e046ca0e",
+      "headline": "TrendForce sees MLCC shortages spreading from AI servers to CPU power circuits",
+      "bullets": [
+        "TrendForce says AI-server MLCC orders are expected to rise about 5% sequentially in Q1 2027, while consumer-electronics makers face shortages and have seen notebook-component safety-stock coverage fall to about 60% from 90%.",
+        "The report says MLCC lead times have reached about 40 weeks, roughly five weeks longer than a month earlier, and the supply shortfall has spread from GPU boards to CPU power circuits.",
+        "TrendForce expects contract prices to rise again in Q1 2027 and says tightness may persist through at least the first half of the year."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "TrendForce"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Samsung Electro-Mechanics"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Murata Manufacturing"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 68,
+      "priority": "High",
+      "score_reason": "The reported shortage and extended lead times affect a broad range of AI-server and consumer-electronics supply chains.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.mt.co.kr/industry/2026/12/02/2026120214001652082",
+          "name": "MoneyToday",
+          "published_at": "2026-12-02T08:30:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-02T08:30:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
+    },
+    {
+      "id": "332502383d152268e917",
+      "headline": "Nvidia’s chip-location checks may not identify end users, analysts warn",
+      "bullets": [
+        "Nvidia said it will require non-US AI-cloud providers to use Fleet Intelligence software to help verify the location and authenticity of exported AI chips.",
+        "The report cites Georgetown’s CSET assessment that latency-based location estimates may be no more accurate than about 20 miles even under ideal conditions, insufficient to distinguish nearby data centers.",
+        "The analysis says location checks cannot establish who is actually using a chip, and existing devices may require user-installed updates. Nvidia’s tracking initiative is not proof that chip diversion can be prevented."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Nvidia"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · China Supply Chain · Supply Chain",
+      "categories": [
+        "Compute",
+        "China Supply Chain",
+        "Supply Chain"
+      ],
+      "importance": 69,
+      "priority": "High",
+      "score_reason": "The report adds concrete limits to a compliance measure aimed at preventing diversion of advanced chips.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.hankookilbo.com/news/article/A2026120214100002901",
+          "name": "Hankook Ilbo",
+          "published_at": "2026-12-02T07:24:00Z"
+        },
+        {
+          "url": "https://m.etnews.com/20261201000027",
+          "name": "ETNews",
+          "published_at": "2026-12-01T00:07:32Z"
+        },
+        {
+          "url": "https://money.udn.com/money/story/5612/9911874",
+          "name": "Economic Daily (UDN)",
+          "published_at": "2026-11-30T17:33:08Z"
+        },
+        {
+          "url": "https://www.eet-china.com/news/202612017077.html",
+          "name": "EET China",
+          "published_at": "2026-12-01T03:11:59Z"
+        },
+        {
+          "url": "https://www.eet-china.com/news/202612013487.html",
+          "name": "EET China",
+          "published_at": "2026-12-01T01:17:49Z"
+        },
+        {
+          "url": "https://x.com/dnystedt/status/2127593986420515079",
+          "name": "@dnystedt",
+          "published_at": "2026-12-01T02:41:49Z"
+        },
+        {
+          "url": "https://x.com/dnystedt/status/2127565771882766726",
+          "name": "@dnystedt",
+          "published_at": "2026-12-01T00:49:42Z"
+        },
+        {
+          "url": "https://x.com/i/web/status/2127473986133184694",
+          "name": "x.com",
+          "published_at": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=IapWHdAgqwo",
+          "name": "www.youtube.com",
+          "published_at": null
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2025-05-17/nvidia-ceo-sees-no-evidence-of-ai-chip-diversion-into-china",
+          "name": "www.bloomberg.com",
+          "published_at": null
+        },
+        {
+          "url": "https://fortune.com/2025/10/19/jensen-huang-nvidia-china-market-share-ai-chips-trump-trade-war/",
+          "name": "fortune.com",
+          "published_at": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=9VBO5pVcHr8",
+          "name": "www.youtube.com",
+          "published_at": null
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/29/nvidia-jensen-huang-chinese-intelligence-asset.html",
+          "name": "www.cnbc.com",
+          "published_at": null
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-10-29/nvidia-ceo-says-ties-to-company-under-spying-probe-were-normal",
+          "name": "www.bloomberg.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/dnystedt/status/2127593986420515079",
+          "handle": "dnystedt",
+          "published_at": "2026-12-01T02:41:49Z"
+        },
+        {
+          "url": "https://x.com/dnystedt/status/2127565771882766726",
+          "handle": "dnystedt",
+          "published_at": "2026-12-01T00:49:42Z"
+        }
+      ],
+      "published_at": "2026-12-02T07:24:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-01T06:10:00Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 3
+    },
+    {
+      "id": "547ea46531b90b0055c7",
+      "headline": "OCI signs KRW806.5 billion semiconductor-polysilicon supply deal with SK Siltron",
+      "bullets": [
+        "OCI signed a six-year, KRW806.5 billion agreement to supply semiconductor-grade polysilicon to SK Siltron from 2029 through 2034.",
+        "OCI also increased the value of an existing long-term agreement by about KRW28.5 billion, to KRW631.9 billion.",
+        "OCI says it is South Korea’s only producer of semiconductor-grade polysilicon, with annual capacity of 4,700 tonnes at its Gunsan plant."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "OCI"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SK Siltron"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Materials & Inputs · Supply Chain",
+      "categories": [
+        "Materials & Inputs",
+        "Supply Chain"
+      ],
+      "importance": 65,
+      "priority": "High",
+      "score_reason": "A long-term supply contract secures a critical semiconductor wafer input and extends an established supplier relationship.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.mt.co.kr/industry/2026/12/02/2026120215523557902",
+          "name": "MoneyToday",
+          "published_at": "2026-12-02T06:59:47Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-02T06:59:47Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-03T05:30:01Z",
+      "updated_at": "2026-12-03T05:30:01Z",
+      "revision": 1
     },
     {
       "id": "8bd8e6e6ceeb1585e6c8",
@@ -3801,52 +5688,6 @@
       "source_category": "Twitter"
     },
     {
-      "id": "7d3b9167b077f28c3e2a",
-      "headline": "Nvidia receives DOJ subpoenas in export-control investigations",
-      "bullets": [
-        "Bloomberg reports that the US Justice Department has sent Nvidia subpoenas in recent weeks as part of criminal investigations into alleged violations of US export-control laws.",
-        "People familiar with the matter said Nvidia is viewed as a potential witness, not a focus of the probes; some information requests date back months."
-      ],
-      "companies": [
-        {
-          "ticker": "NVDA",
-          "aliases": [],
-          "name": "Nvidia"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · China Supply Chain · Supply Chain",
-      "categories": [
-        "Compute",
-        "China Supply Chain",
-        "Supply Chain"
-      ],
-      "importance": 78,
-      "priority": "High",
-      "score_reason": "The reported subpoenas concern investigations into chip-export controls and involve a major supplier, while the report says Nvidia is not the investigation's focus.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2127955581864464618",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-02T02:38:40Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2127955581864464618",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-02T02:38:40Z"
-        }
-      ],
-      "published_at": "2026-12-02T02:38:40Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-02T06:10:01Z",
-      "updated_at": "2026-12-02T06:10:01Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
       "id": "01ef93fffbaa1d9c84a9",
       "headline": "OnePlus teases a performance-focused Turbo 7 Pro launch this month",
       "bullets": [
@@ -3902,72 +5743,6 @@
           "text_truncated": false
         }
       ]
-    },
-    {
-      "id": "d57511be93d13c1a90f9",
-      "headline": "US lawmakers question Nvidia CEO's account of China-related contacts and chip smuggling",
-      "bullets": [
-        "A post relaying Associated Press coverage says Congressman Brian Mast stated that Nvidia CEO Jensen Huang acknowledged chips were being smuggled through Southeast Asia and said selling Blackwell chips to China would be beneficial if the US government allowed it.",
-        "A separate excerpt says Congressman John Moolenaar was unconvinced by Huang's account that he met Alice Huang through his sales team, citing other connections. These are lawmakers' reported comments, not independently established findings."
-      ],
-      "companies": [
-        {
-          "ticker": "NVDA",
-          "aliases": [],
-          "name": "Nvidia"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Associated Press"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · China Supply Chain · Supply Chain",
-      "categories": [
-        "Compute",
-        "China Supply Chain",
-        "Supply Chain"
-      ],
-      "importance": 75,
-      "priority": "High",
-      "score_reason": "Reported congressional comments concern export-control enforcement, chip smuggling and Nvidia's China business.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2127948342747435192",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-02T02:09:54Z"
-        },
-        {
-          "url": "https://x.com/pequityresearch/status/2127953361706099141",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-02T02:29:51Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2127948342747435192",
-          "name": "x.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2127948342747435192",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-02T02:09:54Z"
-        },
-        {
-          "url": "https://x.com/pequityresearch/status/2127953361706099141",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-02T02:29:51Z"
-        }
-      ],
-      "published_at": "2026-12-02T02:29:51Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-02T06:10:01Z",
-      "updated_at": "2026-12-02T06:10:01Z",
-      "revision": 1,
-      "source_category": "Twitter"
     },
     {
       "id": "fb2a9a098b3d10c11640",
@@ -4026,77 +5801,6 @@
           "text_truncated": false
         }
       ]
-    },
-    {
-      "id": "77c094681f4e31fc454a",
-      "headline": "Amazon releases its 1.1-trillion-parameter open-weight Ergo model",
-      "bullets": [
-        "Amazon released Ergo, an open-weight mixture-of-experts model with 1.1 trillion total parameters and 55 billion active per token. Amazon says users can modify it, fine-tune it and use it in commercial products, on their own hardware or through Bedrock.",
-        "A cited post says Ergo uses a DeepSeek V3-style MoE architecture with hybrid grouped-query and sliding-window attention. It reports more than 400 output tokens per second on Trainium3, with a Trainium3SR Turbo mode reaching up to 2,200 tokens per second.",
-        "Zephyr described its score as decent but supplied no score in the captured text; no image-based result is included here."
-      ],
-      "companies": [
-        {
-          "ticker": "AMZN",
-          "aliases": [],
-          "name": "Amazon"
-        }
-      ],
-      "topic_tier": 3,
-      "topic": "Compute · Models",
-      "categories": [
-        "Compute",
-        "Models"
-      ],
-      "importance": 82,
-      "priority": "Critical",
-      "score_reason": "A substantial model release includes deployment options and reported inference performance on Amazon's hardware.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2127921870452457599",
-          "name": "@qq_timmy",
-          "published_at": "2026-12-02T00:24:43Z"
-        },
-        {
-          "url": "https://x.com/zephyr_z9/status/2127830595841712381",
-          "name": "@zephyr_z9",
-          "published_at": "2026-12-01T18:22:01Z"
-        },
-        {
-          "url": "https://x.com/zephyr_z9/status/2127949432457191696",
-          "name": "@zephyr_z9",
-          "published_at": "2026-12-02T02:14:14Z"
-        },
-        {
-          "url": "http://aboutamazon.com/amazon-ergo",
-          "name": "aboutamazon.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2127921870452457599",
-          "handle": "qq_timmy",
-          "published_at": "2026-12-02T00:24:43Z"
-        },
-        {
-          "url": "https://x.com/zephyr_z9/status/2127830595841712381",
-          "handle": "zephyr_z9",
-          "published_at": "2026-12-01T18:22:01Z"
-        },
-        {
-          "url": "https://x.com/zephyr_z9/status/2127949432457191696",
-          "handle": "zephyr_z9",
-          "published_at": "2026-12-02T02:14:14Z"
-        }
-      ],
-      "published_at": "2026-12-02T02:14:14Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-02T06:10:01Z",
-      "updated_at": "2026-12-02T06:10:01Z",
-      "revision": 1,
-      "source_category": "Twitter"
     },
     {
       "id": "155e0e11938725bbcabf",
@@ -4301,81 +6005,6 @@
         }
       ],
       "published_at": "2026-12-02T01:45:25Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-02T06:10:01Z",
-      "updated_at": "2026-12-02T06:10:01Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "03a013a805f6a6b6dd79",
-      "headline": "Cerebras and Nvidia announce a multi-year inference collaboration",
-      "bullets": [
-        "Cerebras and Nvidia announced a multi-year collaboration to accelerate disaggregated inference, saying demand for ultrafast inference currently exceeds supply.",
-        "Jukan revised his earlier interpretation: he now thinks the partnership has more to do with AMD's Helios situation than with Groq. That is his analysis, not a stated rationale from the companies."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Cerebras"
-        },
-        {
-          "ticker": "NVDA",
-          "aliases": [],
-          "name": "Nvidia"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "AMD"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Groq"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · Supply Chain",
-      "categories": [
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 84,
-      "priority": "Critical",
-      "score_reason": "A multi-year partnership addresses constrained inference capacity; Jukan's interpretation adds a distinct, attributed view of its motivation.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2127942165657796995",
-          "name": "@dnystedt",
-          "published_at": "2026-12-02T01:45:22Z"
-        },
-        {
-          "url": "https://x.com/jukan05/status/2127834918751535306",
-          "name": "@jukan05",
-          "published_at": "2026-12-01T18:39:12Z"
-        },
-        {
-          "url": "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-nvidia-collaborate-accelerate-agentic-inference",
-          "name": "investors.cerebras.ai",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2127942165657796995",
-          "handle": "dnystedt",
-          "published_at": "2026-12-02T01:45:22Z"
-        },
-        {
-          "url": "https://x.com/jukan05/status/2127834918751535306",
-          "handle": "jukan05",
-          "published_at": "2026-12-01T18:39:12Z"
-        }
-      ],
-      "published_at": "2026-12-02T01:45:22Z",
       "date_precision": "time",
       "first_seen_at": "2026-12-02T06:10:01Z",
       "updated_at": "2026-12-02T06:10:01Z",
@@ -4964,75 +6593,6 @@
         }
       ],
       "published_at": "2026-12-02T00:54:45Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-02T06:10:01Z",
-      "updated_at": "2026-12-02T06:10:01Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "526f5bcda63109d19c20",
-      "headline": "SpaceX and Nvidia outline an orbital NVL72 computing platform for 2027",
-      "bullets": [
-        "A post describing the SpaceX–Nvidia Kyber Galaxy platform says its NVL72 space version is one-third the size and weight of the original, connects 72 GPUs and 36 CPUs without cables, and includes radiation protection, automatic recovery from soft errors and liquid cooling. First launch is planned for 2027.",
-        "A separate sell-side summary says the system uses an 84-layer midplane PCB in place of cable cartridges, with 16 SOCAMM memory modules and four SSDs per compute board. It estimates CCL material ASP above $5,000, versus about $1,100 for the prior architecture.",
-        "The posts describe a planned platform and supply-chain estimates; detailed GPU specifications were not provided."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "SpaceX"
-        },
-        {
-          "ticker": "NVDA",
-          "aliases": [],
-          "name": "Nvidia"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · DRAM · NAND · Materials & Inputs · Supply Chain",
-      "categories": [
-        "Compute",
-        "DRAM",
-        "NAND",
-        "Materials & Inputs",
-        "Supply Chain"
-      ],
-      "importance": 88,
-      "priority": "Critical",
-      "score_reason": "The proposed orbital system combines high-end compute, memory, storage and a specialized board design, with notable supply-chain implications.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2127922341124645306",
-          "name": "@qq_timmy",
-          "published_at": "2026-12-02T00:26:35Z"
-        },
-        {
-          "url": "https://x.com/qq_timmy/status/2127915517075914995",
-          "name": "@qq_timmy",
-          "published_at": "2026-12-01T23:59:28Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2127873079305277699",
-          "name": "x.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2127922341124645306",
-          "handle": "qq_timmy",
-          "published_at": "2026-12-02T00:26:35Z"
-        },
-        {
-          "url": "https://x.com/qq_timmy/status/2127915517075914995",
-          "handle": "qq_timmy",
-          "published_at": "2026-12-01T23:59:28Z"
-        }
-      ],
-      "published_at": "2026-12-02T00:26:35Z",
       "date_precision": "time",
       "first_seen_at": "2026-12-02T06:10:01Z",
       "updated_at": "2026-12-02T06:10:01Z",
@@ -6927,122 +8487,6 @@
       "first_seen_at": "2026-12-01T05:30:01Z",
       "updated_at": "2026-12-01T05:30:01Z",
       "revision": 1
-    },
-    {
-      "id": "332502383d152268e917",
-      "headline": "Nvidia expands chip-export compliance and GPU tracking controls",
-      "bullets": [
-        "Nvidia is expanding its export-control compliance program and requiring non-US neocloud providers to use Fleet Intelligence to help verify GPU inventory identity and location for audits, according to the company’s announcement as covered by the reports.",
-        "Nvidia also created chief compliance officer, chief security officer and global intelligence/national-security leadership roles. The chief compliance officer will report to the CEO and board; the security and intelligence leaders will report to the CEO. The compliance officer had not yet been named.",
-        "The reports say Fleet Intelligence covers more than 100,000 deployed data-center GPUs. One analysis cautions that inventory reporting and remote attestation do not themselves provide precise physical geolocation or a remote GPU shutdown mechanism."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Nvidia"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Bureau of Industry and Security"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · China Supply Chain · Supply Chain",
-      "categories": [
-        "Compute",
-        "China Supply Chain",
-        "Supply Chain"
-      ],
-      "importance": 80,
-      "priority": "Critical",
-      "score_reason": "The company is broadening controls over global GPU deployment and access in response to export-control and diversion concerns.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://m.etnews.com/20261201000027",
-          "name": "ETNews",
-          "published_at": "2026-12-01T00:07:32Z"
-        },
-        {
-          "url": "https://money.udn.com/money/story/5612/9911874",
-          "name": "Economic Daily (UDN)",
-          "published_at": "2026-11-30T17:33:08Z"
-        },
-        {
-          "url": "https://www.eet-china.com/news/202612017077.html",
-          "name": "EET China",
-          "published_at": "2026-12-01T03:11:59Z"
-        },
-        {
-          "url": "https://www.eet-china.com/news/202612013487.html",
-          "name": "EET China",
-          "published_at": "2026-12-01T01:17:49Z"
-        },
-        {
-          "url": "https://x.com/dnystedt/status/2127593986420515079",
-          "name": "@dnystedt",
-          "published_at": "2026-12-01T02:41:49Z"
-        },
-        {
-          "url": "https://x.com/dnystedt/status/2127565771882766726",
-          "name": "@dnystedt",
-          "published_at": "2026-12-01T00:49:42Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2127473986133184694",
-          "name": "x.com",
-          "published_at": null
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=IapWHdAgqwo",
-          "name": "www.youtube.com",
-          "published_at": null
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2025-05-17/nvidia-ceo-sees-no-evidence-of-ai-chip-diversion-into-china",
-          "name": "www.bloomberg.com",
-          "published_at": null
-        },
-        {
-          "url": "https://fortune.com/2025/10/19/jensen-huang-nvidia-china-market-share-ai-chips-trump-trade-war/",
-          "name": "fortune.com",
-          "published_at": null
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=9VBO5pVcHr8",
-          "name": "www.youtube.com",
-          "published_at": null
-        },
-        {
-          "url": "https://www.cnbc.com/2026/10/29/nvidia-jensen-huang-chinese-intelligence-asset.html",
-          "name": "www.cnbc.com",
-          "published_at": null
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-10-29/nvidia-ceo-says-ties-to-company-under-spying-probe-were-normal",
-          "name": "www.bloomberg.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2127593986420515079",
-          "handle": "dnystedt",
-          "published_at": "2026-12-01T02:41:49Z"
-        },
-        {
-          "url": "https://x.com/dnystedt/status/2127565771882766726",
-          "handle": "dnystedt",
-          "published_at": "2026-12-01T00:49:42Z"
-        }
-      ],
-      "published_at": "2026-12-01T03:11:59Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-01T06:10:00Z",
-      "updated_at": "2026-12-01T05:30:01Z",
-      "revision": 2
     },
     {
       "id": "545a2375d69e615f2abc",
@@ -272977,1551 +274421,6 @@
           "text_truncated": false
         }
       ]
-    },
-    {
-      "id": "57effe30c7ab2e58ec89",
-      "headline": "Lankun Micro CEO highlights OIO chips for AI interconnect bandwidth",
-      "bullets": [
-        "Jiwei.net quotes Lankun Micro CEO Dong Jingjing discussing optical interconnect chips based on OIO technology.",
-        "The article frames the chips as addressing the bandwidth bottleneck in AI computing."
-      ],
-      "companies": [
-        {
-          "name": "Lankun Micro",
-          "ticker": "",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · China Supply Chain",
-      "categories": [
-        "Compute",
-        "China Supply Chain"
-      ],
-      "importance": 67,
-      "priority": "High",
-      "score_reason": "Optical interconnects aimed at AI bandwidth constraints are relevant to data-center compute scaling, though the supplied post gives no performance or deployment data.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://m.weibo.cn/status/5343002751140451",
-          "name": "集微网官方微博",
-          "published_at": "2026-09-14T02:56:26Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-09-14T02:56:26Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T05:24:15Z",
-      "updated_at": "2026-09-14T05:24:15Z",
-      "revision": 1,
-      "source_category": "Weibo",
-      "weibo_posts": [
-        {
-          "source_category": "Weibo",
-          "source_name": "集微网官方微博",
-          "source_uid": "1862172703",
-          "source_quality": "INDUSTRY",
-          "external_post_id": "5343002751140451",
-          "published_at": "2026-09-14T02:56:26Z",
-          "original_text": "发布了头条文章：《澜昆微CEO董晶晶：OIO光互连芯片破解AI算力带宽墙》 澜昆微CEO董晶晶：OIO光互连芯片破解AI算力带宽墙",
-          "original_language": "zh",
-          "url": "https://m.weibo.cn/status/5343002751140451",
-          "images": [],
-          "retrieved_at": "2026-09-14T05:24:15Z",
-          "own_text_truncated": false,
-          "repost_truncated": false,
-          "reposted_text": "",
-          "text_truncated": false
-        }
-      ]
-    },
-    {
-      "id": "b39ebb8fc8ffcd84c27e",
-      "headline": "AAC Technologies debuts an AI microscope for semiconductor inspection",
-      "bullets": [
-        "AAC Technologies’ DEPTRA brand publicly showed its first self-developed depth-of-field digital microscope, the ADM-100, at CIOE.",
-        "The system combines optical hardware, intelligent algorithms and control software, with high-definition imaging, AI inspection and 2D and 3D measurement.",
-        "The product is positioned for semiconductor, new-energy, electronics and materials-research inspection applications."
-      ],
-      "companies": [
-        {
-          "name": "AAC Technologies",
-          "ticker": "02018",
-          "aliases": [
-            "DEPTRA"
-          ]
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "WFE",
-      "categories": [
-        "WFE"
-      ],
-      "importance": 73,
-      "priority": "High",
-      "score_reason": "A new inspection and metrology product targets semiconductor quality-control workflows and uses an integrated hardware-software stack.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://m.weibo.cn/status/5343000517675663",
-          "name": "集微网官方微博",
-          "published_at": "2026-09-14T02:47:34Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-09-14T02:47:34Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T05:24:15Z",
-      "updated_at": "2026-09-14T05:24:15Z",
-      "revision": 1,
-      "source_category": "Weibo",
-      "weibo_posts": [
-        {
-          "source_category": "Weibo",
-          "source_name": "集微网官方微博",
-          "source_uid": "1862172703",
-          "source_quality": "INDUSTRY",
-          "external_post_id": "5343000517675663",
-          "published_at": "2026-09-14T02:47:34Z",
-          "original_text": "【 #瑞声科技发布DEPTRA超景深AI数码显微镜# 】#瑞声科技 hk02018[股票]# #超景深AI数码显微镜# #DEPTRA# 近日，瑞声科技旗下 DEPTRA 品牌首款自研超景深数码显微镜 ADM-100在CIOE中国光博会上首次公开亮相。该产品实现光学硬件、智能算法、操控系统全链路自主研发，集高清成像、AI 智能检测、2D/3D 精准测量于一体，直击半导体、新能源、3C电子、材料科研等行业测景深不足、人工筛查效率低、高反光工件观测难等微观质检痛点，为高端微观检测领域提供自主可控的全新解决方案。 瑞声科技发布DEPTRA超景深AI数码显微镜",
-          "original_language": "zh",
-          "url": "https://m.weibo.cn/status/5343000517675663",
-          "images": [
-            "https://wx3.sinaimg.cn/mw2000/00221ubBly1ih308s92zqj60z90niwzp02.jpg"
-          ],
-          "retrieved_at": "2026-09-14T05:24:15Z",
-          "own_text_truncated": true,
-          "repost_truncated": false,
-          "reposted_text": "",
-          "text_truncated": false
-        }
-      ]
-    },
-    {
-      "id": "a1e2b33546c9e18fad9e",
-      "headline": "Samsung Electronics and SK Hynix reject KEPCO’s proposed five-year electricity prepayment",
-      "bullets": [
-        "KEPCO reportedly sought roughly 25 trillion won in advance electricity payments—about 20 trillion won from Samsung Electronics and 5 trillion won from SK Hynix—to fund grid expansion.",
-        "The companies declined after reviewing the proposal, citing the difficulty of committing several years of costs while semiconductor conditions remain cyclical.",
-        "The proposal was intended to accelerate power infrastructure for large semiconductor clusters, including Yongin."
-      ],
-      "companies": [
-        {
-          "name": "Samsung Electronics",
-          "ticker": "",
-          "aliases": []
-        },
-        {
-          "name": "SK Hynix",
-          "ticker": "",
-          "aliases": []
-        },
-        {
-          "name": "KEPCO",
-          "ticker": "",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · DRAM · Supply Chain",
-      "categories": [
-        "Compute",
-        "DRAM",
-        "Supply Chain"
-      ],
-      "importance": 91,
-      "priority": "Critical",
-      "score_reason": "A large financing dispute links semiconductor expansion, electricity availability and memory-cycle risk.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://www.eet-china.com/news/202609148081.html",
-          "name": "EET China",
-          "published_at": "2026-09-14T02:45:59Z"
-        },
-        {
-          "url": "https://www.munhwa.com/article/11616751",
-          "name": "Munhwa",
-          "published_at": "2026-09-14T02:29:11Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-09-14T02:45:59Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T05:00:01Z",
-      "updated_at": "2026-09-14T05:00:01Z",
-      "revision": 1
-    },
-    {
-      "id": "42e2f792212546763eed",
-      "headline": "Jiuwanli Future reports more than $100 million in seed and angel funding",
-      "bullets": [
-        "Jiwei.net reports that IC design-services provider Jiuwanli Future has completed seed and angel rounds totaling more than $100 million.",
-        "The reported backers include Sequoia China, Lenovo Capital and several semiconductor-focused investment firms."
-      ],
-      "companies": [
-        {
-          "name": "Jiuwanli Future",
-          "ticker": "",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "China Supply Chain · Supply Chain",
-      "categories": [
-        "China Supply Chain",
-        "Supply Chain"
-      ],
-      "importance": 64,
-      "priority": "High",
-      "score_reason": "The unusually large cumulative financing for an IC design-services company is material to China’s semiconductor startup funding environment.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://m.weibo.cn/status/5342995978913514",
-          "name": "集微网官方微博",
-          "published_at": "2026-09-14T02:29:32Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-09-14T02:29:32Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T05:24:15Z",
-      "updated_at": "2026-09-14T05:24:15Z",
-      "revision": 1,
-      "source_category": "Weibo",
-      "weibo_posts": [
-        {
-          "source_category": "Weibo",
-          "source_name": "集微网官方微博",
-          "source_uid": "1862172703",
-          "source_quality": "INDUSTRY",
-          "external_post_id": "5342995978913514",
-          "published_at": "2026-09-14T02:29:32Z",
-          "original_text": "【 #九万里未来完成种子轮及天使轮融资，累计规模超1亿美元，系集成电路设计服务商# 】 #九万里未来# 近日，九万里未来连续完成种子轮及天使轮融资，累计融资规模超过一亿美元，获得红杉中国、某头部财务基金、华业天成、蓝驰创投、联想创投、中科创星、武岳峰科创、华登高科等顶级财务及战略投资机构的鼎力支持，高鹄资本担任本次融资的独家财务顾问。 网页链接",
-          "original_language": "zh",
-          "url": "https://m.weibo.cn/status/5342995978913514",
-          "images": [
-            "https://wx2.sinaimg.cn/mw2000/00221ubBly1ih2zq0ird5j60p00go7hh02.jpg"
-          ],
-          "retrieved_at": "2026-09-14T05:24:15Z",
-          "own_text_truncated": true,
-          "repost_truncated": false,
-          "reposted_text": "",
-          "text_truncated": false
-        }
-      ]
-    },
-    {
-      "id": "ddc842233779f8e7f555",
-      "headline": "Micron Taiwan union rejects bonus package and threatens strike",
-      "bullets": [
-        "The union at Micron’s Taoyuan plant reportedly rejected a package including an NT$1 million appreciation bonus for each worker.",
-        "It is seeking a 15% profit-sharing system when the company is profitable and safeguards during down cycles.",
-        "The union reportedly objected to Micron issuing a press release before reaching an agreement through talks and threatened strike action."
-      ],
-      "companies": [
-        {
-          "name": "Micron Technology",
-          "ticker": "MU",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "DRAM · Supply Chain",
-      "categories": [
-        "DRAM",
-        "Supply Chain"
-      ],
-      "importance": 70,
-      "priority": "High",
-      "score_reason": "Material labor-risk development at a major memory manufacturer, with potential implications for Taiwan operations.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://www.setn.com/ampnews/1905482",
-          "name": "www.setn.com",
-          "published_at": null
-        },
-        {
-          "url": "https://x.com/jukan05/status/2099318774604386379",
-          "name": "@jukan05",
-          "published_at": "2026-09-14T02:06:13Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2099313466343563420",
-          "handle": "dnystedt",
-          "published_at": "2026-09-14T01:45:08Z"
-        },
-        {
-          "url": "https://x.com/jukan05/status/2099318774604386379",
-          "handle": "jukan05",
-          "published_at": "2026-09-14T02:06:13Z"
-        }
-      ],
-      "published_at": "2026-09-14T02:06:13Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T20:39:24Z",
-      "updated_at": "2026-09-14T20:39:24Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "23729a2d07119aa25c25",
-      "headline": "Micron Taiwan union rejects bonus package and threatens strike",
-      "bullets": [
-        "Micron’s union at the Taoyuan plant reportedly rejected a package including an NT$1 million appreciation bonus for each worker.",
-        "The union is seeking a 15% profit-sharing system during profitable periods and safeguards during downturns, and reportedly threatened strike action."
-      ],
-      "companies": [
-        {
-          "name": "Micron Technology",
-          "ticker": "MU",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "DRAM · Supply Chain",
-      "categories": [
-        "DRAM",
-        "Supply Chain"
-      ],
-      "importance": 76,
-      "priority": "High",
-      "score_reason": "A reported labor dispute at a major memory producer that could affect operations and workforce relations.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/jukan05/status/2099318774604386379",
-          "name": "@jukan05",
-          "published_at": "2026-09-14T02:06:13Z"
-        },
-        {
-          "url": "https://x.com/dnystedt/status/2099313466343563420",
-          "name": "@dnystedt",
-          "published_at": "2026-09-14T01:45:08Z"
-        },
-        {
-          "url": "https://www.setn.com/ampnews/1905482",
-          "name": "www.setn.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/jukan05/status/2099318774604386379",
-          "handle": "jukan05",
-          "published_at": "2026-09-14T02:06:13Z"
-        },
-        {
-          "url": "https://x.com/dnystedt/status/2099313466343563420",
-          "handle": "dnystedt",
-          "published_at": "2026-09-14T01:45:08Z"
-        }
-      ],
-      "published_at": "2026-09-14T02:06:13Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T21:16:54Z",
-      "updated_at": "2026-09-14T21:16:54Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "692d0369fea4ec916289",
-      "headline": "Samsung Display supplies Vivo’s iQOO 16 with 2K 165Hz OLED",
-      "bullets": [
-        "Samsung Display developed a 6.9-inch OLED combining 2K resolution and a 165Hz refresh rate for Vivo’s iQOO 16 gaming phone.",
-        "The panel reportedly cuts power consumption by about 30% and reaches 2,800 nits in high-brightness mode.",
-        "The panel uses a 22nm display-driver process, according to the supplied report."
-      ],
-      "companies": [
-        {
-          "name": "Samsung Display",
-          "ticker": "",
-          "aliases": []
-        },
-        {
-          "name": "Vivo",
-          "ticker": "",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Compute · Materials & Inputs",
-      "categories": [
-        "Compute",
-        "Materials & Inputs"
-      ],
-      "importance": 76,
-      "priority": "High",
-      "score_reason": "A major display-component launch combines advanced process technology with a global smartphone customer.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://zdnet.co.kr/view/?no=20260914075034",
-          "name": "ZDNet Korea",
-          "published_at": "2026-09-14T02:00:01Z"
-        },
-        {
-          "url": "https://www.hankookilbo.com/news/article/A2026091410410004812",
-          "name": "Hankook Ilbo",
-          "published_at": "2026-09-14T02:09:00Z"
-        },
-        {
-          "url": "https://m.etnews.com/20260914000241",
-          "name": "ETNews",
-          "published_at": "2026-09-14T04:42:56Z"
-        },
-        {
-          "url": "https://www.mt.co.kr/industry/2026/09/14/2026091409022018877",
-          "name": "MoneyToday",
-          "published_at": "2026-09-14T02:00:00Z"
-        },
-        {
-          "url": "https://ijiwei.com/n/1107269",
-          "name": "Ijiwei",
-          "published_at": "2026-09-14T04:39:05Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-09-14T02:00:01Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T05:00:01Z",
-      "updated_at": "2026-09-14T21:16:54Z",
-      "revision": 2
-    },
-    {
-      "id": "44bb4116c9e26af180df",
-      "headline": "FundaAI says GPT-6 Astra could expand AI into broader knowledge work",
-      "bullets": [
-        "FundaAI describes GPT-6 Astra as OpenAI’s first flagship model with computer use as a core capability, spanning workflows such as CAD, Excel, Blender and tax forms.",
-        "The report says agent hours have reached 3.1 times human hours in an OpenAI RSI note and identifies compute as a binding constraint as other bottlenecks ease.",
-        "The report interprets the development as expanding the addressable market beyond coding, subject to remaining multi-step reliability gaps."
-      ],
-      "companies": [
-        {
-          "name": "OpenAI",
-          "ticker": "",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 3,
-      "topic": "Compute · Models",
-      "categories": [
-        "Compute",
-        "Models"
-      ],
-      "importance": 74,
-      "priority": "High",
-      "score_reason": "Material model capability and compute-demand commentary with quantified usage context, clearly attributed to FundaAI’s report.",
-      "verification": "opinion",
-      "sources": [
-        {
-          "url": "https://fundaai.substack.com/p/deepllm-gpt-6-astra-opens-new-markets",
-          "name": "fundaai.substack.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/fundaai/status/2099316531587080344",
-          "handle": "fundaai",
-          "published_at": "2026-09-14T01:57:19Z"
-        }
-      ],
-      "published_at": "2026-09-14T01:57:19Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T20:39:24Z",
-      "updated_at": "2026-09-14T20:39:24Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "11f365cf5c796774e290",
-      "headline": "FundaAI sees Delta Electronics accelerating on AI power and VPD",
-      "bullets": [
-        "FundaAI says Delta’s second-half 2026 reacceleration is driven by AI power-supply and voltage-power-delivery products.",
-        "The report estimates DC/DC products at 8.3% and 12.2% of revenue in 2026 and 2027, with more than 70% VPD share and $400–$600 of content per TPU.",
-        "It models fiscal-2027 and fiscal-2028 revenue growth of 53% and 28%, respectively."
-      ],
-      "companies": [
-        {
-          "name": "Delta Electronics",
-          "ticker": "",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Analog · Compute · Supply Chain",
-      "categories": [
-        "Analog",
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 72,
-      "priority": "High",
-      "score_reason": "Quantified AI-server power and power-management research with direct implications for accelerator infrastructure.",
-      "verification": "opinion",
-      "sources": [
-        {
-          "url": "https://fundaai.substack.com/p/deepdelta-electronics-2h26-re-acceleration",
-          "name": "fundaai.substack.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/fundaai/status/2099316531587080344",
-          "handle": "fundaai",
-          "published_at": "2026-09-14T01:57:19Z"
-        }
-      ],
-      "published_at": "2026-09-14T01:57:19Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T20:39:24Z",
-      "updated_at": "2026-09-14T20:39:24Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "a7009b4fa1952fac7e38",
-      "headline": "FundaAI says enterprise AI spending is growing but becoming more ROI-sensitive",
-      "bullets": [
-        "The enterprise survey says spending continues to grow, while buyers are focusing more on expensive-model use cases, time-to-revenue and genuine cost reductions.",
-        "It reports broad basic access but highly concentrated heavy use and production agents in only a few companies.",
-        "Defaults, caching and local offload can reduce costs, but the report says savings are often reinvested rather than removed from the AI budget."
-      ],
-      "companies": [],
-      "topic_tier": 3,
-      "topic": "Models",
-      "categories": [
-        "Models"
-      ],
-      "importance": 64,
-      "priority": "High",
-      "score_reason": "Substantive enterprise AI economics research with implications for model demand and infrastructure utilization.",
-      "verification": "opinion",
-      "sources": [
-        {
-          "url": "https://fundaai.substack.com/p/deepllm-enterprise-ai-adoption-survey",
-          "name": "fundaai.substack.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/fundaai/status/2099316531587080344",
-          "handle": "fundaai",
-          "published_at": "2026-09-14T01:57:19Z"
-        }
-      ],
-      "published_at": "2026-09-14T01:57:19Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T20:39:24Z",
-      "updated_at": "2026-09-14T20:39:24Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "06f1834a575ca3a601a1",
-      "headline": "FundaAI says GPT-6 Astra could expand AI’s addressable knowledge-work market",
-      "bullets": [
-        "FundaAI described GPT-6 Astra as OpenAI’s first flagship model with computer use as a core capability, extending demonstrations beyond terminals into CAD, Excel, Blender and tax forms.",
-        "The post says multi-step reliability remains a gap but argues that computer use could expand the addressable market beyond coding."
-      ],
-      "companies": [
-        {
-          "name": "OpenAI",
-          "ticker": "",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 3,
-      "topic": "Compute · Models",
-      "categories": [
-        "Compute",
-        "Models"
-      ],
-      "importance": 74,
-      "priority": "High",
-      "score_reason": "A substantive frontier-model capability and market-expansion analysis using the supplied text only.",
-      "verification": "opinion",
-      "sources": [
-        {
-          "url": "https://x.com/fundaai/status/2099316531587080344",
-          "name": "@fundaai",
-          "published_at": "2026-09-14T01:57:19Z"
-        },
-        {
-          "url": "https://fundaai.substack.com/p/deepllm-gpt-6-astra-opens-new-markets",
-          "name": "fundaai.substack.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/fundaai/status/2099316531587080344",
-          "handle": "fundaai",
-          "published_at": "2026-09-14T01:57:19Z"
-        }
-      ],
-      "published_at": "2026-09-14T01:57:19Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T21:16:54Z",
-      "updated_at": "2026-09-14T21:16:54Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "21faedf88305679b79ec",
-      "headline": "FundaAI sees Delta Electronics benefiting from AI power delivery",
-      "bullets": [
-        "FundaAI said Delta Electronics’ second-half 2026 reacceleration is driven by AI power supplies and voltage-power delivery.",
-        "The analysis models DC/DC revenue at roughly 8.3% of revenue in 2026 and 12.2% in 2027, with more than 70% VPD share and $400–$600 of content per TPU."
-      ],
-      "companies": [
-        {
-          "name": "Delta Electronics",
-          "ticker": "",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Analog · Compute · Supply Chain",
-      "categories": [
-        "Analog",
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 76,
-      "priority": "High",
-      "score_reason": "Power-delivery content and AI-server architecture are qualifying semiconductor-adjacent supply-chain developments under the analog coverage rule.",
-      "verification": "opinion",
-      "sources": [
-        {
-          "url": "https://x.com/fundaai/status/2099316531587080344",
-          "name": "@fundaai",
-          "published_at": "2026-09-14T01:57:19Z"
-        },
-        {
-          "url": "https://fundaai.substack.com/p/deepdelta-electronics-2h26-re-acceleration",
-          "name": "fundaai.substack.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/fundaai/status/2099316531587080344",
-          "handle": "fundaai",
-          "published_at": "2026-09-14T01:57:19Z"
-        }
-      ],
-      "published_at": "2026-09-14T01:57:19Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T21:16:54Z",
-      "updated_at": "2026-09-14T21:16:54Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "6cea887655b46501b0f9",
-      "headline": "FundaAI says enterprise AI spending is growing but increasingly gated by ROI",
-      "bullets": [
-        "FundaAI’s enterprise survey says spending continues to grow, while the next budget cycle is increasingly shaped by usage depth, model tiering and measurable returns.",
-        "The post describes broad basic access but concentrated heavy users, with defaults, caching and local offload used as cost controls that are often reinvested rather than reducing total AI budgets."
-      ],
-      "companies": [],
-      "topic_tier": 3,
-      "topic": "Compute · Models",
-      "categories": [
-        "Compute",
-        "Models"
-      ],
-      "importance": 70,
-      "priority": "High",
-      "score_reason": "Qualifying enterprise-AI model-economics commentary with direct implications for compute demand and monetization.",
-      "verification": "opinion",
-      "sources": [
-        {
-          "url": "https://x.com/fundaai/status/2099316531587080344",
-          "name": "@fundaai",
-          "published_at": "2026-09-14T01:57:19Z"
-        },
-        {
-          "url": "https://fundaai.substack.com/p/deepllm-enterprise-ai-adoption-survey",
-          "name": "fundaai.substack.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/fundaai/status/2099316531587080344",
-          "handle": "fundaai",
-          "published_at": "2026-09-14T01:57:19Z"
-        }
-      ],
-      "published_at": "2026-09-14T01:57:19Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T21:16:54Z",
-      "updated_at": "2026-09-14T21:16:54Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "61fed9772b754fe63e69",
-      "headline": "Taiwan investigates Unimicron over China-made PCB components",
-      "bullets": [
-        "A media report says Taiwan firms could be excluded from US supply chains for failing to comply with rules on China-made components.",
-        "Unimicron is reportedly at the center of an investigation over claims that some China-produced printed circuit boards carried Made-in-Taiwan labels.",
-        "Taiwan customs reportedly recorded 428 related violations by the end of August, up from 168 a year earlier, with stricter enforcement cited as a major factor."
-      ],
-      "companies": [
-        {
-          "name": "Unimicron",
-          "ticker": "",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Advanced Packaging · Substrates · China Supply Chain · Supply Chain",
-      "categories": [
-        "Advanced Packaging",
-        "Substrates",
-        "China Supply Chain",
-        "Supply Chain"
-      ],
-      "importance": 74,
-      "priority": "High",
-      "score_reason": "Material trade-compliance and supply-chain provenance risk for Taiwan PCB manufacturing linked to China production.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://www.ctee.com.tw/news/20260913700011-430502",
-          "name": "www.ctee.com.tw",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2099314056188539274",
-          "handle": "dnystedt",
-          "published_at": "2026-09-14T01:47:29Z"
-        }
-      ],
-      "published_at": "2026-09-14T01:47:29Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T20:39:24Z",
-      "updated_at": "2026-09-14T20:39:24Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "36a074326d3e8936b9b8",
-      "headline": "Taiwan supply-chain enforcement puts Unimicron under scrutiny",
-      "bullets": [
-        "A media report said Taiwan firms could be excluded from U.S. supply chains over China-made components, citing an investigation involving Unimicron and alleged labeling of some China-produced printed circuit boards as Made in Taiwan.",
-        "Taiwan customs reportedly recorded 428 violations by the end of August, up from 168 a year earlier, with stricter enforcement cited as a major factor."
-      ],
-      "companies": [
-        {
-          "name": "Unimicron",
-          "ticker": "",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Advanced Packaging · Substrates · China Supply Chain · Supply Chain",
-      "categories": [
-        "Advanced Packaging",
-        "Substrates",
-        "China Supply Chain",
-        "Supply Chain"
-      ],
-      "importance": 74,
-      "priority": "High",
-      "score_reason": "A reported compliance issue affecting PCB supply chains and the movement of Taiwan-linked manufacturing through China.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2099314056188539274",
-          "name": "@dnystedt",
-          "published_at": "2026-09-14T01:47:29Z"
-        },
-        {
-          "url": "https://www.ctee.com.tw/news/20260913700011-430502",
-          "name": "www.ctee.com.tw",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2099314056188539274",
-          "handle": "dnystedt",
-          "published_at": "2026-09-14T01:47:29Z"
-        }
-      ],
-      "published_at": "2026-09-14T01:47:29Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T21:16:54Z",
-      "updated_at": "2026-09-14T21:16:54Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "8d6533b1c9ffedfbf210",
-      "headline": "TSMC advances co-packaged optics as AI bandwidth requirements rise",
-      "bullets": [
-        "CTEE reports that TSMC is pursuing co-packaged optics as copper interconnects approach power and signal-transmission limits in AI systems.",
-        "The proposed bandwidth roadmap combines higher per-lane speeds, more optical channels and greater wavelength-division multiplexing.",
-        "The report describes a possible CPO bandwidth curve from 3.2T today to roughly 410T by 2040, but does not establish a confirmed production timetable."
-      ],
-      "companies": [
-        {
-          "name": "TSMC",
-          "ticker": "TSM",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · Advanced Packaging · Supply Chain",
-      "categories": [
-        "Compute",
-        "Advanced Packaging",
-        "Supply Chain"
-      ],
-      "importance": 86,
-      "priority": "Critical",
-      "score_reason": "CPO is a strategic response to AI interconnect bottlenecks and could reshape packaging and optical supply chains.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://www.ctee.com.tw/news/20260914700053-430501",
-          "name": "CTEE",
-          "published_at": "2026-09-13T16:00:00Z"
-        },
-        {
-          "url": "https://x.com/dnystedt/status/2099313721890017676",
-          "name": "@dnystedt",
-          "published_at": "2026-09-14T01:46:09Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2099313721890017676",
-          "handle": "dnystedt",
-          "published_at": "2026-09-14T01:46:09Z"
-        }
-      ],
-      "published_at": "2026-09-14T01:46:09Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T21:16:54Z",
-      "updated_at": "2026-09-14T21:16:54Z",
-      "revision": 1
-    },
-    {
-      "id": "f600db971d1e9508226d",
-      "headline": "TSMC outlines a potential bandwidth scaling path for co-packaged optics",
-      "bullets": [
-        "A media report said TSMC is targeting higher per-lane speeds, greater optical-channel density and more wavelength-division multiplexing to scale co-packaged optics for AI datacenters.",
-        "The report describes a possible bandwidth path from a 3.2T baseline to around 410T by 2040 if bandwidth doubles every two years."
-      ],
-      "companies": [
-        {
-          "name": "TSMC",
-          "ticker": "TSM",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · Advanced Packaging · Supply Chain",
-      "categories": [
-        "Compute",
-        "Advanced Packaging",
-        "Supply Chain"
-      ],
-      "importance": 82,
-      "priority": "Critical",
-      "score_reason": "A major foundry’s reported CPO roadmap addresses a key AI-datacenter bandwidth bottleneck.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2099313721890017676",
-          "name": "@dnystedt",
-          "published_at": "2026-09-14T01:46:09Z"
-        },
-        {
-          "url": "https://www.ctee.com.tw/news/20260914700053-430501",
-          "name": "www.ctee.com.tw",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2099313721890017676",
-          "handle": "dnystedt",
-          "published_at": "2026-09-14T01:46:09Z"
-        }
-      ],
-      "published_at": "2026-09-14T01:46:09Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T21:16:54Z",
-      "updated_at": "2026-09-14T21:16:54Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "7e65fa6757eea8507cc8",
-      "headline": "Apple’s iPhone 18 Pro is reported to use TSMC 2nm chips",
-      "bullets": [
-        "A media report said the iPhone 18 Pro and iPhone 18 Pro Max will be the first consumer products to use chips made on TSMC’s 2nm process.",
-        "The report said Apple’s A20 Pro entered mass production in early 2026 and that Apple has led adoption of TSMC’s latest process technology for at least a decade."
-      ],
-      "companies": [
-        {
-          "name": "Apple",
-          "ticker": "AAPL",
-          "aliases": []
-        },
-        {
-          "name": "TSMC",
-          "ticker": "TSM",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Compute · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 78,
-      "priority": "High",
-      "score_reason": "A reported leading-edge process deployment involving Apple and TSMC with clear foundry and mobile-chip significance.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2099313611441397790",
-          "name": "@dnystedt",
-          "published_at": "2026-09-14T01:45:42Z"
-        },
-        {
-          "url": "https://finance.ftvnews.com.tw/news/detail/2026913W0136",
-          "name": "finance.ftvnews.com.tw",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2099313611441397790",
-          "handle": "dnystedt",
-          "published_at": "2026-09-14T01:45:42Z"
-        }
-      ],
-      "published_at": "2026-09-14T01:45:42Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T21:16:54Z",
-      "updated_at": "2026-09-14T21:16:54Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "9a11e774d1b4a1e45a8f",
-      "headline": "Qualcomm Snapdragon 8 Elite Gen 6 specifications reportedly leak",
-      "bullets": [
-        "The Snapdragon 8 Elite Gen 6 could feature a 5 GHz high-performance core, according to a report.",
-        "The report also claims broad upgrades to the GPU and NPU."
-      ],
-      "companies": [
-        {
-          "name": "Qualcomm",
-          "ticker": "",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Compute",
-      "categories": [
-        "Compute"
-      ],
-      "importance": 61,
-      "priority": "High",
-      "score_reason": "A prospective flagship mobile processor update is relevant to compute silicon, but the supplied information is an unverified leak.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://m.weibo.cn/status/5342981416813579",
-          "name": "芯智讯官微",
-          "published_at": "2026-09-14T01:31:40Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-09-14T01:31:40Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T05:24:15Z",
-      "updated_at": "2026-09-24T08:54:00Z",
-      "revision": 2,
-      "source_category": "Weibo",
-      "weibo_posts": [
-        {
-          "source_category": "Weibo",
-          "source_name": "芯智讯官微",
-          "source_uid": "5772303575",
-          "source_quality": "INDUSTRY",
-          "external_post_id": "5342981416813579",
-          "published_at": "2026-09-14T01:31:40Z",
-          "original_text": "发布了文章 《高通骁龙8 Elite Gen 6系列曝光：5GHz大核，GPU/NPU全面升级！》 高通骁龙8 Elite Gen 6系列曝光：5GHz大核，GPU/NPU全面升级！",
-          "original_language": "zh",
-          "url": "https://m.weibo.cn/status/5342981416813579",
-          "images": [],
-          "retrieved_at": "2026-09-14T05:24:15Z",
-          "own_text_truncated": false,
-          "repost_truncated": false,
-          "reposted_text": "",
-          "text_truncated": false
-        }
-      ]
-    },
-    {
-      "id": "ab033d5471ef8c9b08c9",
-      "headline": "South Korea reportedly broadens espionage rules to protect chip technology",
-      "bullets": [
-        "A report says South Korea has expanded the scope of its espionage offense and strengthened protections for semiconductor technology."
-      ],
-      "companies": [],
-      "topic_tier": 1,
-      "topic": "Supply Chain",
-      "categories": [
-        "Supply Chain"
-      ],
-      "importance": 68,
-      "priority": "High",
-      "score_reason": "Semiconductor technology-protection rules can affect industrial security, information flows and cross-border supply-chain risk, but the supplied evidence is only a headline-level summary.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://m.weibo.cn/status/5342980653451166",
-          "name": "芯智讯官微",
-          "published_at": "2026-09-14T01:28:38Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-09-14T01:28:38Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T05:24:15Z",
-      "updated_at": "2026-09-24T08:54:00Z",
-      "revision": 2,
-      "source_category": "Weibo",
-      "weibo_posts": [
-        {
-          "source_category": "Weibo",
-          "source_name": "芯智讯官微",
-          "source_uid": "5772303575",
-          "source_quality": "INDUSTRY",
-          "external_post_id": "5342980653451166",
-          "published_at": "2026-09-14T01:28:38Z",
-          "original_text": "发布了文章 《韩国扩大“间谍罪”范围，强化芯片技术保护》 韩国扩大“间谍罪”范围，强化芯片技术保护",
-          "original_language": "zh",
-          "url": "https://m.weibo.cn/status/5342980653451166",
-          "images": [],
-          "retrieved_at": "2026-09-14T05:24:15Z",
-          "own_text_truncated": false,
-          "repost_truncated": false,
-          "reposted_text": "",
-          "text_truncated": false
-        }
-      ]
-    },
-    {
-      "id": "0d2a9b322ed69e43d5a0",
-      "headline": "Ziguang Guowei proposes 100% acquisition of Renergy Semiconductor",
-      "bullets": [
-        "Ziguang Guowei reportedly plans to acquire all of Renergy Semiconductor for 1.9 billion yuan.",
-        "The reported transaction is intended to strengthen Ziguang Guowei’s power-semiconductor business."
-      ],
-      "companies": [
-        {
-          "name": "Ziguang Guowei",
-          "ticker": "",
-          "aliases": []
-        },
-        {
-          "name": "Renergy Semiconductor",
-          "ticker": "",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Analog · China Supply Chain · Supply Chain",
-      "categories": [
-        "Analog",
-        "China Supply Chain",
-        "Supply Chain"
-      ],
-      "importance": 82,
-      "priority": "Critical",
-      "score_reason": "A sizeable power-semiconductor acquisition involving two Chinese semiconductor companies, with potential portfolio and supply-chain implications.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://m.weibo.cn/status/5342980493017855",
-          "name": "芯智讯官微",
-          "published_at": "2026-09-14T01:28:00Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-09-14T01:28:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T05:24:15Z",
-      "updated_at": "2026-09-24T08:54:00Z",
-      "revision": 2,
-      "source_category": "Weibo",
-      "weibo_posts": [
-        {
-          "source_category": "Weibo",
-          "source_name": "芯智讯官微",
-          "source_uid": "5772303575",
-          "source_quality": "INDUSTRY",
-          "external_post_id": "5342980493017855",
-          "published_at": "2026-09-14T01:28:00Z",
-          "original_text": "发布了文章 《紫光国微拟19亿元收购瑞能半导100%股权，强化功率半导体布局》 紫光国微拟19亿元收购瑞能半导100%股权，强化功率半导体布局",
-          "original_language": "zh",
-          "url": "https://m.weibo.cn/status/5342980493017855",
-          "images": [],
-          "retrieved_at": "2026-09-14T05:24:15Z",
-          "own_text_truncated": false,
-          "repost_truncated": false,
-          "reposted_text": "",
-          "text_truncated": false
-        }
-      ]
-    },
-    {
-      "id": "f3e78e9adf5a79de03f4",
-      "headline": "Murata expects AI-server MLCC demand to grow through at least 2028",
-      "bullets": [
-        "Murata’s vice president says MLCC content per AI server is rising, with higher demand for high-heat-resistance and other higher-value products.",
-        "Murata plans an additional ¥80 billion of MLCC production-equipment investment through the fiscal year ending March 2028 and is considering further three- to five-year capacity expansion.",
-        "The company also identifies AI-server power modules as a major growth opportunity and says it is studying future communications-device and physical-AI demand."
-      ],
-      "companies": [
-        {
-          "name": "Murata Manufacturing",
-          "ticker": "",
-          "aliases": []
-        },
-        {
-          "name": "SoftBank",
-          "ticker": "9984",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · Materials & Inputs · Supply Chain",
-      "categories": [
-        "Compute",
-        "Materials & Inputs",
-        "Supply Chain"
-      ],
-      "importance": 79,
-      "priority": "High",
-      "score_reason": "Major component supplier commentary and quantified capacity investment tied to AI servers, automotive electronics and power modules.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://www.nikkei.com/article/DGXZQOUF101L20Q6A910C2000000/",
-          "name": "www.nikkei.com",
-          "published_at": null
-        },
-        {
-          "url": "https://x.com/jukan05/status/2099288460695941189",
-          "name": "@jukan05",
-          "published_at": "2026-09-14T00:05:46Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/jukan05/status/2099288462633640295",
-          "handle": "jukan05",
-          "published_at": "2026-09-14T00:05:47Z"
-        },
-        {
-          "url": "https://x.com/jukan05/status/2099288460695941189",
-          "handle": "jukan05",
-          "published_at": "2026-09-14T00:05:46Z"
-        }
-      ],
-      "published_at": "2026-09-14T00:05:47Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T20:39:24Z",
-      "updated_at": "2026-09-14T20:39:24Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "262646598bc758016767",
-      "headline": "Murata sees AI-server MLCC demand continuing through at least 2028",
-      "bullets": [
-        "Murata’s vice president said MLCC content per AI server is increasing, with higher demand for small, high-capacitance and heat-resistant parts; AI-related demand is expected to continue at least through 2028.",
-        "Murata plans an additional ¥80 billion in MLCC production equipment through the fiscal year ending March 2028 and is considering bolder three- to five-year capacity expansion, although no decision has been made.",
-        "The company sees AI-server power modules and longer-term physical-AI and edge-AI applications as growth areas."
-      ],
-      "companies": [
-        {
-          "name": "Murata Manufacturing",
-          "ticker": "",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · Materials & Inputs · Supply Chain",
-      "categories": [
-        "Compute",
-        "Materials & Inputs",
-        "Supply Chain"
-      ],
-      "importance": 81,
-      "priority": "Critical",
-      "score_reason": "A major component supplier reports sustained AI-server demand and a substantial planned production-equipment investment.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/jukan05/status/2099288462633640295",
-          "name": "@jukan05",
-          "published_at": "2026-09-14T00:05:47Z"
-        },
-        {
-          "url": "https://x.com/jukan05/status/2099288460695941189",
-          "name": "@jukan05",
-          "published_at": "2026-09-14T00:05:46Z"
-        },
-        {
-          "url": "https://www.nikkei.com/article/DGXZQOUF101L20Q6A910C2000000/",
-          "name": "www.nikkei.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/jukan05/status/2099288462633640295",
-          "handle": "jukan05",
-          "published_at": "2026-09-14T00:05:47Z"
-        },
-        {
-          "url": "https://x.com/jukan05/status/2099288460695941189",
-          "handle": "jukan05",
-          "published_at": "2026-09-14T00:05:46Z"
-        }
-      ],
-      "published_at": "2026-09-14T00:05:47Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T21:16:54Z",
-      "updated_at": "2026-09-14T21:16:54Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "16f05e942e532c87f96c",
-      "headline": "J.P. Morgan forecasts 45% AI-chip shipment CAGR through 2028",
-      "bullets": [
-        "J.P. Morgan models 45% compound annual growth in AI-chip shipments from 2025 through 2028.",
-        "It forecasts AI-ASIC shipments growing at a 60% CAGR, driven by AWS Trainium and Google TPU demand.",
-        "The research names Nvidia, AMD, Microsoft, Meta, Amazon and Alphabet among the exposed companies."
-      ],
-      "companies": [
-        {
-          "name": "NVIDIA",
-          "ticker": "NVDA",
-          "aliases": []
-        },
-        {
-          "name": "AMD",
-          "ticker": "AMD",
-          "aliases": []
-        },
-        {
-          "name": "Amazon",
-          "ticker": "AMZN",
-          "aliases": []
-        },
-        {
-          "name": "Alphabet",
-          "ticker": "GOOGL",
-          "aliases": []
-        },
-        {
-          "name": "Microsoft",
-          "ticker": "MSFT",
-          "aliases": []
-        },
-        {
-          "name": "Meta Platforms",
-          "ticker": "META",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Compute · Supply Chain",
-      "categories": [
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 84,
-      "priority": "Critical",
-      "score_reason": "Large quantified sell-side forecast for AI-chip shipments and custom accelerators, directly relevant to semiconductor demand.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2099288266675568772",
-          "name": "@pequityresearch",
-          "published_at": "2026-09-14T00:05:00Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2099288266675568772",
-          "handle": "pequityresearch",
-          "published_at": "2026-09-14T00:05:00Z"
-        }
-      ],
-      "published_at": "2026-09-14T00:05:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T20:39:24Z",
-      "updated_at": "2026-09-14T20:39:24Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "0a4758b099010e7a9053",
-      "headline": "J.P. Morgan models 45% AI-chip shipment CAGR through 2028",
-      "bullets": [
-        "J.P. Morgan models a 45% compound annual growth rate for AI-chip shipments from 2025 through 2028.",
-        "AI ASIC shipments are forecast to grow at a 60% CAGR, driven by AWS Trainium and Google TPU demand.",
-        "The recap names Nvidia, Google, AMD, Microsoft, Meta and Amazon among the companies exposed."
-      ],
-      "companies": [
-        {
-          "name": "Nvidia",
-          "ticker": "NVDA",
-          "aliases": []
-        },
-        {
-          "name": "Amazon",
-          "ticker": "AMZN",
-          "aliases": []
-        },
-        {
-          "name": "Alphabet",
-          "ticker": "GOOGL",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Compute · Supply Chain",
-      "categories": [
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 80,
-      "priority": "Critical",
-      "score_reason": "The forecast quantifies continued accelerator and custom-ASIC demand across hyperscalers.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2099288266675568772",
-          "name": "@pequityresearch",
-          "published_at": "2026-09-14T00:05:00Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2099288266675568772",
-          "handle": "pequityresearch",
-          "published_at": "2026-09-14T00:05:00Z"
-        }
-      ],
-      "published_at": "2026-09-14T00:05:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T21:16:54Z",
-      "updated_at": "2026-09-14T21:16:54Z",
-      "revision": 1
-    },
-    {
-      "id": "0e8fcc6967b84abc4858",
-      "headline": "J.P. Morgan models 45% AI-chip shipment CAGR through 2028",
-      "bullets": [
-        "J.P. Morgan modeled a 45% compound annual growth rate for AI-chip shipments in 2025–2028.",
-        "The bank expects AI ASIC shipments to grow at a 60% CAGR, driven by AWS Trainium and Google TPU demand."
-      ],
-      "companies": [
-        {
-          "name": "Nvidia",
-          "ticker": "NVDA",
-          "aliases": []
-        },
-        {
-          "name": "Google",
-          "ticker": "GOOGL",
-          "aliases": []
-        },
-        {
-          "name": "AMD",
-          "ticker": "",
-          "aliases": []
-        },
-        {
-          "name": "Microsoft",
-          "ticker": "MSFT",
-          "aliases": []
-        },
-        {
-          "name": "Meta",
-          "ticker": "META",
-          "aliases": []
-        },
-        {
-          "name": "Amazon",
-          "ticker": "AMZN",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Compute · Supply Chain",
-      "categories": [
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 83,
-      "priority": "Critical",
-      "score_reason": "A named-bank forecast directly quantifies accelerator and custom-ASIC shipment growth.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2099288266675568772",
-          "name": "@pequityresearch",
-          "published_at": "2026-09-14T00:05:00Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2099288266675568772",
-          "handle": "pequityresearch",
-          "published_at": "2026-09-14T00:05:00Z"
-        }
-      ],
-      "published_at": "2026-09-14T00:05:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T21:16:54Z",
-      "updated_at": "2026-09-14T21:16:54Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "c656dcaecbaed824b182",
-      "headline": "China’s intelligence chief calls AI a new arena of strategic rivalry",
-      "bullets": [
-        "China’s state security minister Chen Yixin called for stronger risk-prevention frameworks and global AI governance, according to SCMP.",
-        "Chen warned that AI could be used by hostile forces for disinformation and could lower the cost and technical threshold of cyberattacks.",
-        "The comments came as Beijing promotes AI cooperation through BRICS while criticising US restrictions."
-      ],
-      "companies": [
-        {
-          "name": "Anthropic",
-          "ticker": "",
-          "aliases": []
-        },
-        {
-          "name": "OpenAI",
-          "ticker": "",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 3,
-      "topic": "Models · China Models",
-      "categories": [
-        "Models",
-        "China Models"
-      ],
-      "importance": 68,
-      "priority": "High",
-      "score_reason": "The statement links AI safety, cyber risk and geopolitical competition at senior Chinese-government level.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://www.scmp.com/news/china/politics/article/3367349/chinas-intelligence-chief-warns-risks-ai-new-arena-strategic-rivalry",
-          "name": "SCMP",
-          "published_at": "2026-09-14T00:00:10Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-09-14T00:00:10Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T05:00:01Z",
-      "updated_at": "2026-09-14T05:00:01Z",
-      "revision": 1
-    },
-    {
-      "id": "c1b2ef5a274b52e3ccee",
-      "headline": "Google reportedly recovers TPU costs in one year",
-      "bullets": [
-        "A media report citing Google Cloud CEO Thomas Kurian says Google recovers its TPU costs in about one year, compared with a two-year payback period for AI servers overall.",
-        "The report says Google TPUs have attracted customers in financial services, biotechnology, government and scientific sectors in addition to AI laboratories.",
-        "The post describes TPU demand as a growth opportunity for Broadcom and MediaTek as competition for Google’s chip-design work expands."
-      ],
-      "companies": [
-        {
-          "name": "Google",
-          "ticker": "GOOGL",
-          "aliases": []
-        },
-        {
-          "name": "Broadcom",
-          "ticker": "AVGO",
-          "aliases": []
-        },
-        {
-          "name": "MediaTek",
-          "ticker": "",
-          "aliases": []
-        },
-        {
-          "name": "Nvidia",
-          "ticker": "NVDA",
-          "aliases": []
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Compute · Supply Chain",
-      "categories": [
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 76,
-      "priority": "High",
-      "score_reason": "The reported payback period and broader TPU adoption are material indicators for custom AI-chip economics and suppliers.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2099279410285474294",
-          "name": "@dnystedt",
-          "published_at": "2026-09-13T23:29:48Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2099279410285474294",
-          "handle": "dnystedt",
-          "published_at": "2026-09-13T23:29:48Z"
-        }
-      ],
-      "published_at": "2026-09-13T23:29:48Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-09-14T14:50:37Z",
-      "updated_at": "2026-09-14T14:50:37Z",
-      "revision": 1
     }
   ],
   "twitter_stories": [
@@ -276122,7 +276021,7 @@
   },
   "weibo_schedule": "06:10 Europe/London · Monday–Friday",
   "social_edition_day": "2026-12-03",
-  "web_edition_day": "2026-12-01",
+  "web_edition_day": "2026-12-03",
   "social_story_ids": [
     "84da22bcaac3846490f0",
     "2655afee894c76a779ae",
@@ -276185,5 +276084,5 @@
     "9c6e77594580f83c6637",
     "86596126409b4f3e546a"
   ],
-  "published_at": "2026-12-03T06:26:38Z"
+  "published_at": "2026-12-03T06:29:39Z"
 }
