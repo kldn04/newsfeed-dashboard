@@ -1,48 +1,34 @@
 {
-  "summary": "Twitter & Weibo ready · Web collection in progress",
-  "state": "running",
-  "message": "OpenAI background job accepted; tracking its saved job ID.",
-  "stage": "summarising",
-  "updated_at": "2026-12-03T06:29:22Z",
+  "summary": "Twitter & Weibo ready · Web ready",
+  "state": "idle",
+  "message": "Web stories added to the current edition.",
+  "stage": "complete",
+  "updated_at": "2026-12-03T06:29:45Z",
   "started_at": "2026-12-03T05:30:01Z",
   "counts": {
     "openai_calls": 1,
     "input_tokens_estimated": 252270,
     "input_text_shortened": false,
     "openai_generation_attempts": 1,
-    "openai_tokens": 283699,
-    "openai_input_tokens": 265554,
-    "openai_output_tokens": 18145
+    "openai_tokens": 249882,
+    "openai_input_tokens": 249302,
+    "openai_output_tokens": 580,
+    "eligible": 40,
+    "held": 1
   },
   "stored_totals": {
-    "stories": 5153,
+    "stories": 5181,
     "evidence": 16728,
-    "model_cache": 233,
-    "reviews": 1815
+    "model_cache": 234,
+    "reviews": 1816
   },
   "review_categories": {
     "Missing original source": 8,
     "Provider/retrieval error": 0,
     "Grounding/date checks": 0,
-    "Editorial exclusions": 1807
+    "Editorial exclusions": 1808
   },
   "events": [
-    {
-      "at": "2026-12-03T05:33:53Z",
-      "message": "Counterpoint Research: 0 dated articles captured (failed)."
-    },
-    {
-      "at": "2026-12-03T05:33:53Z",
-      "message": "Reading Seoul Economic Daily."
-    },
-    {
-      "at": "2026-12-03T05:34:33Z",
-      "message": "Seoul Economic Daily: 23 dated articles captured (partial)."
-    },
-    {
-      "at": "2026-12-03T05:34:33Z",
-      "message": "Reading Asia Economy."
-    },
     {
       "at": "2026-12-03T05:35:15Z",
       "message": "Asia Economy: 0 dated articles captured (partial)."
@@ -106,6 +92,22 @@
     {
       "at": "2026-12-03T06:28:57Z",
       "message": "OpenAI background job accepted; tracking its saved job ID."
+    },
+    {
+      "at": "2026-12-03T06:29:38Z",
+      "message": "OpenAI batch received; applying local format and link checks."
+    },
+    {
+      "at": "2026-12-03T06:29:38Z",
+      "message": "Batch complete: 40 stories ready."
+    },
+    {
+      "at": "2026-12-03T06:29:39Z",
+      "message": "Publishing web edition."
+    },
+    {
+      "at": "2026-12-03T06:29:45Z",
+      "message": "Web stories added to the current edition."
     }
   ]
 }
