@@ -23859,10 +23859,54 @@
           "at": "2026-12-04T05:30:01Z",
           "stage": "fetch",
           "message": "www.ctee.com.tw: fetch started."
+        },
+        {
+          "at": "2026-12-04T05:30:32Z",
+          "stage": "fetch",
+          "message": "www.ctee.com.tw: HTTP 200, 131118 bytes, 31.2s."
+        },
+        {
+          "at": "2026-12-04T05:30:33Z",
+          "stage": "web_discovery",
+          "message": "CTEE: 6 candidates (ok)."
+        },
+        {
+          "at": "2026-12-04T05:30:33Z",
+          "stage": "web_discovery",
+          "message": "Reading TheLec."
+        },
+        {
+          "at": "2026-12-04T05:30:33Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-04T05:30:34Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 99043 bytes, 1.6s."
+        },
+        {
+          "at": "2026-12-04T05:30:35Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
         }
       ],
-      "usage": [],
-      "updated_at": "2026-12-04T05:30:01Z",
+      "usage": [
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        }
+      ],
+      "updated_at": "2026-12-04T05:30:35Z",
       "stage": "web_discovery"
     }
   ]
