@@ -1,12 +1,12 @@
 {
   "summary": "Collection in progress",
   "state": "running",
-  "message": "Weibo: fetching 数码王小机, page 2.",
+  "message": "Weibo: reading full text for a new post from 智慧芯片案内人.",
   "stage": "weibo_discovery",
-  "updated_at": "2026-12-04T06:17:07Z",
+  "updated_at": "2026-12-04T06:17:37Z",
   "started_at": "2026-12-04T06:10:00Z",
   "counts": {
-    "weibo_candidates": 29
+    "weibo_candidates": 38
   },
   "stored_totals": {
     "stories": 5181,
@@ -21,22 +21,6 @@
     "Editorial exclusions": 1808
   },
   "events": [
-    {
-      "at": "2026-12-04T06:10:13Z",
-      "message": "Weibo: fetching 数码闲聊站, page 1."
-    },
-    {
-      "at": "2026-12-04T06:10:40Z",
-      "message": "Weibo: 数码闲聊站 — 4 posts in collection window, 4 new."
-    },
-    {
-      "at": "2026-12-04T06:10:40Z",
-      "message": "Weibo: fetching 智慧芯片案内人, page 1."
-    },
-    {
-      "at": "2026-12-04T06:11:00Z",
-      "message": "Weibo: fetching 智慧芯片案内人, page 2."
-    },
     {
       "at": "2026-12-04T06:12:30Z",
       "message": "Weibo: fetch failed for 智慧芯片案内人 (ReadTimeout)."
@@ -100,6 +84,22 @@
     {
       "at": "2026-12-04T06:15:45Z",
       "message": "Weibo: fetching 数码王小机, page 2."
+    },
+    {
+      "at": "2026-12-04T06:17:16Z",
+      "message": "Weibo: fetch failed for 数码王小机 (ReadTimeout)."
+    },
+    {
+      "at": "2026-12-04T06:17:16Z",
+      "message": "Weibo: 数码王小机 — 9 posts in collection window, 9 new."
+    },
+    {
+      "at": "2026-12-04T06:17:16Z",
+      "message": "Weibo: reading full text for a new post from 智慧芯片案内人."
+    },
+    {
+      "at": "2026-12-04T06:17:29Z",
+      "message": "Weibo: reading full text for a new post from 智慧芯片案内人."
     }
   ]
 }
