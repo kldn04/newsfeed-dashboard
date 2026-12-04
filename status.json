@@ -3,7 +3,7 @@
   "state": "running",
   "message": "Weibo: reading full text for a new post from 集微网官方微博.",
   "stage": "weibo_discovery",
-  "updated_at": "2026-12-04T06:19:08Z",
+  "updated_at": "2026-12-04T06:19:38Z",
   "started_at": "2026-12-04T06:10:00Z",
   "counts": {
     "weibo_candidates": 38
@@ -21,22 +21,6 @@
     "Editorial exclusions": 1808
   },
   "events": [
-    {
-      "at": "2026-12-04T06:13:04Z",
-      "message": "Weibo: fetching 集微网官方微博, page 2."
-    },
-    {
-      "at": "2026-12-04T06:14:34Z",
-      "message": "Weibo: fetch failed for 集微网官方微博 (ReadTimeout)."
-    },
-    {
-      "at": "2026-12-04T06:14:34Z",
-      "message": "Weibo: 集微网官方微博 — 10 posts in collection window, 10 new."
-    },
-    {
-      "at": "2026-12-04T06:14:34Z",
-      "message": "Weibo: fetching 芯智讯官微, page 1."
-    },
     {
       "at": "2026-12-04T06:14:53Z",
       "message": "Weibo: 芯智讯官微 — 5 posts in collection window, 5 new."
@@ -99,6 +83,22 @@
     },
     {
       "at": "2026-12-04T06:19:07Z",
+      "message": "Weibo: reading full text for a new post from 集微网官方微博."
+    },
+    {
+      "at": "2026-12-04T06:19:18Z",
+      "message": "Weibo: reading full text for a new post from 集微网官方微博."
+    },
+    {
+      "at": "2026-12-04T06:19:20Z",
+      "message": "Weibo: full text unavailable; retaining the labelled preview."
+    },
+    {
+      "at": "2026-12-04T06:19:20Z",
+      "message": "Weibo: reading full text for a new post from 集微网官方微博."
+    },
+    {
+      "at": "2026-12-04T06:19:35Z",
       "message": "Weibo: reading full text for a new post from 集微网官方微博."
     }
   ]
