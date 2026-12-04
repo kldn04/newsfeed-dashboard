@@ -1,20 +1,25 @@
 {
-  "summary": "Twitter & Weibo ready · Web collection in progress",
-  "state": "running",
-  "message": "OpenAI background job accepted; tracking its saved job ID.",
-  "stage": "summarising",
-  "updated_at": "2026-12-04T06:34:20Z",
+  "summary": "Twitter & Weibo ready · Web ready",
+  "state": "idle",
+  "message": "Web stories added to the current edition.",
+  "stage": "complete",
+  "updated_at": "2026-12-04T06:34:43Z",
   "started_at": "2026-12-04T05:30:01Z",
   "counts": {
     "openai_calls": 1,
     "input_tokens_estimated": 244677,
     "input_text_shortened": false,
-    "openai_generation_attempts": 1
+    "openai_generation_attempts": 1,
+    "openai_tokens": 269742,
+    "openai_input_tokens": 241510,
+    "openai_output_tokens": 28232,
+    "eligible": 37,
+    "held": 0
   },
   "stored_totals": {
-    "stories": 5227,
+    "stories": 5254,
     "evidence": 16989,
-    "model_cache": 236,
+    "model_cache": 237,
     "reviews": 1835
   },
   "review_categories": {
@@ -24,22 +29,6 @@
     "Editorial exclusions": 1827
   },
   "events": [
-    {
-      "at": "2026-12-04T05:34:03Z",
-      "message": "EET China: 8 candidates (ok)."
-    },
-    {
-      "at": "2026-12-04T05:34:04Z",
-      "message": "Reading IDC."
-    },
-    {
-      "at": "2026-12-04T05:34:04Z",
-      "message": "IDC: 0 dated articles captured (ok)."
-    },
-    {
-      "at": "2026-12-04T05:34:04Z",
-      "message": "Reading Counterpoint Research."
-    },
     {
       "at": "2026-12-04T05:34:05Z",
       "message": "Counterpoint Research: 0 dated articles captured (failed)."
@@ -103,6 +92,22 @@
     {
       "at": "2026-12-04T06:25:03Z",
       "message": "OpenAI background job accepted; tracking its saved job ID."
+    },
+    {
+      "at": "2026-12-04T06:34:36Z",
+      "message": "OpenAI batch received; applying local format and link checks."
+    },
+    {
+      "at": "2026-12-04T06:34:36Z",
+      "message": "Batch complete: 37 stories ready."
+    },
+    {
+      "at": "2026-12-04T06:34:37Z",
+      "message": "Publishing web edition."
+    },
+    {
+      "at": "2026-12-04T06:34:43Z",
+      "message": "Web stories added to the current edition."
     }
   ]
 }
