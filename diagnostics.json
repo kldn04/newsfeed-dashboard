@@ -26250,6 +26250,126 @@
           "at": "2026-12-07T05:37:30Z",
           "stage": "fetch",
           "message": "money.udn.com: fetch started."
+        },
+        {
+          "at": "2026-12-07T05:39:00Z",
+          "stage": "fetch",
+          "message": "money.udn.com: ReadTimeout."
+        },
+        {
+          "at": "2026-12-07T05:39:00Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-07T05:39:00Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 282644 bytes, 0.5s."
+        },
+        {
+          "at": "2026-12-07T05:39:01Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct content incomplete; using Bright Data fallback."
+        },
+        {
+          "at": "2026-12-07T05:39:01Z",
+          "stage": "fetch",
+          "message": "money.udn.com: fetch started."
+        },
+        {
+          "at": "2026-12-07T05:39:05Z",
+          "stage": "fetch",
+          "message": "money.udn.com: HTTP 200, 282644 bytes, 4.1s."
+        },
+        {
+          "at": "2026-12-07T05:39:05Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-07T05:39:05Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 286024 bytes, 0.5s."
+        },
+        {
+          "at": "2026-12-07T05:39:05Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-07T05:39:06Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 287647 bytes, 0.5s."
+        },
+        {
+          "at": "2026-12-07T05:39:06Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-07T05:39:07Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 284720 bytes, 0.5s."
+        },
+        {
+          "at": "2026-12-07T05:39:07Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-07T05:39:08Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 290042 bytes, 1.0s."
+        },
+        {
+          "at": "2026-12-07T05:39:08Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-07T05:39:08Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 289542 bytes, 0.5s."
+        },
+        {
+          "at": "2026-12-07T05:39:09Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-07T05:39:09Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 287406 bytes, 0.5s."
+        },
+        {
+          "at": "2026-12-07T05:39:09Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-07T05:39:10Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 284116 bytes, 0.4s."
+        },
+        {
+          "at": "2026-12-07T05:39:10Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-07T05:39:10Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 289873 bytes, 0.4s."
+        },
+        {
+          "at": "2026-12-07T05:39:10Z",
+          "stage": "web_discovery",
+          "message": "Economic Daily (UDN): 13 dated articles captured (partial)."
+        },
+        {
+          "at": "2026-12-07T05:39:11Z",
+          "stage": "waiting_social",
+          "message": "Web scrape saved; waiting for the social edition before final compilation and merge."
         }
       ],
       "usage": [
@@ -27941,10 +28061,78 @@
           "component": "Fetch",
           "requests": 1,
           "cost_usd": 0
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
         }
       ],
-      "updated_at": "2026-12-07T05:37:30Z",
-      "stage": "web_discovery"
+      "updated_at": "2026-12-07T05:39:11Z",
+      "stage": "waiting_social"
     }
   ]
 }
