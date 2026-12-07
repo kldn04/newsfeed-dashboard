@@ -28377,6 +28377,36 @@
           "at": "2026-12-07T06:16:04Z",
           "stage": "fetch",
           "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-07T06:16:17Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 1104 bytes, 13.3s."
+        },
+        {
+          "at": "2026-12-07T06:16:17Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: reading full text for a new post from 智慧芯片案内人."
+        },
+        {
+          "at": "2026-12-07T06:16:18Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-07T06:16:31Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 1941 bytes, 13.5s."
+        },
+        {
+          "at": "2026-12-07T06:16:31Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: reading full text for a new post from 智慧芯片案内人."
+        },
+        {
+          "at": "2026-12-07T06:16:31Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
         }
       ],
       "usage": [
@@ -28456,9 +28486,23 @@
           "requests": 1,
           "cost_usd": null,
           "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
         }
       ],
-      "updated_at": "2026-12-07T06:16:04Z",
+      "updated_at": "2026-12-07T06:16:31Z",
       "stage": "weibo_discovery"
     }
   ]
