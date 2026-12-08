@@ -1,14 +1,15 @@
 {
   "summary": "Twitter & Weibo ready · Web collection in progress",
   "state": "running",
-  "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates.",
+  "message": "OpenAI background job accepted; tracking its saved job ID.",
   "stage": "summarising",
-  "updated_at": "2026-12-08T06:26:05Z",
+  "updated_at": "2026-12-08T06:26:35Z",
   "started_at": "2026-12-08T05:30:01Z",
   "counts": {
     "openai_calls": 1,
     "input_tokens_estimated": 253204,
-    "input_text_shortened": false
+    "input_text_shortened": false,
+    "openai_generation_attempts": 1
   },
   "stored_totals": {
     "stories": 5423,
@@ -23,10 +24,6 @@
     "Editorial exclusions": 1916
   },
   "events": [
-    {
-      "at": "2026-12-08T05:31:30Z",
-      "message": "Reading EET China."
-    },
     {
       "at": "2026-12-08T05:32:51Z",
       "message": "EET China: 7 candidates (ok)."
@@ -102,6 +99,10 @@
     {
       "at": "2026-12-08T06:26:05Z",
       "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates."
+    },
+    {
+      "at": "2026-12-08T06:26:06Z",
+      "message": "OpenAI background job accepted; tracking its saved job ID."
     }
   ]
 }
