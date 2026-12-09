@@ -1,9 +1,9 @@
 {
   "summary": "Collection in progress",
   "state": "running",
-  "message": "OpenAI background job accepted; tracking its saved job ID.",
-  "stage": "summarising",
-  "updated_at": "2026-12-09T06:23:44Z",
+  "message": "Publishing social edition.",
+  "stage": "publishing",
+  "updated_at": "2026-12-09T06:24:14Z",
   "started_at": "2026-12-09T06:10:00Z",
   "counts": {
     "weibo_candidates": 29,
@@ -14,41 +14,27 @@
     "input_tokens_estimated": 24071,
     "input_text_shortened": false,
     "openai_generation_attempts": 1,
-    "openai_tokens": 29817,
-    "openai_input_tokens": 15610,
-    "openai_output_tokens": 14207,
-    "eligible": 10,
-    "held": 0
+    "openai_tokens": 43471,
+    "openai_input_tokens": 23151,
+    "openai_output_tokens": 20320,
+    "eligible": 38,
+    "held": 0,
+    "twitter_openai_input_tokens": 23151,
+    "twitter_openai_output_tokens": 20320
   },
   "stored_totals": {
-    "stories": 5459,
+    "stories": 5497,
     "evidence": 17702,
-    "model_cache": 244,
-    "reviews": 1924
+    "model_cache": 245,
+    "reviews": 1936
   },
   "review_categories": {
     "Missing original source": 8,
     "Provider/retrieval error": 0,
     "Grounding/date checks": 0,
-    "Editorial exclusions": 1916
+    "Editorial exclusions": 1928
   },
   "events": [
-    {
-      "at": "2026-12-09T06:19:52Z",
-      "message": "Twitter API: fetching @sssjeffpu in the requested window."
-    },
-    {
-      "at": "2026-12-09T06:19:52Z",
-      "message": "Twitter API: @sssjeffpu returned 0 posts."
-    },
-    {
-      "at": "2026-12-09T06:19:52Z",
-      "message": "Twitter API: fetching @zartbotf in the requested window."
-    },
-    {
-      "at": "2026-12-09T06:19:52Z",
-      "message": "Twitter API: @zartbotf returned 0 posts."
-    },
     {
       "at": "2026-12-09T06:19:52Z",
       "message": "Twitter API: fetching @fundaai in the requested window."
@@ -112,6 +98,22 @@
     {
       "at": "2026-12-09T06:21:44Z",
       "message": "OpenAI background job accepted; tracking its saved job ID."
+    },
+    {
+      "at": "2026-12-09T06:24:08Z",
+      "message": "OpenAI batch received; applying local format and link checks."
+    },
+    {
+      "at": "2026-12-09T06:24:08Z",
+      "message": "Batch complete: 28 stories ready."
+    },
+    {
+      "at": "2026-12-09T06:24:08Z",
+      "message": "Separate Twitter Luna batch completed."
+    },
+    {
+      "at": "2026-12-09T06:24:09Z",
+      "message": "Publishing social edition."
     }
   ]
 }
