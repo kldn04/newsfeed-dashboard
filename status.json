@@ -1,20 +1,25 @@
 {
   "summary": "Twitter & Weibo ready · Web collection in progress",
   "state": "running",
-  "message": "OpenAI background job accepted; tracking its saved job ID.",
-  "stage": "summarising",
-  "updated_at": "2026-12-09T06:26:15Z",
+  "message": "Publishing web edition.",
+  "stage": "publishing",
+  "updated_at": "2026-12-09T06:26:45Z",
   "started_at": "2026-12-09T05:30:01Z",
   "counts": {
     "openai_calls": 1,
     "input_tokens_estimated": 241516,
     "input_text_shortened": false,
-    "openai_generation_attempts": 1
+    "openai_generation_attempts": 1,
+    "openai_tokens": 260582,
+    "openai_input_tokens": 237721,
+    "openai_output_tokens": 22861,
+    "eligible": 37,
+    "held": 0
   },
   "stored_totals": {
-    "stories": 5497,
+    "stories": 5530,
     "evidence": 17898,
-    "model_cache": 245,
+    "model_cache": 246,
     "reviews": 1941
   },
   "review_categories": {
@@ -24,18 +29,6 @@
     "Editorial exclusions": 1933
   },
   "events": [
-    {
-      "at": "2026-12-09T05:33:49Z",
-      "message": "EET China: 2 candidates (ok)."
-    },
-    {
-      "at": "2026-12-09T05:33:49Z",
-      "message": "Reading IDC."
-    },
-    {
-      "at": "2026-12-09T05:33:50Z",
-      "message": "IDC: 0 dated articles captured (ok)."
-    },
     {
       "at": "2026-12-09T05:33:50Z",
       "message": "Reading Counterpoint Research."
@@ -103,6 +96,18 @@
     {
       "at": "2026-12-09T06:24:25Z",
       "message": "OpenAI background job accepted; tracking its saved job ID."
+    },
+    {
+      "at": "2026-12-09T06:26:39Z",
+      "message": "OpenAI batch received; applying local format and link checks."
+    },
+    {
+      "at": "2026-12-09T06:26:39Z",
+      "message": "Batch complete: 37 stories ready."
+    },
+    {
+      "at": "2026-12-09T06:26:40Z",
+      "message": "Publishing web edition."
     }
   ]
 }
