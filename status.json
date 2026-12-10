@@ -1,21 +1,11 @@
 {
-  "summary": null,
-  "state": "idle",
-  "message": "Web stories added to the current edition.",
-  "stage": "complete",
-  "updated_at": "2026-12-09T06:26:46Z",
-  "started_at": "2026-12-09T05:30:01Z",
-  "counts": {
-    "openai_calls": 1,
-    "input_tokens_estimated": 241516,
-    "input_text_shortened": false,
-    "openai_generation_attempts": 1,
-    "openai_tokens": 260582,
-    "openai_input_tokens": 237721,
-    "openai_output_tokens": 22861,
-    "eligible": 37,
-    "held": 0
-  },
+  "summary": "Collection in progress",
+  "state": "running",
+  "message": "Reading TheLec.",
+  "stage": "web_discovery",
+  "updated_at": "2026-12-10T05:30:24Z",
+  "started_at": "2026-12-10T05:30:01Z",
+  "counts": {},
   "stored_totals": {
     "stories": 5530,
     "evidence": 17898,
@@ -30,84 +20,20 @@
   },
   "events": [
     {
-      "at": "2026-12-09T05:33:52Z",
-      "message": "Counterpoint Research: 0 dated articles captured (failed)."
+      "at": "2026-12-10T05:30:01Z",
+      "message": "Starting web edition."
     },
     {
-      "at": "2026-12-09T05:33:52Z",
-      "message": "Reading Seoul Economic Daily."
+      "at": "2026-12-10T05:30:01Z",
+      "message": "Reading CTEE."
     },
     {
-      "at": "2026-12-09T05:34:30Z",
-      "message": "Seoul Economic Daily: 20 dated articles captured (partial)."
+      "at": "2026-12-10T05:30:03Z",
+      "message": "CTEE: 11 candidates (ok)."
     },
     {
-      "at": "2026-12-09T05:34:30Z",
-      "message": "Reading Asia Economy."
-    },
-    {
-      "at": "2026-12-09T05:35:13Z",
-      "message": "Asia Economy: 14 dated articles captured (partial)."
-    },
-    {
-      "at": "2026-12-09T05:35:13Z",
-      "message": "Reading Hankook Ilbo."
-    },
-    {
-      "at": "2026-12-09T05:35:25Z",
-      "message": "Hankook Ilbo: 12 dated articles captured (partial)."
-    },
-    {
-      "at": "2026-12-09T05:35:25Z",
-      "message": "Reading ETNews."
-    },
-    {
-      "at": "2026-12-09T05:36:27Z",
-      "message": "ETNews: 32 dated articles captured (partial)."
-    },
-    {
-      "at": "2026-12-09T05:36:27Z",
-      "message": "Reading MoneyToday."
-    },
-    {
-      "at": "2026-12-09T05:36:50Z",
-      "message": "MoneyToday: 40 dated articles captured (partial)."
-    },
-    {
-      "at": "2026-12-09T05:36:50Z",
-      "message": "Reading Economic Daily (UDN)."
-    },
-    {
-      "at": "2026-12-09T05:36:58Z",
-      "message": "Economic Daily (UDN): 12 dated articles captured (partial)."
-    },
-    {
-      "at": "2026-12-09T05:36:58Z",
-      "message": "Web scrape saved; waiting for the social edition before final compilation and merge."
-    },
-    {
-      "at": "2026-12-09T06:24:24Z",
-      "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates."
-    },
-    {
-      "at": "2026-12-09T06:24:25Z",
-      "message": "OpenAI background job accepted; tracking its saved job ID."
-    },
-    {
-      "at": "2026-12-09T06:26:39Z",
-      "message": "OpenAI batch received; applying local format and link checks."
-    },
-    {
-      "at": "2026-12-09T06:26:39Z",
-      "message": "Batch complete: 37 stories ready."
-    },
-    {
-      "at": "2026-12-09T06:26:40Z",
-      "message": "Publishing web edition."
-    },
-    {
-      "at": "2026-12-09T06:26:46Z",
-      "message": "Web stories added to the current edition."
+      "at": "2026-12-10T05:30:03Z",
+      "message": "Reading TheLec."
     }
   ]
 }
