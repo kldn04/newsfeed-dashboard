@@ -29724,6 +29724,61 @@
           "at": "2026-12-14T05:36:30Z",
           "stage": "fetch",
           "message": "money.udn.com: fetch started."
+        },
+        {
+          "at": "2026-12-14T05:37:06Z",
+          "stage": "fetch",
+          "message": "money.udn.com: HTTP 200, 769078 bytes, 36.9s."
+        },
+        {
+          "at": "2026-12-14T05:37:07Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-14T05:37:07Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 270978 bytes, 0.5s."
+        },
+        {
+          "at": "2026-12-14T05:37:07Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-14T05:37:08Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 272888 bytes, 0.5s."
+        },
+        {
+          "at": "2026-12-14T05:37:08Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-14T05:37:08Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 269345 bytes, 0.5s."
+        },
+        {
+          "at": "2026-12-14T05:37:09Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-14T05:37:09Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 257346 bytes, 0.6s."
+        },
+        {
+          "at": "2026-12-14T05:37:09Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct content incomplete; using Bright Data fallback."
+        },
+        {
+          "at": "2026-12-14T05:37:09Z",
+          "stage": "fetch",
+          "message": "money.udn.com: fetch started."
         }
       ],
       "usage": [
@@ -31319,9 +31374,40 @@
           "component": "Fetch",
           "requests": 1,
           "cost_usd": 0
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
         }
       ],
-      "updated_at": "2026-12-14T05:36:30Z",
+      "updated_at": "2026-12-14T05:37:09Z",
       "stage": "web_discovery"
     }
   ]
