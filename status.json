@@ -1,11 +1,13 @@
 {
   "summary": "Collection in progress",
   "state": "running",
-  "message": "Weibo: fetching 手机晶片达人, page 1.",
+  "message": "Weibo: fetching 智慧芯片案内人, page 1.",
   "stage": "weibo_discovery",
-  "updated_at": "2026-12-14T06:10:08Z",
+  "updated_at": "2026-12-14T06:10:38Z",
   "started_at": "2026-12-14T06:10:00Z",
-  "counts": {},
+  "counts": {
+    "weibo_candidates": 7
+  },
   "stored_totals": {
     "stories": 5677,
     "evidence": 18429,
@@ -26,6 +28,26 @@
     {
       "at": "2026-12-14T06:10:01Z",
       "message": "Weibo: fetching 手机晶片达人, page 1."
+    },
+    {
+      "at": "2026-12-14T06:10:17Z",
+      "message": "Weibo: fetch failed for 手机晶片达人 (SourceFetchError)."
+    },
+    {
+      "at": "2026-12-14T06:10:17Z",
+      "message": "Weibo: 手机晶片达人 — 0 posts in collection window, 0 new."
+    },
+    {
+      "at": "2026-12-14T06:10:17Z",
+      "message": "Weibo: fetching 数码闲聊站, page 1."
+    },
+    {
+      "at": "2026-12-14T06:10:37Z",
+      "message": "Weibo: 数码闲聊站 — 7 posts in collection window, 7 new."
+    },
+    {
+      "at": "2026-12-14T06:10:37Z",
+      "message": "Weibo: fetching 智慧芯片案内人, page 1."
     }
   ]
 }
