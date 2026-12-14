@@ -1,12 +1,12 @@
 {
   "summary": "Collection in progress",
   "state": "running",
-  "message": "Weibo: fetching 集微网官方微博, page 2.",
+  "message": "Weibo: fetching 芯智讯官微, page 1.",
   "stage": "weibo_discovery",
-  "updated_at": "2026-12-14T06:14:40Z",
+  "updated_at": "2026-12-14T06:15:11Z",
   "started_at": "2026-12-14T06:10:00Z",
   "counts": {
-    "weibo_candidates": 17
+    "weibo_candidates": 26
   },
   "stored_totals": {
     "stories": 5677,
@@ -80,6 +80,18 @@
     {
       "at": "2026-12-14T06:13:36Z",
       "message": "Weibo: fetching 集微网官方微博, page 2."
+    },
+    {
+      "at": "2026-12-14T06:15:06Z",
+      "message": "Weibo: fetch failed for 集微网官方微博 (ReadTimeout)."
+    },
+    {
+      "at": "2026-12-14T06:15:06Z",
+      "message": "Weibo: 集微网官方微博 — 9 posts in collection window, 9 new."
+    },
+    {
+      "at": "2026-12-14T06:15:06Z",
+      "message": "Weibo: fetching 芯智讯官微, page 1."
     }
   ]
 }
