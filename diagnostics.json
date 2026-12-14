@@ -32399,6 +32399,36 @@
           "at": "2026-12-14T06:25:03Z",
           "stage": "summarising",
           "message": "OpenAI background job accepted; tracking its saved job ID."
+        },
+        {
+          "at": "2026-12-14T06:28:38Z",
+          "stage": "usage",
+          "message": "Twitter OpenAI response received."
+        },
+        {
+          "at": "2026-12-14T06:28:38Z",
+          "stage": "validation",
+          "message": "OpenAI batch received; applying local format and link checks."
+        },
+        {
+          "at": "2026-12-14T06:28:38Z",
+          "stage": "validation",
+          "message": "Batch complete: 71 stories ready."
+        },
+        {
+          "at": "2026-12-14T06:28:39Z",
+          "stage": "validation",
+          "message": "Separate Twitter Luna batch completed."
+        },
+        {
+          "at": "2026-12-14T06:28:40Z",
+          "stage": "publishing",
+          "message": "Publishing social edition."
+        },
+        {
+          "at": "2026-12-14T06:28:48Z",
+          "stage": "complete",
+          "message": "Twitter & Weibo ready."
         }
       ],
       "usage": [
@@ -32596,10 +32626,22 @@
           "cache_write_tokens": 18791,
           "cost_usd": 0.006792675,
           "cost_basis": "Estimated USD; gpt-6-luna input $0.1/M, cached $0.01/M, cache write $0.125/M, output $0.5/M. Reasoning included in output."
+        },
+        {
+          "provider": "OpenAI",
+          "component": "Twitter",
+          "model": "gpt-6-luna",
+          "input_tokens": 91405,
+          "output_tokens": 38266,
+          "reasoning_tokens": 19605,
+          "cached_tokens": 0,
+          "cache_write_tokens": 91402,
+          "cost_usd": 0.03055855,
+          "cost_basis": "Estimated USD; gpt-6-luna input $0.1/M, cached $0.01/M, cache write $0.125/M, output $0.5/M. Reasoning included in output."
         }
       ],
-      "updated_at": "2026-12-14T06:25:03Z",
-      "stage": "summarising"
+      "updated_at": "2026-12-14T06:28:48Z",
+      "stage": "complete"
     }
   ]
 }
