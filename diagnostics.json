@@ -28704,6 +28704,151 @@
           "at": "2026-12-15T05:32:08Z",
           "stage": "fetch",
           "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-15T05:32:11Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 72072 bytes, 2.2s."
+        },
+        {
+          "at": "2026-12-15T05:32:11Z",
+          "stage": "web_discovery",
+          "message": "ZDNet Korea: 4 candidates (ok)."
+        },
+        {
+          "at": "2026-12-15T05:32:11Z",
+          "stage": "web_discovery",
+          "message": "Reading EET China."
+        },
+        {
+          "at": "2026-12-15T05:32:11Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: fetch started."
+        },
+        {
+          "at": "2026-12-15T05:32:13Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: HTTP 200, 126865 bytes, 1.5s."
+        },
+        {
+          "at": "2026-12-15T05:32:13Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: fetch started."
+        },
+        {
+          "at": "2026-12-15T05:32:14Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: HTTP 200, 136333 bytes, 1.5s."
+        },
+        {
+          "at": "2026-12-15T05:32:14Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: fetch started."
+        },
+        {
+          "at": "2026-12-15T05:32:17Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: HTTP 200, 136087 bytes, 2.7s."
+        },
+        {
+          "at": "2026-12-15T05:32:17Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: fetch started."
+        },
+        {
+          "at": "2026-12-15T05:32:20Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: HTTP 200, 135168 bytes, 2.6s."
+        },
+        {
+          "at": "2026-12-15T05:32:20Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: fetch started."
+        },
+        {
+          "at": "2026-12-15T05:32:23Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: HTTP 200, 135913 bytes, 2.6s."
+        },
+        {
+          "at": "2026-12-15T05:32:23Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: fetch started."
+        },
+        {
+          "at": "2026-12-15T05:32:24Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: HTTP 200, 137431 bytes, 1.6s."
+        },
+        {
+          "at": "2026-12-15T05:32:24Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: fetch started."
+        },
+        {
+          "at": "2026-12-15T05:32:26Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: HTTP 200, 136431 bytes, 1.9s."
+        },
+        {
+          "at": "2026-12-15T05:32:26Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: fetch started."
+        },
+        {
+          "at": "2026-12-15T05:32:28Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: HTTP 200, 135574 bytes, 2.1s."
+        },
+        {
+          "at": "2026-12-15T05:32:29Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: fetch started."
+        },
+        {
+          "at": "2026-12-15T05:32:30Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: HTTP 200, 136950 bytes, 1.4s."
+        },
+        {
+          "at": "2026-12-15T05:32:30Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: fetch started."
+        },
+        {
+          "at": "2026-12-15T05:32:33Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: HTTP 200, 136515 bytes, 2.8s."
+        },
+        {
+          "at": "2026-12-15T05:32:33Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: fetch started."
+        },
+        {
+          "at": "2026-12-15T05:32:36Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: HTTP 200, 159186 bytes, 2.6s."
+        },
+        {
+          "at": "2026-12-15T05:32:36Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: fetch started."
+        },
+        {
+          "at": "2026-12-15T05:32:37Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: HTTP 200, 135580 bytes, 1.2s."
+        },
+        {
+          "at": "2026-12-15T05:32:37Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: fetch started."
+        },
+        {
+          "at": "2026-12-15T05:32:39Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: HTTP 200, 138611 bytes, 2.1s."
         }
       ],
       "usage": [
@@ -29201,9 +29346,106 @@
           "component": "Fetch",
           "requests": 1,
           "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
         }
       ],
-      "updated_at": "2026-12-15T05:32:08Z",
+      "updated_at": "2026-12-15T05:32:39Z",
       "stage": "web_discovery"
     }
   ]
