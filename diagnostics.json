@@ -32278,6 +32278,26 @@
           "at": "2026-12-16T06:13:58Z",
           "stage": "fetch",
           "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-16T06:14:40Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 35882 bytes, 42.1s."
+        },
+        {
+          "at": "2026-12-16T06:14:40Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: 电子工程专辑 — 0 posts in collection window, 0 new."
+        },
+        {
+          "at": "2026-12-16T06:14:40Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetching Trendforce集邦咨询, page 1."
+        },
+        {
+          "at": "2026-12-16T06:14:41Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
         }
       ],
       "usage": [
@@ -32329,9 +32349,16 @@
           "requests": 1,
           "cost_usd": null,
           "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
         }
       ],
-      "updated_at": "2026-12-16T06:13:58Z",
+      "updated_at": "2026-12-16T06:14:41Z",
       "stage": "weibo_discovery"
     }
   ]
