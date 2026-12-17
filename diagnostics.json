@@ -30521,6 +30521,16 @@
           "at": "2026-12-17T05:38:45Z",
           "stage": "waiting_social",
           "message": "Web scrape saved; waiting for the social edition before final compilation and merge."
+        },
+        {
+          "at": "2026-12-17T06:29:35Z",
+          "stage": "summarising",
+          "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates."
+        },
+        {
+          "at": "2026-12-17T06:29:37Z",
+          "stage": "summarising",
+          "message": "OpenAI background job accepted; tracking its saved job ID."
         }
       ],
       "usage": [
@@ -32206,8 +32216,8 @@
           "cost_usd": 0
         }
       ],
-      "updated_at": "2026-12-17T05:38:45Z",
-      "stage": "waiting_social"
+      "updated_at": "2026-12-17T06:29:37Z",
+      "stage": "summarising"
     },
     {
       "started_at": "2026-12-17T06:10:00Z",
@@ -32962,6 +32972,11 @@
           "at": "2026-12-17T06:29:19Z",
           "stage": "publishing",
           "message": "Publishing social edition."
+        },
+        {
+          "at": "2026-12-17T06:29:28Z",
+          "stage": "complete",
+          "message": "Twitter & Weibo ready."
         }
       ],
       "usage": [
@@ -33194,8 +33209,8 @@
           "cost_basis": "Estimated USD; gpt-6-luna input $0.1/M, cached $0.01/M, cache write $0.125/M, output $0.5/M. Reasoning included in output."
         }
       ],
-      "updated_at": "2026-12-17T06:29:19Z",
-      "stage": "publishing"
+      "updated_at": "2026-12-17T06:29:28Z",
+      "stage": "complete"
     }
   ]
 }
