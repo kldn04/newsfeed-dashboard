@@ -32367,6 +32367,31 @@
           "at": "2026-12-17T06:15:28Z",
           "stage": "fetch",
           "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-17T06:15:46Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 0 bytes, 18.1s."
+        },
+        {
+          "at": "2026-12-17T06:15:46Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetch failed for 芯智讯官微 (SourceFetchError)."
+        },
+        {
+          "at": "2026-12-17T06:15:46Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: 芯智讯官微 — 8 posts in collection window, 8 new."
+        },
+        {
+          "at": "2026-12-17T06:15:46Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetching 电子工程专辑, page 1."
+        },
+        {
+          "at": "2026-12-17T06:15:47Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
         }
       ],
       "usage": [
@@ -32418,9 +32443,16 @@
           "requests": 1,
           "cost_usd": null,
           "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
         }
       ],
-      "updated_at": "2026-12-17T06:15:28Z",
+      "updated_at": "2026-12-17T06:15:47Z",
       "stage": "weibo_discovery"
     }
   ]
