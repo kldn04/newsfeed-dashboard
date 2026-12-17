@@ -32492,6 +32492,41 @@
           "at": "2026-12-17T06:19:14Z",
           "stage": "fetch",
           "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-17T06:20:18Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 4480 bytes, 64.0s."
+        },
+        {
+          "at": "2026-12-17T06:20:18Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: reading full text for a new post from 集微网官方微博."
+        },
+        {
+          "at": "2026-12-17T06:20:18Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-17T06:20:31Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 0 bytes, 12.3s."
+        },
+        {
+          "at": "2026-12-17T06:20:31Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: full text unavailable; retaining the labelled preview."
+        },
+        {
+          "at": "2026-12-17T06:20:31Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: reading full text for a new post from 集微网官方微博."
+        },
+        {
+          "at": "2026-12-17T06:20:31Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
         }
       ],
       "usage": [
@@ -32585,9 +32620,23 @@
           "requests": 1,
           "cost_usd": null,
           "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
         }
       ],
-      "updated_at": "2026-12-17T06:19:14Z",
+      "updated_at": "2026-12-17T06:20:31Z",
       "stage": "weibo_discovery"
     }
   ]
