@@ -31337,6 +31337,71 @@
           "at": "2026-12-17T05:35:50Z",
           "stage": "fetch",
           "message": "money.udn.com: fetch started."
+        },
+        {
+          "at": "2026-12-17T05:37:20Z",
+          "stage": "fetch",
+          "message": "money.udn.com: ReadTimeout."
+        },
+        {
+          "at": "2026-12-17T05:37:20Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-17T05:37:21Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 270173 bytes, 0.4s."
+        },
+        {
+          "at": "2026-12-17T05:37:21Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-17T05:37:21Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 273855 bytes, 0.1s."
+        },
+        {
+          "at": "2026-12-17T05:37:21Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-17T05:37:21Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 271658 bytes, 0.5s."
+        },
+        {
+          "at": "2026-12-17T05:37:22Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-17T05:37:22Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 272773 bytes, 0.5s."
+        },
+        {
+          "at": "2026-12-17T05:37:22Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-17T05:37:23Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 266688 bytes, 0.4s."
+        },
+        {
+          "at": "2026-12-17T05:37:23Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct content incomplete; using Bright Data fallback."
+        },
+        {
+          "at": "2026-12-17T05:37:23Z",
+          "stage": "fetch",
+          "message": "money.udn.com: fetch started."
         }
       ],
       "usage": [
@@ -32970,9 +33035,46 @@
           "component": "Fetch",
           "requests": 1,
           "cost_usd": 0
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
         }
       ],
-      "updated_at": "2026-12-17T05:35:50Z",
+      "updated_at": "2026-12-17T05:37:23Z",
       "stage": "web_discovery"
     }
   ]
