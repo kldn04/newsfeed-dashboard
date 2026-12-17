@@ -32267,6 +32267,31 @@
           "at": "2026-12-17T06:11:28Z",
           "stage": "fetch",
           "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-17T06:11:42Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 0 bytes, 14.1s."
+        },
+        {
+          "at": "2026-12-17T06:11:42Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetch failed for 智慧芯片案内人 (SourceFetchError)."
+        },
+        {
+          "at": "2026-12-17T06:11:42Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: 智慧芯片案内人 — 0 posts in collection window, 0 new."
+        },
+        {
+          "at": "2026-12-17T06:11:42Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetching 芯谋研究顾文军, page 1."
+        },
+        {
+          "at": "2026-12-17T06:11:43Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
         }
       ],
       "usage": [
@@ -32283,9 +32308,16 @@
           "requests": 1,
           "cost_usd": null,
           "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
         }
       ],
-      "updated_at": "2026-12-17T06:11:28Z",
+      "updated_at": "2026-12-17T06:11:43Z",
       "stage": "weibo_discovery"
     }
   ]
