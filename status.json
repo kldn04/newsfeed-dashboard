@@ -1,119 +1,108 @@
 {
-  "summary": "Collection in progress",
+  "summary": "Twitter & Weibo ready · Web collection in progress",
   "state": "running",
-  "message": "Publishing social edition.",
-  "stage": "publishing",
-  "updated_at": "2026-12-18T06:16:33Z",
-  "started_at": "2026-12-18T06:10:00Z",
+  "message": "OpenAI background job accepted; tracking its saved job ID.",
+  "stage": "summarising",
+  "updated_at": "2026-12-18T06:17:03Z",
+  "started_at": "2026-12-18T05:30:01Z",
   "counts": {
-    "weibo_candidates": 2,
-    "x_candidates": 51,
-    "twitter_api_requests": 13,
-    "twitter_posts_fetched": 70,
     "openai_calls": 1,
-    "input_tokens_estimated": 23477,
+    "input_tokens_estimated": 240980,
     "input_text_shortened": false,
-    "openai_generation_attempts": 1,
-    "openai_tokens": 42880,
-    "openai_input_tokens": 22476,
-    "openai_output_tokens": 20404,
-    "eligible": 30,
-    "held": 0,
-    "twitter_openai_input_tokens": 22476,
-    "twitter_openai_output_tokens": 20404
+    "openai_generation_attempts": 1
   },
   "stored_totals": {
     "stories": 6042,
-    "evidence": 19664,
+    "evidence": 19858,
     "model_cache": 266,
-    "reviews": 2090
+    "reviews": 2093
   },
   "review_categories": {
     "Missing original source": 8,
     "Provider/retrieval error": 0,
     "Grounding/date checks": 0,
-    "Editorial exclusions": 2082
+    "Editorial exclusions": 2085
   },
   "events": [
     {
-      "at": "2026-12-18T06:13:14Z",
-      "message": "Twitter API: fetching @fundaai in the requested window."
+      "at": "2026-12-18T05:32:33Z",
+      "message": "EET China: 1 candidates (ok)."
     },
     {
-      "at": "2026-12-18T06:13:14Z",
-      "message": "Twitter API: @fundaai returned 1 posts."
+      "at": "2026-12-18T05:32:33Z",
+      "message": "Reading IDC."
     },
     {
-      "at": "2026-12-18T06:13:14Z",
-      "message": "Twitter API: fetching @shanghaojin in the requested window."
+      "at": "2026-12-18T05:32:34Z",
+      "message": "IDC: 0 dated articles captured (ok)."
     },
     {
-      "at": "2026-12-18T06:13:15Z",
-      "message": "Twitter API: @shanghaojin returned 2 posts."
+      "at": "2026-12-18T05:32:34Z",
+      "message": "Reading Counterpoint Research."
     },
     {
-      "at": "2026-12-18T06:13:15Z",
-      "message": "Twitter API: fetching @mingchikuo in the requested window."
+      "at": "2026-12-18T05:32:35Z",
+      "message": "Counterpoint Research: 0 dated articles captured (failed)."
     },
     {
-      "at": "2026-12-18T06:13:15Z",
-      "message": "Twitter API: @mingchikuo returned 0 posts."
+      "at": "2026-12-18T05:32:35Z",
+      "message": "Reading Seoul Economic Daily."
     },
     {
-      "at": "2026-12-18T06:13:15Z",
-      "message": "Twitter API: fetching @sean_________ in the requested window."
+      "at": "2026-12-18T05:33:10Z",
+      "message": "Seoul Economic Daily: 19 dated articles captured (partial)."
     },
     {
-      "at": "2026-12-18T06:13:15Z",
-      "message": "Twitter API: @sean_________ returned 0 posts."
+      "at": "2026-12-18T05:33:10Z",
+      "message": "Reading Asia Economy."
     },
     {
-      "at": "2026-12-18T06:13:15Z",
-      "message": "Twitter API: fetching @qq_timmy in the requested window."
+      "at": "2026-12-18T05:33:39Z",
+      "message": "Asia Economy: 13 dated articles captured (partial)."
     },
     {
-      "at": "2026-12-18T06:13:15Z",
-      "message": "Twitter API: @qq_timmy returned 4 posts."
+      "at": "2026-12-18T05:33:39Z",
+      "message": "Reading Hankook Ilbo."
     },
     {
-      "at": "2026-12-18T06:13:18Z",
+      "at": "2026-12-18T05:33:53Z",
+      "message": "Hankook Ilbo: 11 dated articles captured (partial)."
+    },
+    {
+      "at": "2026-12-18T05:33:53Z",
+      "message": "Reading ETNews."
+    },
+    {
+      "at": "2026-12-18T05:34:56Z",
+      "message": "ETNews: 40 dated articles captured (partial)."
+    },
+    {
+      "at": "2026-12-18T05:34:56Z",
+      "message": "Reading MoneyToday."
+    },
+    {
+      "at": "2026-12-18T05:35:21Z",
+      "message": "MoneyToday: 32 dated articles captured (partial)."
+    },
+    {
+      "at": "2026-12-18T05:35:21Z",
+      "message": "Reading Economic Daily (UDN)."
+    },
+    {
+      "at": "2026-12-18T05:36:15Z",
+      "message": "Economic Daily (UDN): 17 dated articles captured (partial)."
+    },
+    {
+      "at": "2026-12-18T05:36:15Z",
+      "message": "Web scrape saved; waiting for the social edition before final compilation and merge."
+    },
+    {
+      "at": "2026-12-18T06:16:42Z",
       "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates."
     },
     {
-      "at": "2026-12-18T06:13:20Z",
+      "at": "2026-12-18T06:16:44Z",
       "message": "OpenAI background job accepted; tracking its saved job ID."
-    },
-    {
-      "at": "2026-12-18T06:13:33Z",
-      "message": "OpenAI batch received; applying local format and link checks."
-    },
-    {
-      "at": "2026-12-18T06:13:33Z",
-      "message": "Batch complete: 1 stories ready."
-    },
-    {
-      "at": "2026-12-18T06:13:33Z",
-      "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates."
-    },
-    {
-      "at": "2026-12-18T06:13:34Z",
-      "message": "OpenAI background job accepted; tracking its saved job ID."
-    },
-    {
-      "at": "2026-12-18T06:16:28Z",
-      "message": "OpenAI batch received; applying local format and link checks."
-    },
-    {
-      "at": "2026-12-18T06:16:28Z",
-      "message": "Batch complete: 29 stories ready."
-    },
-    {
-      "at": "2026-12-18T06:16:28Z",
-      "message": "Separate Twitter Luna batch completed."
-    },
-    {
-      "at": "2026-12-18T06:16:29Z",
-      "message": "Publishing social edition."
     }
   ]
 }
