@@ -1,542 +1,6 @@
 {
   "runs": [
     {
-      "started_at": "2026-12-10T06:10:00Z",
-      "kind": "Weibo + Twitter",
-      "events": [
-        {
-          "at": "2026-12-10T06:10:00Z",
-          "stage": "starting",
-          "message": "Starting Weibo + Twitter social edition."
-        },
-        {
-          "at": "2026-12-10T06:10:00Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetching 手机晶片达人, page 1."
-        },
-        {
-          "at": "2026-12-10T06:10:01Z",
-          "stage": "fetch",
-          "message": "m.weibo.cn: fetch started."
-        },
-        {
-          "at": "2026-12-10T06:10:49Z",
-          "stage": "fetch",
-          "message": "m.weibo.cn: HTTP 200, 53853 bytes, 48.0s."
-        },
-        {
-          "at": "2026-12-10T06:10:49Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: 手机晶片达人 — 0 posts in collection window, 0 new."
-        },
-        {
-          "at": "2026-12-10T06:10:49Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetching 数码闲聊站, page 1."
-        },
-        {
-          "at": "2026-12-10T06:10:49Z",
-          "stage": "fetch",
-          "message": "m.weibo.cn: fetch started."
-        },
-        {
-          "at": "2026-12-10T06:11:23Z",
-          "stage": "fetch",
-          "message": "m.weibo.cn: HTTP 200, 43238 bytes, 33.7s."
-        },
-        {
-          "at": "2026-12-10T06:11:23Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: 数码闲聊站 — 6 posts in collection window, 6 new."
-        },
-        {
-          "at": "2026-12-10T06:11:23Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetching 智慧芯片案内人, page 1."
-        },
-        {
-          "at": "2026-12-10T06:11:23Z",
-          "stage": "fetch",
-          "message": "m.weibo.cn: fetch started."
-        },
-        {
-          "at": "2026-12-10T06:11:48Z",
-          "stage": "fetch",
-          "message": "m.weibo.cn: HTTP 200, 48395 bytes, 24.7s."
-        },
-        {
-          "at": "2026-12-10T06:11:48Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetching 智慧芯片案内人, page 2."
-        },
-        {
-          "at": "2026-12-10T06:11:48Z",
-          "stage": "fetch",
-          "message": "m.weibo.cn: fetch started."
-        },
-        {
-          "at": "2026-12-10T06:13:18Z",
-          "stage": "fetch",
-          "message": "m.weibo.cn: ReadTimeout."
-        },
-        {
-          "at": "2026-12-10T06:13:18Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetch failed for 智慧芯片案内人 (ReadTimeout)."
-        },
-        {
-          "at": "2026-12-10T06:13:18Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: 智慧芯片案内人 — 8 posts in collection window, 8 new."
-        },
-        {
-          "at": "2026-12-10T06:13:18Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetching 芯谋研究顾文军, page 1."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "fetch",
-          "message": "m.weibo.cn: fetch started."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "fetch",
-          "message": "m.weibo.cn: ConnectionError."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetch failed for 芯谋研究顾文军 (ConnectionError)."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: 芯谋研究顾文军 — 0 posts in collection window, 0 new."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetching 集微网官方微博, page 1."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetch failed for 集微网官方微博 (gaierror)."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: 集微网官方微博 — 0 posts in collection window, 0 new."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetching 芯智讯官微, page 1."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetch failed for 芯智讯官微 (gaierror)."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: 芯智讯官微 — 0 posts in collection window, 0 new."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetching 电子工程专辑, page 1."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetch failed for 电子工程专辑 (gaierror)."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: 电子工程专辑 — 0 posts in collection window, 0 new."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetching Trendforce集邦咨询, page 1."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetch failed for Trendforce集邦咨询 (gaierror)."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: Trendforce集邦咨询 — 0 posts in collection window, 0 new."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetching 数码王小机, page 1."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: fetch failed for 数码王小机 (gaierror)."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: 数码王小机 — 0 posts in collection window, 0 new."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: reading full text for a new post from 数码闲聊站."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: full text unavailable; retaining the labelled preview."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: reading full text for a new post from 智慧芯片案内人."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: full text unavailable; retaining the labelled preview."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: reading full text for a new post from 智慧芯片案内人."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: full text unavailable; retaining the labelled preview."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: reading full text for a new post from 智慧芯片案内人."
-        },
-        {
-          "at": "2026-12-10T06:13:19Z",
-          "stage": "fetch",
-          "message": "m.weibo.cn: fetch started."
-        },
-        {
-          "at": "2026-12-10T06:13:36Z",
-          "stage": "fetch",
-          "message": "m.weibo.cn: HTTP 200, 2203 bytes, 16.3s."
-        },
-        {
-          "at": "2026-12-10T06:13:36Z",
-          "stage": "weibo_discovery",
-          "message": "Weibo: reading full text for a new post from 智慧芯片案内人."
-        },
-        {
-          "at": "2026-12-10T06:13:36Z",
-          "stage": "fetch",
-          "message": "m.weibo.cn: fetch started."
-        },
-        {
-          "at": "2026-12-10T06:13:49Z",
-          "stage": "fetch",
-          "message": "m.weibo.cn: HTTP 200, 2126 bytes, 12.8s."
-        },
-        {
-          "at": "2026-12-10T06:13:49Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: fetching @jukan05 in the requested window."
-        },
-        {
-          "at": "2026-12-10T06:13:49Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: @jukan05 returned 8 posts."
-        },
-        {
-          "at": "2026-12-10T06:13:49Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: fetching @zephyr_z9 in the requested window."
-        },
-        {
-          "at": "2026-12-10T06:13:49Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: @zephyr_z9 returned 4 posts."
-        },
-        {
-          "at": "2026-12-10T06:13:49Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: fetching @dnystedt in the requested window."
-        },
-        {
-          "at": "2026-12-10T06:13:50Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: @dnystedt returned 13 posts."
-        },
-        {
-          "at": "2026-12-10T06:13:50Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: fetching @pequityresearch in the requested window."
-        },
-        {
-          "at": "2026-12-10T06:13:50Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: @pequityresearch returned 23 posts."
-        },
-        {
-          "at": "2026-12-10T06:13:50Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: fetching @intelfabs in the requested window."
-        },
-        {
-          "at": "2026-12-10T06:13:50Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: @intelfabs returned 3 posts."
-        },
-        {
-          "at": "2026-12-10T06:13:50Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: fetching @ryanhingshing in the requested window."
-        },
-        {
-          "at": "2026-12-10T06:13:50Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: @ryanhingshing returned 1 posts."
-        },
-        {
-          "at": "2026-12-10T06:13:50Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: fetching @sssjeffpu in the requested window."
-        },
-        {
-          "at": "2026-12-10T06:13:51Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: @sssjeffpu returned 0 posts."
-        },
-        {
-          "at": "2026-12-10T06:13:51Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: fetching @zartbotf in the requested window."
-        },
-        {
-          "at": "2026-12-10T06:13:51Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: @zartbotf returned 2 posts."
-        },
-        {
-          "at": "2026-12-10T06:13:51Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: fetching @fundaai in the requested window."
-        },
-        {
-          "at": "2026-12-10T06:13:51Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: @fundaai returned 2 posts."
-        },
-        {
-          "at": "2026-12-10T06:13:51Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: fetching @shanghaojin in the requested window."
-        },
-        {
-          "at": "2026-12-10T06:13:51Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: @shanghaojin returned 0 posts."
-        },
-        {
-          "at": "2026-12-10T06:13:51Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: fetching @mingchikuo in the requested window."
-        },
-        {
-          "at": "2026-12-10T06:13:51Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: @mingchikuo returned 0 posts."
-        },
-        {
-          "at": "2026-12-10T06:13:51Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: fetching @sean_________ in the requested window."
-        },
-        {
-          "at": "2026-12-10T06:13:51Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: @sean_________ returned 0 posts."
-        },
-        {
-          "at": "2026-12-10T06:13:51Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: fetching @qq_timmy in the requested window."
-        },
-        {
-          "at": "2026-12-10T06:13:52Z",
-          "stage": "x_discovery",
-          "message": "Twitter API: @qq_timmy returned 6 posts."
-        },
-        {
-          "at": "2026-12-10T06:13:52Z",
-          "stage": "usage",
-          "message": "Twitter API collection finished."
-        },
-        {
-          "at": "2026-12-10T06:13:54Z",
-          "stage": "summarising",
-          "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates."
-        },
-        {
-          "at": "2026-12-10T06:13:57Z",
-          "stage": "summarising",
-          "message": "OpenAI background job accepted; tracking its saved job ID."
-        },
-        {
-          "at": "2026-12-10T06:14:49Z",
-          "stage": "usage",
-          "message": "Weibo OpenAI response received."
-        },
-        {
-          "at": "2026-12-10T06:14:49Z",
-          "stage": "validation",
-          "message": "OpenAI batch received; applying local format and link checks."
-        },
-        {
-          "at": "2026-12-10T06:14:49Z",
-          "stage": "validation",
-          "message": "Batch complete: 6 stories ready."
-        },
-        {
-          "at": "2026-12-10T06:14:49Z",
-          "stage": "summarising",
-          "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates."
-        },
-        {
-          "at": "2026-12-10T06:14:50Z",
-          "stage": "summarising",
-          "message": "OpenAI background job accepted; tracking its saved job ID."
-        },
-        {
-          "at": "2026-12-10T06:18:37Z",
-          "stage": "usage",
-          "message": "Twitter OpenAI response received."
-        },
-        {
-          "at": "2026-12-10T06:18:37Z",
-          "stage": "validation",
-          "message": "OpenAI batch received; applying local format and link checks."
-        },
-        {
-          "at": "2026-12-10T06:18:37Z",
-          "stage": "validation",
-          "message": "Batch complete: 36 stories ready."
-        },
-        {
-          "at": "2026-12-10T06:18:37Z",
-          "stage": "validation",
-          "message": "Separate Twitter Luna batch completed."
-        },
-        {
-          "at": "2026-12-10T06:18:38Z",
-          "stage": "publishing",
-          "message": "Publishing social edition."
-        },
-        {
-          "at": "2026-12-10T06:18:46Z",
-          "stage": "complete",
-          "message": "Twitter & Weibo ready."
-        }
-      ],
-      "usage": [
-        {
-          "provider": "Bright Data",
-          "component": "Fetch",
-          "requests": 1,
-          "cost_usd": null,
-          "cost_basis": "Account billing required; request cost unavailable."
-        },
-        {
-          "provider": "Bright Data",
-          "component": "Fetch",
-          "requests": 1,
-          "cost_usd": null,
-          "cost_basis": "Account billing required; request cost unavailable."
-        },
-        {
-          "provider": "Bright Data",
-          "component": "Fetch",
-          "requests": 1,
-          "cost_usd": null,
-          "cost_basis": "Account billing required; request cost unavailable."
-        },
-        {
-          "provider": "Bright Data",
-          "component": "Fetch",
-          "requests": 1,
-          "cost_usd": null,
-          "cost_basis": "Account billing required; request cost unavailable."
-        },
-        {
-          "provider": "Bright Data",
-          "component": "Fetch",
-          "requests": 1,
-          "cost_usd": null,
-          "cost_basis": "Account billing required; request cost unavailable."
-        },
-        {
-          "provider": "Bright Data",
-          "component": "Fetch",
-          "requests": 1,
-          "cost_usd": null,
-          "cost_basis": "Account billing required; request cost unavailable."
-        },
-        {
-          "provider": "Bright Data",
-          "component": "Fetch",
-          "requests": 1,
-          "cost_usd": null,
-          "cost_basis": "Account billing required; request cost unavailable."
-        },
-        {
-          "provider": "X API",
-          "component": "Twitter",
-          "requests": 13,
-          "post_resources": 97,
-          "cost_usd": 0.485,
-          "cost_basis": "Upper estimate at $0.005 per unique post resource, including references. Profile reads and billing adjustments not included."
-        },
-        {
-          "provider": "OpenAI",
-          "component": "Weibo",
-          "model": "gpt-6-luna",
-          "input_tokens": 8850,
-          "output_tokens": 7301,
-          "reasoning_tokens": 6150,
-          "cached_tokens": 0,
-          "cache_write_tokens": 8847,
-          "cost_usd": 0.004756675,
-          "cost_basis": "Estimated USD; gpt-6-luna input $0.1/M, cached $0.01/M, cache write $0.125/M, output $0.5/M. Reasoning included in output."
-        },
-        {
-          "provider": "OpenAI",
-          "component": "Twitter",
-          "model": "gpt-6-luna",
-          "input_tokens": 36132,
-          "output_tokens": 33152,
-          "reasoning_tokens": 24216,
-          "cached_tokens": 0,
-          "cache_write_tokens": 36129,
-          "cost_usd": 0.021092424999999998,
-          "cost_basis": "Estimated USD; gpt-6-luna input $0.1/M, cached $0.01/M, cache write $0.125/M, output $0.5/M. Reasoning included in output."
-        }
-      ],
-      "updated_at": "2026-12-10T06:18:46Z",
-      "stage": "complete"
-    },
-    {
       "started_at": "2026-12-11T05:30:01Z",
       "kind": "Web",
       "events": [
@@ -33336,6 +32800,63 @@
       ],
       "updated_at": "2026-12-18T05:36:15Z",
       "stage": "waiting_social"
+    },
+    {
+      "started_at": "2026-12-18T06:10:00Z",
+      "kind": "Weibo + Twitter",
+      "events": [
+        {
+          "at": "2026-12-18T06:10:00Z",
+          "stage": "starting",
+          "message": "Starting Weibo + Twitter social edition."
+        },
+        {
+          "at": "2026-12-18T06:10:00Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetching 手机晶片达人, page 1."
+        },
+        {
+          "at": "2026-12-18T06:10:01Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-18T06:10:15Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 0 bytes, 14.4s."
+        },
+        {
+          "at": "2026-12-18T06:10:15Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetch failed for 手机晶片达人 (SourceFetchError)."
+        },
+        {
+          "at": "2026-12-18T06:10:15Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: 手机晶片达人 — 0 posts in collection window, 0 new."
+        },
+        {
+          "at": "2026-12-18T06:10:15Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetching 数码闲聊站, page 1."
+        },
+        {
+          "at": "2026-12-18T06:10:15Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
+        }
+      ],
+      "usage": [
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        }
+      ],
+      "updated_at": "2026-12-18T06:10:15Z",
+      "stage": "weibo_discovery"
     }
   ]
 }
