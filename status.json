@@ -1,16 +1,23 @@
 {
   "summary": "Collection in progress",
   "state": "running",
-  "message": "Weibo: fetching 数码王小机, page 1.",
-  "stage": "weibo_discovery",
-  "updated_at": "2026-12-18T06:13:01Z",
+  "message": "OpenAI background job accepted; tracking its saved job ID.",
+  "stage": "summarising",
+  "updated_at": "2026-12-18T06:13:31Z",
   "started_at": "2026-12-18T06:10:00Z",
   "counts": {
-    "weibo_candidates": 2
+    "weibo_candidates": 2,
+    "x_candidates": 51,
+    "twitter_api_requests": 13,
+    "twitter_posts_fetched": 70,
+    "openai_calls": 1,
+    "input_tokens_estimated": 4809,
+    "input_text_shortened": false,
+    "openai_generation_attempts": 1
   },
   "stored_totals": {
     "stories": 6012,
-    "evidence": 19611,
+    "evidence": 19664,
     "model_cache": 264,
     "reviews": 2084
   },
@@ -22,84 +29,84 @@
   },
   "events": [
     {
-      "at": "2026-12-18T06:10:15Z",
-      "message": "Weibo: fetching 数码闲聊站, page 1."
+      "at": "2026-12-18T06:13:14Z",
+      "message": "Twitter API: fetching @intelfabs in the requested window."
     },
     {
-      "at": "2026-12-18T06:10:30Z",
-      "message": "Weibo: fetch failed for 数码闲聊站 (SourceFetchError)."
+      "at": "2026-12-18T06:13:14Z",
+      "message": "Twitter API: @intelfabs returned 2 posts."
     },
     {
-      "at": "2026-12-18T06:10:30Z",
-      "message": "Weibo: 数码闲聊站 — 0 posts in collection window, 0 new."
+      "at": "2026-12-18T06:13:14Z",
+      "message": "Twitter API: fetching @ryanhingshing in the requested window."
     },
     {
-      "at": "2026-12-18T06:10:30Z",
-      "message": "Weibo: fetching 智慧芯片案内人, page 1."
+      "at": "2026-12-18T06:13:14Z",
+      "message": "Twitter API: @ryanhingshing returned 0 posts."
     },
     {
-      "at": "2026-12-18T06:10:46Z",
-      "message": "Weibo: fetch failed for 智慧芯片案内人 (SourceFetchError)."
+      "at": "2026-12-18T06:13:14Z",
+      "message": "Twitter API: fetching @sssjeffpu in the requested window."
     },
     {
-      "at": "2026-12-18T06:10:46Z",
-      "message": "Weibo: 智慧芯片案内人 — 0 posts in collection window, 0 new."
+      "at": "2026-12-18T06:13:14Z",
+      "message": "Twitter API: @sssjeffpu returned 0 posts."
     },
     {
-      "at": "2026-12-18T06:10:46Z",
-      "message": "Weibo: fetching 芯谋研究顾文军, page 1."
+      "at": "2026-12-18T06:13:14Z",
+      "message": "Twitter API: fetching @zartbotf in the requested window."
     },
     {
-      "at": "2026-12-18T06:11:28Z",
-      "message": "Weibo: 芯谋研究顾文军 — 0 posts in collection window, 0 new."
+      "at": "2026-12-18T06:13:14Z",
+      "message": "Twitter API: @zartbotf returned 0 posts."
     },
     {
-      "at": "2026-12-18T06:11:28Z",
-      "message": "Weibo: fetching 集微网官方微博, page 1."
+      "at": "2026-12-18T06:13:14Z",
+      "message": "Twitter API: fetching @fundaai in the requested window."
     },
     {
-      "at": "2026-12-18T06:11:43Z",
-      "message": "Weibo: fetch failed for 集微网官方微博 (SourceFetchError)."
+      "at": "2026-12-18T06:13:14Z",
+      "message": "Twitter API: @fundaai returned 1 posts."
     },
     {
-      "at": "2026-12-18T06:11:43Z",
-      "message": "Weibo: 集微网官方微博 — 0 posts in collection window, 0 new."
+      "at": "2026-12-18T06:13:14Z",
+      "message": "Twitter API: fetching @shanghaojin in the requested window."
     },
     {
-      "at": "2026-12-18T06:11:43Z",
-      "message": "Weibo: fetching 芯智讯官微, page 1."
+      "at": "2026-12-18T06:13:15Z",
+      "message": "Twitter API: @shanghaojin returned 2 posts."
     },
     {
-      "at": "2026-12-18T06:11:57Z",
-      "message": "Weibo: fetch failed for 芯智讯官微 (SourceFetchError)."
+      "at": "2026-12-18T06:13:15Z",
+      "message": "Twitter API: fetching @mingchikuo in the requested window."
     },
     {
-      "at": "2026-12-18T06:11:57Z",
-      "message": "Weibo: 芯智讯官微 — 0 posts in collection window, 0 new."
+      "at": "2026-12-18T06:13:15Z",
+      "message": "Twitter API: @mingchikuo returned 0 posts."
     },
     {
-      "at": "2026-12-18T06:11:57Z",
-      "message": "Weibo: fetching 电子工程专辑, page 1."
+      "at": "2026-12-18T06:13:15Z",
+      "message": "Twitter API: fetching @sean_________ in the requested window."
     },
     {
-      "at": "2026-12-18T06:12:11Z",
-      "message": "Weibo: fetch failed for 电子工程专辑 (SourceFetchError)."
+      "at": "2026-12-18T06:13:15Z",
+      "message": "Twitter API: @sean_________ returned 0 posts."
     },
     {
-      "at": "2026-12-18T06:12:11Z",
-      "message": "Weibo: 电子工程专辑 — 0 posts in collection window, 0 new."
+      "at": "2026-12-18T06:13:15Z",
+      "message": "Twitter API: fetching @qq_timmy in the requested window."
     },
     {
-      "at": "2026-12-18T06:12:11Z",
-      "message": "Weibo: fetching Trendforce集邦咨询, page 1."
+      "at": "2026-12-18T06:13:15Z",
+      "message": "Twitter API: @qq_timmy returned 4 posts."
     },
     {
-      "at": "2026-12-18T06:12:26Z",
-      "message": "Weibo: Trendforce集邦咨询 — 2 posts in collection window, 2 new."
+      "at": "2026-12-18T06:13:18Z",
+      "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates."
     },
     {
-      "at": "2026-12-18T06:12:26Z",
-      "message": "Weibo: fetching 数码王小机, page 1."
+      "at": "2026-12-18T06:13:20Z",
+      "message": "OpenAI background job accepted; tracking its saved job ID."
     }
   ]
 }
