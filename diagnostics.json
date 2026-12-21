@@ -33020,6 +33020,56 @@
           "at": "2026-12-21T06:11:45Z",
           "stage": "fetch",
           "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-21T06:12:02Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 0 bytes, 16.9s."
+        },
+        {
+          "at": "2026-12-21T06:12:02Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetch failed for 电子工程专辑 (SourceFetchError)."
+        },
+        {
+          "at": "2026-12-21T06:12:02Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: 电子工程专辑 — 0 posts in collection window, 0 new."
+        },
+        {
+          "at": "2026-12-21T06:12:02Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetching Trendforce集邦咨询, page 1."
+        },
+        {
+          "at": "2026-12-21T06:12:03Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-21T06:12:16Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 0 bytes, 13.6s."
+        },
+        {
+          "at": "2026-12-21T06:12:16Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetch failed for Trendforce集邦咨询 (SourceFetchError)."
+        },
+        {
+          "at": "2026-12-21T06:12:16Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: Trendforce集邦咨询 — 0 posts in collection window, 0 new."
+        },
+        {
+          "at": "2026-12-21T06:12:16Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetching 数码王小机, page 1."
+        },
+        {
+          "at": "2026-12-21T06:12:17Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
         }
       ],
       "usage": [
@@ -33071,9 +33121,23 @@
           "requests": 1,
           "cost_usd": null,
           "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
         }
       ],
-      "updated_at": "2026-12-21T06:11:45Z",
+      "updated_at": "2026-12-21T06:12:17Z",
       "stage": "weibo_discovery"
     }
   ]
