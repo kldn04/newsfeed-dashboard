@@ -1,9 +1,9 @@
 {
-  "summary": "Collection in progress",
+  "summary": "Twitter & Weibo ready · Web collection in progress",
   "state": "running",
-  "message": "OpenAI background job accepted; tracking its saved job ID.",
-  "stage": "summarising",
-  "updated_at": "2026-12-21T06:17:54Z",
+  "message": "Twitter & Weibo ready.",
+  "stage": "complete",
+  "updated_at": "2026-12-21T06:18:25Z",
   "started_at": "2026-12-21T06:10:00Z",
   "counts": {
     "weibo_candidates": 15,
@@ -14,45 +14,27 @@
     "input_tokens_estimated": 96175,
     "input_text_shortened": false,
     "openai_generation_attempts": 1,
-    "openai_tokens": 14252,
-    "openai_input_tokens": 9106,
-    "openai_output_tokens": 5146,
-    "eligible": 5,
-    "held": 0
+    "openai_tokens": 128817,
+    "openai_input_tokens": 93224,
+    "openai_output_tokens": 35593,
+    "eligible": 92,
+    "held": 0,
+    "twitter_openai_input_tokens": 93224,
+    "twitter_openai_output_tokens": 35593
   },
   "stored_totals": {
-    "stories": 6069,
-    "evidence": 20016,
-    "model_cache": 268,
-    "reviews": 2093
+    "stories": 6161,
+    "evidence": 20210,
+    "model_cache": 269,
+    "reviews": 2139
   },
   "review_categories": {
     "Missing original source": 8,
     "Provider/retrieval error": 0,
     "Grounding/date checks": 0,
-    "Editorial exclusions": 2085
+    "Editorial exclusions": 2131
   },
   "events": [
-    {
-      "at": "2026-12-21T06:14:33Z",
-      "message": "Twitter API: fetching @sssjeffpu in the requested window."
-    },
-    {
-      "at": "2026-12-21T06:14:33Z",
-      "message": "Twitter API: @sssjeffpu returned 0 posts."
-    },
-    {
-      "at": "2026-12-21T06:14:33Z",
-      "message": "Twitter API: fetching @zartbotf in the requested window."
-    },
-    {
-      "at": "2026-12-21T06:14:33Z",
-      "message": "Twitter API: @zartbotf returned 0 posts."
-    },
-    {
-      "at": "2026-12-21T06:14:33Z",
-      "message": "Twitter API: fetching @fundaai in the requested window."
-    },
     {
       "at": "2026-12-21T06:14:33Z",
       "message": "Twitter API: @fundaai returned 3 posts."
@@ -112,6 +94,26 @@
     {
       "at": "2026-12-21T06:15:14Z",
       "message": "OpenAI background job accepted; tracking its saved job ID."
+    },
+    {
+      "at": "2026-12-21T06:18:08Z",
+      "message": "OpenAI batch received; applying local format and link checks."
+    },
+    {
+      "at": "2026-12-21T06:18:08Z",
+      "message": "Batch complete: 87 stories ready."
+    },
+    {
+      "at": "2026-12-21T06:18:08Z",
+      "message": "Separate Twitter Luna batch completed."
+    },
+    {
+      "at": "2026-12-21T06:18:09Z",
+      "message": "Publishing social edition."
+    },
+    {
+      "at": "2026-12-21T06:18:17Z",
+      "message": "Twitter & Weibo ready."
     }
   ]
 }
