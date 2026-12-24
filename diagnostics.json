@@ -28613,6 +28613,36 @@
           "at": "2026-12-24T05:32:05Z",
           "stage": "fetch",
           "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-24T05:32:07Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 73004 bytes, 2.2s."
+        },
+        {
+          "at": "2026-12-24T05:32:07Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-24T05:32:09Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 72653 bytes, 2.1s."
+        },
+        {
+          "at": "2026-12-24T05:32:09Z",
+          "stage": "web_discovery",
+          "message": "ZDNet Korea: 2 candidates (ok)."
+        },
+        {
+          "at": "2026-12-24T05:32:10Z",
+          "stage": "web_discovery",
+          "message": "Reading EET China."
+        },
+        {
+          "at": "2026-12-24T05:32:10Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: fetch started."
         }
       ],
       "usage": [
@@ -29098,9 +29128,21 @@
           "component": "Fetch",
           "requests": 1,
           "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
         }
       ],
-      "updated_at": "2026-12-24T05:32:05Z",
+      "updated_at": "2026-12-24T05:32:10Z",
       "stage": "web_discovery"
     }
   ]
