@@ -1,12 +1,12 @@
 {
   "summary": "Collection in progress",
   "state": "running",
-  "message": "Weibo: fetching 数码王小机, page 2.",
+  "message": "Weibo: reading full text for a new post from 集微网官方微博.",
   "stage": "weibo_discovery",
-  "updated_at": "2026-12-24T06:15:04Z",
+  "updated_at": "2026-12-24T06:15:35Z",
   "started_at": "2026-12-24T06:10:00Z",
   "counts": {
-    "weibo_candidates": 24
+    "weibo_candidates": 34
   },
   "stored_totals": {
     "stories": 6340,
@@ -21,26 +21,6 @@
     "Editorial exclusions": 2161
   },
   "events": [
-    {
-      "at": "2026-12-24T06:10:30Z",
-      "message": "Weibo: fetching 智慧芯片案内人, page 1."
-    },
-    {
-      "at": "2026-12-24T06:10:43Z",
-      "message": "Weibo: fetch failed for 智慧芯片案内人 (SourceFetchError)."
-    },
-    {
-      "at": "2026-12-24T06:10:43Z",
-      "message": "Weibo: 智慧芯片案内人 — 0 posts in collection window, 0 new."
-    },
-    {
-      "at": "2026-12-24T06:10:43Z",
-      "message": "Weibo: fetching 芯谋研究顾文军, page 1."
-    },
-    {
-      "at": "2026-12-24T06:11:03Z",
-      "message": "Weibo: 芯谋研究顾文军 — 0 posts in collection window, 0 new."
-    },
     {
       "at": "2026-12-24T06:11:03Z",
       "message": "Weibo: fetching 集微网官方微博, page 1."
@@ -100,6 +80,26 @@
     {
       "at": "2026-12-24T06:14:49Z",
       "message": "Weibo: fetching 数码王小机, page 2."
+    },
+    {
+      "at": "2026-12-24T06:15:11Z",
+      "message": "Weibo: fetch failed for 数码王小机 (SourceFetchError)."
+    },
+    {
+      "at": "2026-12-24T06:15:11Z",
+      "message": "Weibo: 数码王小机 — 10 posts in collection window, 10 new."
+    },
+    {
+      "at": "2026-12-24T06:15:11Z",
+      "message": "Weibo: reading full text for a new post from 数码闲聊站."
+    },
+    {
+      "at": "2026-12-24T06:15:27Z",
+      "message": "Weibo: full text unavailable; retaining the labelled preview."
+    },
+    {
+      "at": "2026-12-24T06:15:27Z",
+      "message": "Weibo: reading full text for a new post from 集微网官方微博."
     }
   ]
 }
