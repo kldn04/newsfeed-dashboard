@@ -28188,6 +28188,26 @@
           "at": "2026-12-25T06:22:32Z",
           "stage": "summarising",
           "message": "OpenAI background job accepted; tracking its saved job ID."
+        },
+        {
+          "at": "2026-12-25T06:24:45Z",
+          "stage": "usage",
+          "message": "Web + Twitter OpenAI response received."
+        },
+        {
+          "at": "2026-12-25T06:24:45Z",
+          "stage": "validation",
+          "message": "OpenAI batch received; applying local format and link checks."
+        },
+        {
+          "at": "2026-12-25T06:24:45Z",
+          "stage": "validation",
+          "message": "Batch complete: 28 stories ready."
+        },
+        {
+          "at": "2026-12-25T06:24:46Z",
+          "stage": "publishing",
+          "message": "Publishing web edition."
         }
       ],
       "usage": [
@@ -29263,10 +29283,22 @@
           "component": "Fetch",
           "requests": 1,
           "cost_usd": 0
+        },
+        {
+          "provider": "OpenAI",
+          "component": "Web + Twitter",
+          "model": "gpt-6-luna",
+          "input_tokens": 175670,
+          "output_tokens": 26566,
+          "reasoning_tokens": 18812,
+          "cached_tokens": 0,
+          "cache_write_tokens": 175667,
+          "cost_usd": 0.035241675,
+          "cost_basis": "Estimated USD; gpt-6-luna input $0.1/M, cached $0.01/M, cache write $0.125/M, output $0.5/M. Reasoning included in output."
         }
       ],
-      "updated_at": "2026-12-25T06:22:32Z",
-      "stage": "summarising"
+      "updated_at": "2026-12-25T06:24:46Z",
+      "stage": "publishing"
     },
     {
       "started_at": "2026-12-25T06:10:00Z",
