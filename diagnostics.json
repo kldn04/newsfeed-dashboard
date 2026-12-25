@@ -29116,6 +29116,61 @@
           "at": "2026-12-25T05:35:48Z",
           "stage": "fetch",
           "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-25T05:35:48Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 289615 bytes, 0.4s."
+        },
+        {
+          "at": "2026-12-25T05:35:49Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-25T05:35:49Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 291425 bytes, 0.5s."
+        },
+        {
+          "at": "2026-12-25T05:35:49Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-25T05:35:50Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 292567 bytes, 0.5s."
+        },
+        {
+          "at": "2026-12-25T05:35:50Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-25T05:35:50Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 293128 bytes, 0.5s."
+        },
+        {
+          "at": "2026-12-25T05:35:51Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-25T05:35:52Z",
+          "stage": "fetch",
+          "message": "money.udn.com: direct HTTP 200, 290860 bytes, 1.2s."
+        },
+        {
+          "at": "2026-12-25T05:35:52Z",
+          "stage": "web_discovery",
+          "message": "Economic Daily (UDN): 18 dated articles captured (partial)."
+        },
+        {
+          "at": "2026-12-25T05:35:52Z",
+          "stage": "waiting_social",
+          "message": "Web scrape saved; waiting for the social edition before final compilation and merge."
         }
       ],
       "usage": [
@@ -30161,10 +30216,40 @@
           "component": "Fetch",
           "requests": 1,
           "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
         }
       ],
-      "updated_at": "2026-12-25T05:35:48Z",
-      "stage": "web_discovery"
+      "updated_at": "2026-12-25T05:35:52Z",
+      "stage": "waiting_social"
     }
   ]
 }
