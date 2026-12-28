@@ -1,9 +1,9 @@
 {
   "summary": "Collection in progress",
   "state": "running",
-  "message": "Weibo: reading full text for a new post from 智慧芯片案内人.",
+  "message": "Weibo: reading full text for a new post from 集微网官方微博.",
   "stage": "weibo_discovery",
-  "updated_at": "2026-12-28T06:19:04Z",
+  "updated_at": "2026-12-28T06:19:35Z",
   "started_at": "2026-12-28T06:10:01Z",
   "counts": {
     "weibo_candidates": 41
@@ -21,18 +21,6 @@
     "Editorial exclusions": 2202
   },
   "events": [
-    {
-      "at": "2026-12-28T06:14:13Z",
-      "message": "Weibo: 集微网官方微博 — 11 posts in collection window, 11 new."
-    },
-    {
-      "at": "2026-12-28T06:14:13Z",
-      "message": "Weibo: fetching 芯智讯官微, page 1."
-    },
-    {
-      "at": "2026-12-28T06:14:29Z",
-      "message": "Weibo: fetching 芯智讯官微, page 2."
-    },
     {
       "at": "2026-12-28T06:15:59Z",
       "message": "Weibo: fetch failed for 芯智讯官微 (ReadTimeout)."
@@ -100,6 +88,18 @@
     {
       "at": "2026-12-28T06:19:03Z",
       "message": "Weibo: reading full text for a new post from 智慧芯片案内人."
+    },
+    {
+      "at": "2026-12-28T06:19:10Z",
+      "message": "Weibo: full text unavailable; retaining the labelled preview."
+    },
+    {
+      "at": "2026-12-28T06:19:10Z",
+      "message": "Weibo: reading full text for a new post from 集微网官方微博."
+    },
+    {
+      "at": "2026-12-28T06:19:23Z",
+      "message": "Weibo: reading full text for a new post from 集微网官方微博."
     }
   ]
 }
