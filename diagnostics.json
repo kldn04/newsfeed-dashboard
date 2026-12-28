@@ -25072,6 +25072,346 @@
       ],
       "updated_at": "2026-12-25T06:22:27Z",
       "stage": "complete"
+    },
+    {
+      "started_at": "2026-12-28T05:30:01Z",
+      "kind": "Web",
+      "events": [
+        {
+          "at": "2026-12-28T05:30:01Z",
+          "stage": "starting",
+          "message": "Starting web edition."
+        },
+        {
+          "at": "2026-12-28T05:30:01Z",
+          "stage": "web_discovery",
+          "message": "Reading CTEE."
+        },
+        {
+          "at": "2026-12-28T05:30:01Z",
+          "stage": "fetch",
+          "message": "www.ctee.com.tw: fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:17Z",
+          "stage": "fetch",
+          "message": "www.ctee.com.tw: HTTP 200, 133207 bytes, 16.2s."
+        },
+        {
+          "at": "2026-12-28T05:30:17Z",
+          "stage": "web_discovery",
+          "message": "CTEE: 4 candidates (ok)."
+        },
+        {
+          "at": "2026-12-28T05:30:17Z",
+          "stage": "web_discovery",
+          "message": "Reading TheLec."
+        },
+        {
+          "at": "2026-12-28T05:30:18Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:19Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 98955 bytes, 1.5s."
+        },
+        {
+          "at": "2026-12-28T05:30:20Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:20Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 124714 bytes, 0.6s."
+        },
+        {
+          "at": "2026-12-28T05:30:20Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:21Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 125097 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-28T05:30:21Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:22Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 124656 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-28T05:30:22Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:22Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 128729 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-28T05:30:22Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:23Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 125429 bytes, 0.4s."
+        },
+        {
+          "at": "2026-12-28T05:30:23Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:24Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 125858 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-28T05:30:24Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:24Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 127095 bytes, 0.4s."
+        },
+        {
+          "at": "2026-12-28T05:30:24Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:25Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 121693 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-28T05:30:25Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:25Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 124872 bytes, 0.4s."
+        },
+        {
+          "at": "2026-12-28T05:30:25Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:26Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 117878 bytes, 0.4s."
+        },
+        {
+          "at": "2026-12-28T05:30:26Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:26Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 118387 bytes, 0.4s."
+        },
+        {
+          "at": "2026-12-28T05:30:27Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:27Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 118816 bytes, 0.4s."
+        },
+        {
+          "at": "2026-12-28T05:30:27Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:28Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 118153 bytes, 0.4s."
+        },
+        {
+          "at": "2026-12-28T05:30:28Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:28Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 124338 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-28T05:30:28Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:29Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 125849 bytes, 0.4s."
+        },
+        {
+          "at": "2026-12-28T05:30:29Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:30Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 128195 bytes, 0.4s."
+        },
+        {
+          "at": "2026-12-28T05:30:30Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-28T05:30:30Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct HTTP 200, 122798 bytes, 0.4s."
+        },
+        {
+          "at": "2026-12-28T05:30:30Z",
+          "stage": "fetch",
+          "message": "www.thelec.kr: direct fetch started."
+        }
+      ],
+      "usage": [
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        }
+      ],
+      "updated_at": "2026-12-28T05:30:30Z",
+      "stage": "web_discovery"
     }
   ]
 }
