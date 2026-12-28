@@ -1,9 +1,9 @@
 {
   "summary": "Collection in progress",
   "state": "running",
-  "message": "Reading MoneyToday.",
-  "stage": "web_discovery",
-  "updated_at": "2026-12-28T05:35:04Z",
+  "message": "Web scrape saved; waiting for the social edition before final compilation and merge.",
+  "stage": "waiting_social",
+  "updated_at": "2026-12-28T05:35:34Z",
   "started_at": "2026-12-28T05:30:01Z",
   "counts": {},
   "stored_totals": {
@@ -19,22 +19,6 @@
     "Editorial exclusions": 2202
   },
   "events": [
-    {
-      "at": "2026-12-28T05:31:15Z",
-      "message": "Initial article scrape: Ijiwei"
-    },
-    {
-      "at": "2026-12-28T05:31:16Z",
-      "message": "Reading TrendForce."
-    },
-    {
-      "at": "2026-12-28T05:31:20Z",
-      "message": "TrendForce: 3 candidates (ok)."
-    },
-    {
-      "at": "2026-12-28T05:31:20Z",
-      "message": "Reading ZDNet Korea."
-    },
     {
       "at": "2026-12-28T05:31:59Z",
       "message": "ZDNet Korea: 11 candidates (ok)."
@@ -98,6 +82,22 @@
     {
       "at": "2026-12-28T05:34:56Z",
       "message": "Reading MoneyToday."
+    },
+    {
+      "at": "2026-12-28T05:35:17Z",
+      "message": "MoneyToday: 36 dated articles captured (ok)."
+    },
+    {
+      "at": "2026-12-28T05:35:17Z",
+      "message": "Reading Economic Daily (UDN)."
+    },
+    {
+      "at": "2026-12-28T05:35:30Z",
+      "message": "Economic Daily (UDN): 12 dated articles captured (partial)."
+    },
+    {
+      "at": "2026-12-28T05:35:30Z",
+      "message": "Web scrape saved; waiting for the social edition before final compilation and merge."
     }
   ]
 }
