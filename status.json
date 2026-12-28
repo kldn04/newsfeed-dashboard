@@ -1,16 +1,22 @@
 {
   "summary": "Collection in progress",
   "state": "running",
-  "message": "Weibo: reading full text for a new post from 集微网官方微博.",
-  "stage": "weibo_discovery",
-  "updated_at": "2026-12-28T06:22:07Z",
+  "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates.",
+  "stage": "summarising",
+  "updated_at": "2026-12-28T06:22:37Z",
   "started_at": "2026-12-28T06:10:01Z",
   "counts": {
-    "weibo_candidates": 41
+    "weibo_candidates": 41,
+    "x_candidates": 140,
+    "twitter_api_requests": 13,
+    "twitter_posts_fetched": 236,
+    "openai_calls": 1,
+    "input_tokens_estimated": 18289,
+    "input_text_shortened": false
   },
   "stored_totals": {
     "stories": 6443,
-    "evidence": 21140,
+    "evidence": 21321,
     "model_cache": 282,
     "reviews": 2210
   },
@@ -22,84 +28,84 @@
   },
   "events": [
     {
-      "at": "2026-12-28T06:16:13Z",
-      "message": "Weibo: fetching Trendforce集邦咨询, page 1."
+      "at": "2026-12-28T06:22:31Z",
+      "message": "Twitter API: @pequityresearch returned 31 posts."
     },
     {
-      "at": "2026-12-28T06:16:24Z",
-      "message": "Weibo: Trendforce集邦咨询 — 0 posts in collection window, 0 new."
+      "at": "2026-12-28T06:22:31Z",
+      "message": "Twitter API: fetching @intelfabs in the requested window."
     },
     {
-      "at": "2026-12-28T06:16:24Z",
-      "message": "Weibo: fetching 数码王小机, page 1."
+      "at": "2026-12-28T06:22:31Z",
+      "message": "Twitter API: @intelfabs returned 0 posts."
     },
     {
-      "at": "2026-12-28T06:16:38Z",
-      "message": "Weibo: fetching 数码王小机, page 2."
+      "at": "2026-12-28T06:22:31Z",
+      "message": "Twitter API: fetching @ryanhingshing in the requested window."
     },
     {
-      "at": "2026-12-28T06:18:08Z",
-      "message": "Weibo: fetch failed for 数码王小机 (ReadTimeout)."
+      "at": "2026-12-28T06:22:31Z",
+      "message": "Twitter API: @ryanhingshing returned 5 posts."
     },
     {
-      "at": "2026-12-28T06:18:08Z",
-      "message": "Weibo: 数码王小机 — 10 posts in collection window, 10 new."
+      "at": "2026-12-28T06:22:31Z",
+      "message": "Twitter API: fetching @sssjeffpu in the requested window."
     },
     {
-      "at": "2026-12-28T06:18:08Z",
-      "message": "Weibo: reading full text for a new post from 智慧芯片案内人."
+      "at": "2026-12-28T06:22:32Z",
+      "message": "Twitter API: @sssjeffpu returned 0 posts."
     },
     {
-      "at": "2026-12-28T06:18:21Z",
-      "message": "Weibo: full text unavailable; retaining the labelled preview."
+      "at": "2026-12-28T06:22:32Z",
+      "message": "Twitter API: fetching @zartbotf in the requested window."
     },
     {
-      "at": "2026-12-28T06:18:21Z",
-      "message": "Weibo: reading full text for a new post from 智慧芯片案内人."
+      "at": "2026-12-28T06:22:32Z",
+      "message": "Twitter API: @zartbotf returned 0 posts."
     },
     {
-      "at": "2026-12-28T06:18:35Z",
-      "message": "Weibo: reading full text for a new post from 智慧芯片案内人."
+      "at": "2026-12-28T06:22:32Z",
+      "message": "Twitter API: fetching @fundaai in the requested window."
     },
     {
-      "at": "2026-12-28T06:18:50Z",
-      "message": "Weibo: reading full text for a new post from 智慧芯片案内人."
+      "at": "2026-12-28T06:22:32Z",
+      "message": "Twitter API: @fundaai returned 1 posts."
     },
     {
-      "at": "2026-12-28T06:19:03Z",
-      "message": "Weibo: reading full text for a new post from 智慧芯片案内人."
+      "at": "2026-12-28T06:22:32Z",
+      "message": "Twitter API: fetching @shanghaojin in the requested window."
     },
     {
-      "at": "2026-12-28T06:19:10Z",
-      "message": "Weibo: full text unavailable; retaining the labelled preview."
+      "at": "2026-12-28T06:22:32Z",
+      "message": "Twitter API: @shanghaojin returned 0 posts."
     },
     {
-      "at": "2026-12-28T06:19:10Z",
-      "message": "Weibo: reading full text for a new post from 集微网官方微博."
+      "at": "2026-12-28T06:22:32Z",
+      "message": "Twitter API: fetching @mingchikuo in the requested window."
     },
     {
-      "at": "2026-12-28T06:19:23Z",
-      "message": "Weibo: reading full text for a new post from 集微网官方微博."
+      "at": "2026-12-28T06:22:32Z",
+      "message": "Twitter API: @mingchikuo returned 6 posts."
     },
     {
-      "at": "2026-12-28T06:20:53Z",
-      "message": "Weibo: full text unavailable; retaining the labelled preview."
+      "at": "2026-12-28T06:22:32Z",
+      "message": "Twitter API: fetching @sean_________ in the requested window."
     },
     {
-      "at": "2026-12-28T06:20:54Z",
-      "message": "Weibo: reading full text for a new post from 集微网官方微博."
+      "at": "2026-12-28T06:22:32Z",
+      "message": "Twitter API: @sean_________ returned 1 posts."
     },
     {
-      "at": "2026-12-28T06:21:09Z",
-      "message": "Weibo: reading full text for a new post from 集微网官方微博."
+      "at": "2026-12-28T06:22:32Z",
+      "message": "Twitter API: fetching @qq_timmy in the requested window."
     },
     {
-      "at": "2026-12-28T06:21:26Z",
-      "message": "Weibo: full text unavailable; retaining the labelled preview."
+      "at": "2026-12-28T06:22:33Z",
+      "message": "Twitter API: @qq_timmy returned 32 posts."
     },
     {
-      "at": "2026-12-28T06:21:26Z",
-      "message": "Weibo: reading full text for a new post from 集微网官方微博."
+      "at": "2026-12-28T06:22:36Z",
+      "message": "Waiting for the single OpenAI batch: summaries, priority and duplicates."
     }
   ]
 }
