@@ -29463,6 +29463,46 @@
           "at": "2026-12-28T06:12:43Z",
           "stage": "fetch",
           "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-28T06:14:13Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: ReadTimeout."
+        },
+        {
+          "at": "2026-12-28T06:14:13Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetch failed for 集微网官方微博 (ReadTimeout)."
+        },
+        {
+          "at": "2026-12-28T06:14:13Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: 集微网官方微博 — 11 posts in collection window, 11 new."
+        },
+        {
+          "at": "2026-12-28T06:14:13Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetching 芯智讯官微, page 1."
+        },
+        {
+          "at": "2026-12-28T06:14:14Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-28T06:14:29Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 43227 bytes, 14.9s."
+        },
+        {
+          "at": "2026-12-28T06:14:29Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetching 芯智讯官微, page 2."
+        },
+        {
+          "at": "2026-12-28T06:14:29Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
         }
       ],
       "usage": [
@@ -29507,9 +29547,23 @@
           "requests": 1,
           "cost_usd": null,
           "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
         }
       ],
-      "updated_at": "2026-12-28T06:12:43Z",
+      "updated_at": "2026-12-28T06:14:29Z",
       "stage": "weibo_discovery"
     }
   ]
