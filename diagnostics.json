@@ -26153,6 +26153,141 @@
           "at": "2026-12-29T05:31:11Z",
           "stage": "fetch",
           "message": "ijiwei.com: fetch started."
+        },
+        {
+          "at": "2026-12-29T05:31:30Z",
+          "stage": "fetch",
+          "message": "ijiwei.com: HTTP 200, 40918 bytes, 19.4s."
+        },
+        {
+          "at": "2026-12-29T05:31:31Z",
+          "stage": "fetch",
+          "message": "ijiwei.com: direct content incomplete; using Bright Data fallback."
+        },
+        {
+          "at": "2026-12-29T05:31:31Z",
+          "stage": "fetch",
+          "message": "ijiwei.com: fetch started."
+        },
+        {
+          "at": "2026-12-29T05:31:33Z",
+          "stage": "fetch",
+          "message": "ijiwei.com: HTTP 200, 40993 bytes, 2.4s."
+        },
+        {
+          "at": "2026-12-29T05:31:33Z",
+          "stage": "fetch",
+          "message": "ijiwei.com: direct content incomplete; using Bright Data fallback."
+        },
+        {
+          "at": "2026-12-29T05:31:33Z",
+          "stage": "fetch",
+          "message": "ijiwei.com: fetch started."
+        },
+        {
+          "at": "2026-12-29T05:31:42Z",
+          "stage": "fetch",
+          "message": "ijiwei.com: HTTP 200, 41127 bytes, 8.9s."
+        },
+        {
+          "at": "2026-12-29T05:31:43Z",
+          "stage": "web_discovery",
+          "message": "Reading TrendForce."
+        },
+        {
+          "at": "2026-12-29T05:31:43Z",
+          "stage": "fetch",
+          "message": "www.trendforce.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-29T05:31:44Z",
+          "stage": "fetch",
+          "message": "www.trendforce.com: direct HTTP 200, 77606 bytes, 1.3s."
+        },
+        {
+          "at": "2026-12-29T05:31:44Z",
+          "stage": "fetch",
+          "message": "www.trendforce.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-29T05:31:44Z",
+          "stage": "fetch",
+          "message": "www.trendforce.com: direct HTTP 200, 74092 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-29T05:31:45Z",
+          "stage": "fetch",
+          "message": "www.trendforce.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-29T05:31:45Z",
+          "stage": "fetch",
+          "message": "www.trendforce.com: direct HTTP 200, 77787 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-29T05:31:45Z",
+          "stage": "fetch",
+          "message": "www.trendforce.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-29T05:31:45Z",
+          "stage": "fetch",
+          "message": "www.trendforce.com: direct HTTP 200, 71313 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-29T05:31:45Z",
+          "stage": "fetch",
+          "message": "www.trendforce.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-29T05:31:46Z",
+          "stage": "fetch",
+          "message": "www.trendforce.com: direct HTTP 200, 74521 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-29T05:31:46Z",
+          "stage": "fetch",
+          "message": "www.trendforce.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-29T05:31:46Z",
+          "stage": "fetch",
+          "message": "www.trendforce.com: direct HTTP 200, 74538 bytes, 0.3s."
+        },
+        {
+          "at": "2026-12-29T05:31:46Z",
+          "stage": "web_discovery",
+          "message": "TrendForce: 4 candidates (ok)."
+        },
+        {
+          "at": "2026-12-29T05:31:46Z",
+          "stage": "web_discovery",
+          "message": "Reading ZDNet Korea."
+        },
+        {
+          "at": "2026-12-29T05:31:47Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-29T05:31:49Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 71861 bytes, 2.5s."
+        },
+        {
+          "at": "2026-12-29T05:31:49Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-29T05:31:52Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 73475 bytes, 2.8s."
+        },
+        {
+          "at": "2026-12-29T05:31:52Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
         }
       ],
       "usage": [
@@ -26501,9 +26636,78 @@
           "component": "Fetch",
           "requests": 1,
           "cost_usd": 0
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
         }
       ],
-      "updated_at": "2026-12-29T05:31:11Z",
+      "updated_at": "2026-12-29T05:31:52Z",
       "stage": "web_discovery"
     }
   ]
