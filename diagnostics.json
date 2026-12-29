@@ -29168,6 +29168,51 @@
           "at": "2026-12-29T06:10:40Z",
           "stage": "fetch",
           "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-29T06:10:52Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 63139 bytes, 12.6s."
+        },
+        {
+          "at": "2026-12-29T06:10:52Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: 芯谋研究顾文军 — 1 posts in collection window, 1 new."
+        },
+        {
+          "at": "2026-12-29T06:10:52Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetching 集微网官方微博, page 1."
+        },
+        {
+          "at": "2026-12-29T06:10:52Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2026-12-29T06:11:06Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 0 bytes, 13.3s."
+        },
+        {
+          "at": "2026-12-29T06:11:06Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetch failed for 集微网官方微博 (SourceFetchError)."
+        },
+        {
+          "at": "2026-12-29T06:11:06Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: 集微网官方微博 — 0 posts in collection window, 0 new."
+        },
+        {
+          "at": "2026-12-29T06:11:06Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetching 芯智讯官微, page 1."
+        },
+        {
+          "at": "2026-12-29T06:11:06Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
         }
       ],
       "usage": [
@@ -29191,9 +29236,23 @@
           "requests": 1,
           "cost_usd": null,
           "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
         }
       ],
-      "updated_at": "2026-12-29T06:10:40Z",
+      "updated_at": "2026-12-29T06:11:06Z",
       "stage": "weibo_discovery"
     }
   ]
