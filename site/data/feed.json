@@ -4,7 +4,7 @@
   "generated_at": "2026-12-30T06:10:00Z",
   "next_refresh_at": "2026-12-31T06:10:00Z",
   "window": {
-    "start": "2026-12-29T06:10:00Z",
+    "start": "2026-12-29T05:30:00Z",
     "end": "2026-12-30T06:10:00Z",
     "weekend_coverage": false
   },
@@ -25,113 +25,6 @@
     "qq_timmy"
   ],
   "source_status": [
-    {
-      "name": "CTEE",
-      "status": "ok",
-      "discovered": 5
-    },
-    {
-      "name": "TheLec",
-      "status": "partial",
-      "discovered": 20
-    },
-    {
-      "name": "Tom’s Hardware",
-      "status": "partial",
-      "discovered": 10
-    },
-    {
-      "name": "Ijiwei",
-      "status": "partial",
-      "discovered": 20
-    },
-    {
-      "name": "TrendForce",
-      "status": "ok",
-      "discovered": 4
-    },
-    {
-      "name": "ZDNet Korea",
-      "status": "ok",
-      "discovered": 7
-    },
-    {
-      "name": "EET China",
-      "status": "failed",
-      "discovered": 0
-    },
-    {
-      "name": "IDC",
-      "status": "ok",
-      "discovered": 0,
-      "captured": 0,
-      "retrieval_failures": 0,
-      "undated": 0,
-      "previews": 0
-    },
-    {
-      "name": "Counterpoint Research",
-      "status": "failed",
-      "discovered": 0,
-      "captured": 0,
-      "retrieval_failures": 0,
-      "undated": 0,
-      "previews": 0
-    },
-    {
-      "name": "Seoul Economic Daily",
-      "status": "partial",
-      "discovered": 28,
-      "captured": 21,
-      "retrieval_failures": 0,
-      "undated": 0,
-      "previews": 0
-    },
-    {
-      "name": "Asia Economy",
-      "status": "partial",
-      "discovered": 14,
-      "captured": 13,
-      "retrieval_failures": 1,
-      "undated": 0,
-      "previews": 0
-    },
-    {
-      "name": "Hankook Ilbo",
-      "status": "partial",
-      "discovered": 12,
-      "captured": 6,
-      "retrieval_failures": 0,
-      "undated": 0,
-      "previews": 0
-    },
-    {
-      "name": "ETNews",
-      "status": "ok",
-      "discovered": 38,
-      "captured": 18,
-      "retrieval_failures": 0,
-      "undated": 0,
-      "previews": 0
-    },
-    {
-      "name": "MoneyToday",
-      "status": "partial",
-      "discovered": 40,
-      "captured": 25,
-      "retrieval_failures": 0,
-      "undated": 0,
-      "previews": 0
-    },
-    {
-      "name": "Economic Daily (UDN)",
-      "status": "partial",
-      "discovered": 20,
-      "captured": 18,
-      "retrieval_failures": 0,
-      "undated": 0,
-      "previews": 1
-    },
     {
       "name": "Weibo · 手机晶片达人",
       "status": "ok",
@@ -254,17 +147,124 @@
       "status": "ok",
       "discovered": 4,
       "retrieval": "x_api"
+    },
+    {
+      "name": "CTEE",
+      "status": "ok",
+      "discovered": 4
+    },
+    {
+      "name": "TheLec",
+      "status": "partial",
+      "discovered": 20
+    },
+    {
+      "name": "Tom’s Hardware",
+      "status": "partial",
+      "discovered": 10
+    },
+    {
+      "name": "Ijiwei",
+      "status": "partial",
+      "discovered": 20
+    },
+    {
+      "name": "TrendForce",
+      "status": "ok",
+      "discovered": 4
+    },
+    {
+      "name": "ZDNet Korea",
+      "status": "ok",
+      "discovered": 4
+    },
+    {
+      "name": "EET China",
+      "status": "failed",
+      "discovered": 0
+    },
+    {
+      "name": "IDC",
+      "status": "ok",
+      "discovered": 0,
+      "captured": 0,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 0
+    },
+    {
+      "name": "Counterpoint Research",
+      "status": "failed",
+      "discovered": 0,
+      "captured": 0,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 0
+    },
+    {
+      "name": "Seoul Economic Daily",
+      "status": "partial",
+      "discovered": 27,
+      "captured": 26,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 0
+    },
+    {
+      "name": "Asia Economy",
+      "status": "partial",
+      "discovered": 14,
+      "captured": 14,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 0
+    },
+    {
+      "name": "Hankook Ilbo",
+      "status": "partial",
+      "discovered": 13,
+      "captured": 13,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 0
+    },
+    {
+      "name": "ETNews",
+      "status": "ok",
+      "discovered": 34,
+      "captured": 23,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 0
+    },
+    {
+      "name": "MoneyToday",
+      "status": "ok",
+      "discovered": 38,
+      "captured": 22,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 0
+    },
+    {
+      "name": "Economic Daily (UDN)",
+      "status": "partial",
+      "discovered": 18,
+      "captured": 17,
+      "retrieval_failures": 0,
+      "undated": 0,
+      "previews": 0
     }
   ],
   "partial": true,
   "x_digest_ids": [
-    "8820864c252a2f7fb19d",
-    "8268ebf4653b8c8e9b9b",
-    "def445e4d2c7f2e8c8df",
-    "c91033a3f75391c96d02",
-    "d0564fdfa330ed9ce7c4",
     "c8a6c40d1231b4c1274a",
     "9257255484c7a0576b7b",
+    "def445e4d2c7f2e8c8df",
+    "8820864c252a2f7fb19d",
+    "8268ebf4653b8c8e9b9b",
+    "c91033a3f75391c96d02",
+    "d0564fdfa330ed9ce7c4",
     "46d22504dae2d1780221",
     "b3dede5fc6f5b9b975d2",
     "ece7983fea44b382df75",
@@ -273,16 +273,402 @@
     "6200728ea9bdc8d7af70",
     "63ba6082dd58bf4e4917",
     "56040149271443521ea0",
+    "8184eb23c69e6a9755b6",
     "94513e2c79d81b6dc83f",
     "b844df642d706c6b9d30",
+    "843e0fb90f1b897012a1",
     "aaff5ed2a03cfe32deaf",
     "3f7213c12834934c78f4",
-    "55aebfb56e72e6385e9f",
     "fe142ca9743145a17561",
+    "55aebfb56e72e6385e9f",
     "89a22a80cf4b317e5fe0",
     "cb84de0840614460f958"
   ],
   "stories": [
+    {
+      "id": "6ab3c9de071dad6e5672",
+      "headline": "Horizon Robotics takes the top November share in China’s advanced driver-assistance chips",
+      "bullets": [
+        "Horizon Robotics installed 282,002 advanced driver-assistance domain-control chips in China in November, giving it a reported 29.6% monthly share and the top position in that market.",
+        "The report says cumulative Journey-series shipments reached 17 million units and that the chips cover more than 40 vehicle brands and nearly 500 models.",
+        "The November market-share figures are attributed to NE Times’ ranking; the shipment and partnership figures are reported company disclosures."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Horizon Robotics"
+          ],
+          "name": "Horizon Robotics"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "BYD"
+          ],
+          "name": "BYD"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Volkswagen"
+          ],
+          "name": "Volkswagen"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Bosch"
+          ],
+          "name": "Bosch"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Denso"
+          ],
+          "name": "Denso"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 72,
+      "priority": "High",
+      "score_reason": "The reported share and shipment figures establish meaningful scale for an automotive-compute supplier.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://ijiwei.com/n/1163137",
+          "name": "Ijiwei",
+          "published_at": "2026-12-30T05:15:57Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-30T05:15:57Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
+    },
+    {
+      "id": "7eefd53c014fd5fcd226",
+      "headline": "Zhen Ding plans 10–12 factory ramps for AI-related substrates and boards",
+      "bullets": [
+        "Zhen Ding says server, optical-module and IC-substrate businesses together exceeded 33% of its revenue in November for the first time.",
+        "The company is targeting 10–12 new factories entering production from late 2026 through 2027, covering HDI, mSAP, high-layer-count boards and IC substrates.",
+        "Zhen Ding expects its 2026 product-mix shift to translate into more operating contribution in 2027; the outlook is company guidance, not completed capacity."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Zhen Ding"
+          ],
+          "name": "Zhen Ding"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · Advanced Packaging · Substrates · Supply Chain",
+      "categories": [
+        "Compute",
+        "Advanced Packaging",
+        "Substrates",
+        "Supply Chain"
+      ],
+      "importance": 77,
+      "priority": "High",
+      "score_reason": "The planned output covers advanced substrates and board capacity for servers and optical modules, with a reported increase in higher-value revenue mix.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://money.udn.com/money/story/5612/9970739",
+          "name": "Economic Daily (UDN)",
+          "published_at": "2026-12-30T05:04:16Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-30T05:04:16Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
+    },
+    {
+      "id": "46cd3bdafefbc26f3045",
+      "headline": "MangoBoost targets KRW 100 billion next-year revenue and a 1MW AI factory",
+      "bullets": [
+        "MangoBoost said inference services and AI infrastructure-system sales topped KRW 10 billion within two months of its October service launch; it is targeting KRW 100 billion in revenue next year.",
+        "The company is building a 1MW AI factory in Seoul for completion in 1Q27 and plans to expand GPU-server and on-premises inference offerings. South Korea’s National Growth Fund approved a KRW 20 billion indirect investment.",
+        "MangoBoost is also pursuing a $150 million Series B, and the report puts its pre-money valuation at about $700 million. The factory and fundraising remain plans."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "MangoBoost"
+          ],
+          "name": "MangoBoost"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 73,
+      "priority": "High",
+      "score_reason": "The company’s inference service, planned compute facility and funding are material AI-infrastructure developments.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.etnews.com/20261230000298",
+          "name": "ETNews",
+          "published_at": "2026-12-30T05:03:16Z"
+        },
+        {
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=67598",
+          "name": "TheLec",
+          "published_at": "2026-12-30T01:27:11Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-30T05:03:16Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
+    },
+    {
+      "id": "c8a6c40d1231b4c1274a",
+      "headline": "TrendForce sees DRAM gains slowing as NAND prices fall in 1Q27",
+      "bullets": [
+        "TrendForce expects conventional DRAM contract prices to rise 3%–8% quarter over quarter in 1Q27, while NAND flash contract prices may fall 3%–8% as weaker consumer-electronics demand and softer server procurement affect the market.",
+        "A separate ZDNet Korea roundup says DDR5 server RDIMM spot prices fell 44% from their September peak to Dec. 21. It contrasts that with Omdia’s forecast of a 40.9% rise in 2027 DRAM ASP and a record $1.1428 trillion in DRAM revenue.",
+        "The roundup also cites JPMorgan and BNP Paribas forecasts for memory-price peaks and easing supply constraints in 2027. These are attributed research views, not confirmed outcomes."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "TrendForce"
+          ],
+          "name": "TrendForce"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Omdia"
+          ],
+          "name": "Omdia"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "JPMorgan"
+          ],
+          "name": "JPMorgan"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "BNP Paribas"
+          ],
+          "name": "BNP Paribas"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · DRAM · NAND · Supply Chain",
+      "categories": [
+        "Compute",
+        "DRAM",
+        "NAND",
+        "Supply Chain"
+      ],
+      "importance": 90,
+      "priority": "Critical",
+      "score_reason": "Material near-term price and supply outlook for the two largest memory categories, with conflicting research views and a sharp spot-price move.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.ctee.com.tw/news/20261230700077-430501",
+          "name": "CTEE",
+          "published_at": "2026-12-29T16:00:00Z"
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261230103121",
+          "name": "ZDNet Korea",
+          "published_at": "2026-12-30T04:47:41Z"
+        },
+        {
+          "url": "https://x.com/dnystedt/status/2138070076775620842",
+          "name": "@dnystedt",
+          "published_at": "2026-12-30T00:30:04Z"
+        },
+        {
+          "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+          "name": "www.trendforce.com",
+          "published_at": null
+        },
+        {
+          "url": "https://x.com/sssjeffpu/status/2138092342498542040",
+          "name": "@sssjeffpu",
+          "published_at": "2026-12-30T01:58:32Z"
+        },
+        {
+          "url": "https://twitter.com/trendforce/status/2137942243767931122",
+          "name": "twitter.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/dnystedt/status/2138070076775620842",
+          "handle": "dnystedt",
+          "published_at": "2026-12-30T00:30:04Z"
+        },
+        {
+          "url": "https://x.com/sssjeffpu/status/2138092342498542040",
+          "handle": "sssjeffpu",
+          "published_at": "2026-12-30T01:58:32Z"
+        }
+      ],
+      "published_at": "2026-12-30T04:47:41Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T06:10:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 2
+    },
+    {
+      "id": "9af1f75746242cb90bd7",
+      "headline": "Angkun Semiconductor raises RMB 1 billion to expand wafer metrology development",
+      "bullets": [
+        "Chinese wafer optical-metrology supplier Angkun Semiconductor announced a RMB 1 billion strategic financing round, with proceeds earmarked for next-generation inspection and metrology development, advanced-node validation, production and delivery capacity, and a new manufacturing base.",
+        "The company says its unpatterned-wafer defect tool has completed validation and entered batch shipments, and that its 2026 AP8 tool can detect 10.5nm particles with domestically sourced core components.",
+        "These are company-reported product and funding claims; the supplied article gives no company valuation."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Angkun Semiconductor"
+          ],
+          "name": "Angkun Semiconductor"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "AMEC"
+          ],
+          "name": "AMEC"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "WFE · Foundry · China Supply Chain · Supply Chain",
+      "categories": [
+        "WFE",
+        "Foundry",
+        "China Supply Chain",
+        "Supply Chain"
+      ],
+      "importance": 77,
+      "priority": "High",
+      "score_reason": "The large financing is directed at a critical front-end inspection and metrology bottleneck and includes reported customer validation and shipments.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://ijiwei.com/n/1163114",
+          "name": "Ijiwei",
+          "published_at": "2026-12-30T04:35:13Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-30T04:35:13Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
+    },
+    {
+      "id": "fe142ca9743145a17561",
+      "headline": "Google says attackers stole code copies for two Gemini models",
+      "bullets": [
+        "Google said an attacker used a vulnerability tied to employee credentials to obtain code copies for Gemini 4 Hydrogen and Gemini 4 Carbon from a cloud testing environment on Dec. 24–25.",
+        "Google said it found no evidence of model alteration, insider involvement, or unauthorized access to customer, user or training data. It has not disclosed the amount or exact type of code taken, or whether model weights were included.",
+        "The claims and investigation status are based on Google’s statements as summarized by the supplied reports; the incident’s full scope remains unclear."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Google"
+          ],
+          "name": "Google"
+        }
+      ],
+      "topic_tier": 3,
+      "topic": "Models",
+      "categories": [
+        "Models"
+      ],
+      "importance": 82,
+      "priority": "Critical",
+      "score_reason": "The reported theft targets frontier-model technology; the unknown scope and possible weight exposure make it a material AI-security event.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://sedaily.com/article/20132586",
+          "name": "Seoul Economic Daily",
+          "published_at": "2026-12-30T04:30:05Z"
+        },
+        {
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=67595",
+          "name": "TheLec",
+          "published_at": "2026-12-30T01:11:43Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138041141803241897",
+          "name": "@zephyr_z9",
+          "published_at": "2026-12-29T22:35:05Z"
+        },
+        {
+          "url": "https://twitter.com/ShanuMathew93/status/2138026406349263126",
+          "name": "twitter.com",
+          "published_at": null
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138026661874749706",
+          "name": "@zephyr_z9",
+          "published_at": "2026-12-29T21:37:33Z"
+        },
+        {
+          "url": "https://twitter.com/joseph_h_garvin/status/2137996010286665984",
+          "name": "twitter.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/zephyr_z9/status/2138041141803241897",
+          "handle": "zephyr_z9",
+          "published_at": "2026-12-29T22:35:05Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138026661874749706",
+          "handle": "zephyr_z9",
+          "published_at": "2026-12-29T21:37:33Z"
+        }
+      ],
+      "published_at": "2026-12-30T04:30:05Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T06:10:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 2
+    },
     {
       "id": "4236367897fe57719e8b",
       "headline": "Gu Wenjun argues China must step up semiconductor manufacturing amid sanctions",
@@ -336,6 +722,70 @@
           "text_truncated": false
         }
       ]
+    },
+    {
+      "id": "521f8f6897b83036a7a7",
+      "headline": "Bosch warns higher DDR prices could add about €2 billion to its costs",
+      "bullets": [
+        "Ijiwei’s recap of Bosch’s outlook says rising DDR prices could add about €2 billion to Bosch’s global costs; it says automotive businesses in China could face costs of several billion yuan.",
+        "The recap says Samsung and SK hynix have extended some long-term memory supply agreements to as long as seven years, while TrendForce expects most 2027 DRAM and HBM capacity to be locked under contracts. It also cites Micron’s disclosure that 75% of its expected 2027 capacity was presold.",
+        "The cited analysis describes higher memory content per vehicle and elevated component prices as a cost risk for automakers in 2027, while noting that lower memory use and alternative sourcing are possible responses."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Bosch"
+          ],
+          "name": "Bosch"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Samsung Electronics"
+          ],
+          "name": "Samsung Electronics"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "SK hynix"
+          ],
+          "name": "SK hynix"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Micron"
+          ],
+          "name": "Micron"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · DRAM · NAND · Supply Chain",
+      "categories": [
+        "Compute",
+        "DRAM",
+        "NAND",
+        "Supply Chain"
+      ],
+      "importance": 84,
+      "priority": "Critical",
+      "score_reason": "Automotive memory is a distinct demand segment facing reported cost increases and constrained long-term supply.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://ijiwei.com/n/1163102",
+          "name": "Ijiwei",
+          "published_at": "2026-12-30T04:05:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-30T04:05:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
     },
     {
       "id": "94513e2c79d81b6dc83f",
@@ -411,6 +861,154 @@
       "updated_at": "2026-12-30T06:10:00Z",
       "revision": 1,
       "source_category": "Twitter"
+    },
+    {
+      "id": "6b54da41c2676cc23e18",
+      "headline": "Researchers integrate a memristor random-number source with silicon for medical-AI training",
+      "bullets": [
+        "A research team integrated a 5nm-thick aluminum-oxide/polymer memristor film onto silicon transistors to create a physical random-number source, then used the output to train a chest X-ray image-generation model.",
+        "In the reported experiments, the team says four possible output values were each produced with 25% probability without calibration. Machine-learning optimization raised one direct-current synthesis yield from 5% to 47%.",
+        "The research was published online Nov. 23, according to the report; the Dec. 30 article is a recap, not a newly published study."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Korea Institute for Basic Science"
+          ],
+          "name": "Korea Institute for Basic Science"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Dankook University"
+          ],
+          "name": "Dankook University"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Kyungpook National University"
+          ],
+          "name": "Kyungpook National University"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "KAIST"
+          ],
+          "name": "KAIST"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Foundry · Compute · Materials & Inputs",
+      "categories": [
+        "Foundry",
+        "Compute",
+        "Materials & Inputs"
+      ],
+      "importance": 72,
+      "priority": "High",
+      "score_reason": "The work is a substantive semiconductor-device integration result with a demonstrated AI-training application; the older publication context is retained.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.asiae.co.kr/article/2026123012482173254",
+          "name": "Asia Economy",
+          "published_at": "2026-12-30T03:48:21Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-30T03:48:21Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
+    },
+    {
+      "id": "cfe0cf7287836c993a9f",
+      "headline": "NXP introduces MCX E32 safety-focused industrial microcontrollers",
+      "bullets": [
+        "NXP introduced the MCX E32 family of 5V microcontrollers for industrial and appliance applications, with dual 160MHz Arm Cortex-M7 cores, up to 4MB flash and 512KB SRAM with ECC.",
+        "NXP lists integrated motor-control and power-conversion functions, six CAN FD interfaces and TSN-capable Ethernet. The company says the hardware is pursuing TÜV SÜD SIL 2 certification and supports an industrial temperature range up to 135°C.",
+        "These are product specifications and certification plans presented in NXP’s supplied product material."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "NXP"
+          ],
+          "name": "NXP"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Analog · Compute",
+      "categories": [
+        "Analog",
+        "Compute"
+      ],
+      "importance": 70,
+      "priority": "High",
+      "score_reason": "A new industrial MCU family is a qualifying analog and embedded-compute product announcement.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://ijiwei.com/n/1163091",
+          "name": "Ijiwei",
+          "published_at": "2026-12-30T03:44:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-30T03:44:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
+    },
+    {
+      "id": "aa3219b1b6acc612021a",
+      "headline": "AMEC says its Primo Nanova etch-tool shipments exceed 2,000 chambers",
+      "bullets": [
+        "China-based AMEC says its Primo Nanova 12-inch ICP etch tool has surpassed 2,000 reaction chambers shipped worldwide.",
+        "The company positions the tool for logic, DRAM and 3D NAND production and says its design supports uniform etching and stable manufacturing across multiple process generations.",
+        "The shipment milestone is a company announcement; the supplied report does not provide independent performance comparisons."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "AMEC"
+          ],
+          "name": "AMEC"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "WFE · Foundry · DRAM · NAND · Supply Chain",
+      "categories": [
+        "WFE",
+        "Foundry",
+        "DRAM",
+        "NAND",
+        "Supply Chain"
+      ],
+      "importance": 78,
+      "priority": "High",
+      "score_reason": "A meaningful shipment milestone for a Chinese supplier of front-end etch equipment used across logic and memory.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://ijiwei.com/n/1163086",
+          "name": "Ijiwei",
+          "published_at": "2026-12-30T03:14:49Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-30T03:14:49Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
     },
     {
       "id": "8268ebf4653b8c8e9b9b",
@@ -575,6 +1173,69 @@
       "updated_at": "2026-12-30T06:10:00Z",
       "revision": 1,
       "source_category": "Twitter"
+    },
+    {
+      "id": "90ed4ae46166f00bffb6",
+      "headline": "AI demand lifts MLCC prices as data-center lead times reach about 40 weeks",
+      "bullets": [
+        "Japanese MLCC export prices averaged ¥0.94 per unit in November, up 6% month over month and 35% year over year, while export volume fell 12% month over month.",
+        "TrendForce’s data-center component lead-time tracking puts MLCC lead times at about 40 weeks, well above the cited normal range of 12 weeks. Goldman Sachs said November ASPs were at a 10-year high in its tracking series.",
+        "The report attributes the pricing and long lead times to a richer AI- and data-center product mix, while consumer-electronics demand weakened seasonally."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Murata"
+          ],
+          "name": "Murata"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Samsung Electro-Mechanics"
+          ],
+          "name": "Samsung Electro-Mechanics"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Goldman Sachs"
+          ],
+          "name": "Goldman Sachs"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "TrendForce"
+          ],
+          "name": "TrendForce"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Analog · Compute · Supply Chain",
+      "categories": [
+        "Analog",
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 72,
+      "priority": "High",
+      "score_reason": "The reported component pricing and lead-time data indicate a constrained supply chain for AI-server electronics.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261230104743",
+          "name": "ZDNet Korea",
+          "published_at": "2026-12-30T02:03:29Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-30T02:03:29Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
     },
     {
       "id": "b844df642d706c6b9d30",
@@ -784,77 +1445,6 @@
         }
       ],
       "published_at": "2026-12-30T01:58:47Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-30T06:10:00Z",
-      "updated_at": "2026-12-30T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "c8a6c40d1231b4c1274a",
-      "headline": "TrendForce sees DRAM gains slowing as NAND prices fall in 1Q27",
-      "bullets": [
-        "TrendForce expects 1Q27 DRAM contract prices to rise 3%–8% quarter over quarter, as export controls curb server procurement in Asia and end-market demand weakens.",
-        "TrendForce's outlook puts NAND flash contract prices down 3%–8% quarter over quarter. Jeff Pu says this is weaker than his earlier NAND pricing view."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "TrendForce"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Jeff Pu"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "DRAM · NAND · Supply Chain",
-      "categories": [
-        "DRAM",
-        "NAND",
-        "Supply Chain"
-      ],
-      "importance": 73,
-      "priority": "High",
-      "score_reason": "The forecast covers both major memory categories and identifies demand and export-control effects on pricing.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2138070076775620842",
-          "name": "@dnystedt",
-          "published_at": "2026-12-30T00:30:04Z"
-        },
-        {
-          "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
-          "name": "www.trendforce.com",
-          "published_at": null
-        },
-        {
-          "url": "https://x.com/sssjeffpu/status/2138092342498542040",
-          "name": "@sssjeffpu",
-          "published_at": "2026-12-30T01:58:32Z"
-        },
-        {
-          "url": "https://twitter.com/trendforce/status/2137942243767931122",
-          "name": "twitter.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2138070076775620842",
-          "handle": "dnystedt",
-          "published_at": "2026-12-30T00:30:04Z"
-        },
-        {
-          "url": "https://x.com/sssjeffpu/status/2138092342498542040",
-          "handle": "sssjeffpu",
-          "published_at": "2026-12-30T01:58:32Z"
-        }
-      ],
-      "published_at": "2026-12-30T01:58:32Z",
       "date_precision": "time",
       "first_seen_at": "2026-12-30T06:10:00Z",
       "updated_at": "2026-12-30T06:10:00Z",
@@ -1074,6 +1664,85 @@
       "source_category": "Twitter"
     },
     {
+      "id": "fe13c8cb234ba4d6d985",
+      "headline": "Chinese EDA firms link AI agents to a broader domestic design-tool ecosystem",
+      "bullets": [
+        "Chinese EDA vendors are adding AI agents to semiconductor design tools. Companies cited include Huada Jiutian, Primarius, UniVista, X-Epic and Xinhe Semiconductor; vendor claims include faster analog-design work and reduced manual effort.",
+        "Minimax said it signed strategic partnerships with several Chinese EDA companies spanning chip-design agents, analog design, digital design and advanced packaging. The report describes this as a coordinated effort to build a domestic design-tool ecosystem.",
+        "The article says U.S. suppliers Synopsys, Cadence and Siemens EDA hold more than 80% of China’s EDA market. Vendor performance figures are company claims."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Minimax"
+          ],
+          "name": "Minimax"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Huada Jiutian"
+          ],
+          "name": "Huada Jiutian"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Primarius"
+          ],
+          "name": "Primarius"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Synopsys"
+          ],
+          "name": "Synopsys"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Cadence"
+          ],
+          "name": "Cadence"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Siemens EDA"
+          ],
+          "name": "Siemens EDA"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Analog · Compute · Advanced Packaging · China Supply Chain · Supply Chain",
+      "categories": [
+        "Analog",
+        "Compute",
+        "Advanced Packaging",
+        "China Supply Chain",
+        "Supply Chain"
+      ],
+      "importance": 73,
+      "priority": "High",
+      "score_reason": "The partnerships and product work concern semiconductor design infrastructure and China’s reliance on foreign EDA tools.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.etnews.com/20261230000102",
+          "name": "ETNews",
+          "published_at": "2026-12-30T00:46:28Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-30T00:46:28Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
+    },
+    {
       "id": "8820864c252a2f7fb19d",
       "headline": "Google's 2027 TPU output may rival Nvidia's as Meta secures Crux AI capacity",
       "bullets": [
@@ -1159,112 +1828,6 @@
         }
       ],
       "published_at": "2026-12-30T00:32:54Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-30T06:10:00Z",
-      "updated_at": "2026-12-30T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "def445e4d2c7f2e8c8df",
-      "headline": "Samsung reportedly accelerates Taylor 2nm ramp amid advanced-capacity shortages",
-      "bullets": [
-        "A media report says Samsung is accelerating 2nm production at its Taylor, Texas, site amid strong demand and a shortage of advanced capacity.",
-        "Samsung's Austin subsidiary has hired engineers in preparation for mass production in 2027, the report says.",
-        "The company is also hiring for a second fab, which is expected to enter mass production in 2030."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Samsung Electronics"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Supply Chain"
-      ],
-      "importance": 77,
-      "priority": "High",
-      "score_reason": "A major foundry's advanced-node capacity plans have significant scale and supply-chain relevance.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2138068960998535192",
-          "name": "@dnystedt",
-          "published_at": "2026-12-30T00:25:38Z"
-        },
-        {
-          "url": "https://www.mt.co.kr/industry/2026/12/29/2026122915174537357",
-          "name": "www.mt.co.kr",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2138068960998535192",
-          "handle": "dnystedt",
-          "published_at": "2026-12-30T00:25:38Z"
-        }
-      ],
-      "published_at": "2026-12-30T00:25:38Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-30T06:10:00Z",
-      "updated_at": "2026-12-30T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "9257255484c7a0576b7b",
-      "headline": "TSMC forecast to capture 90% of new foundry revenue this quarter",
-      "bullets": [
-        "Counterpoint Research estimates TSMC will capture about $9 of every $10 in new global foundry revenue this quarter, according to the cited report.",
-        "The research forecasts 2026 pure-play foundry revenue rising 37% to $236 billion and TSMC revenue increasing about 44% to $176 billion."
-      ],
-      "companies": [
-        {
-          "ticker": "TSM",
-          "aliases": [],
-          "name": "TSMC"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Counterpoint Research"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Supply Chain"
-      ],
-      "importance": 70,
-      "priority": "High",
-      "score_reason": "The forecast signals strong foundry market concentration and includes material full-year revenue estimates.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2138068700985184475",
-          "name": "@dnystedt",
-          "published_at": "2026-12-30T00:24:36Z"
-        },
-        {
-          "url": "https://money.udn.com/money/story/5612/9969674",
-          "name": "money.udn.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2138068700985184475",
-          "handle": "dnystedt",
-          "published_at": "2026-12-30T00:24:36Z"
-        }
-      ],
-      "published_at": "2026-12-30T00:24:36Z",
       "date_precision": "time",
       "first_seen_at": "2026-12-30T06:10:00Z",
       "updated_at": "2026-12-30T06:10:00Z",
@@ -1361,71 +1924,6 @@
         }
       ],
       "published_at": "2026-12-29T23:33:57Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-30T06:10:00Z",
-      "updated_at": "2026-12-30T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "fe142ca9743145a17561",
-      "headline": "Zephyr argues alleged Google breach could expose more than model weights",
-      "bullets": [
-        "Zephyr argues that an alleged Google breach could have exposed more than model weights, including internal research chats, algorithms, tokenizers and optimizers; the post says the hackers may have had access for at least two days.",
-        "Zephyr also speculates that a senior researcher in Google's AI group may have been compromised. These claims are not independently verified in the supplied text.",
-        "He says that if China obtained both model weights and algorithms, the U.S.–China AI capability gap could narrow from 6–9 months to 0–4 weeks; this is a hypothetical estimate."
-      ],
-      "companies": [
-        {
-          "ticker": "GOOGL",
-          "aliases": [],
-          "name": "Google"
-        }
-      ],
-      "topic_tier": 3,
-      "topic": "Models",
-      "categories": [
-        "Models"
-      ],
-      "importance": 70,
-      "priority": "High",
-      "score_reason": "The commentary concerns potential exposure of frontier-AI research and model-development assets, while preserving its speculative status.",
-      "verification": "opinion",
-      "sources": [
-        {
-          "url": "https://x.com/zephyr_z9/status/2138041141803241897",
-          "name": "@zephyr_z9",
-          "published_at": "2026-12-29T22:35:05Z"
-        },
-        {
-          "url": "https://twitter.com/ShanuMathew93/status/2138026406349263126",
-          "name": "twitter.com",
-          "published_at": null
-        },
-        {
-          "url": "https://x.com/zephyr_z9/status/2138026661874749706",
-          "name": "@zephyr_z9",
-          "published_at": "2026-12-29T21:37:33Z"
-        },
-        {
-          "url": "https://twitter.com/joseph_h_garvin/status/2137996010286665984",
-          "name": "twitter.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/zephyr_z9/status/2138041141803241897",
-          "handle": "zephyr_z9",
-          "published_at": "2026-12-29T22:35:05Z"
-        },
-        {
-          "url": "https://x.com/zephyr_z9/status/2138026661874749706",
-          "handle": "zephyr_z9",
-          "published_at": "2026-12-29T21:37:33Z"
-        }
-      ],
-      "published_at": "2026-12-29T22:35:05Z",
       "date_precision": "time",
       "first_seen_at": "2026-12-30T06:10:00Z",
       "updated_at": "2026-12-30T06:10:00Z",
@@ -1581,6 +2079,143 @@
       "source_category": "Twitter"
     },
     {
+      "id": "843e0fb90f1b897012a1",
+      "headline": "Musk denies SpaceX gets Nvidia discounts but does not address other possible perks",
+      "bullets": [
+        "Elon Musk denied receiving discounts from Nvidia, saying SpaceX pays the same price as other customers and that Nvidia maintains consistent pricing.",
+        "The New York Times had reported that Nvidia gave SpaceX discounts and allowed it to skip the queue for some components, citing four people familiar with the relationship. Musk’s statement addresses pricing, not whether SpaceX received priority allocation or other benefits."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "SpaceX"
+          ],
+          "name": "SpaceX"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Nvidia"
+          ],
+          "name": "Nvidia"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 65,
+      "priority": "High",
+      "score_reason": "The dispute concerns GPU pricing and allocation in a constrained AI-hardware market; the conflicting claims remain attributed.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+          "name": "Tom’s Hardware",
+          "published_at": "2026-12-29T20:49:42Z"
+        },
+        {
+          "url": "https://x.com/elonmusk/status/2137784052581339511",
+          "name": "x.com",
+          "published_at": null
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
+          "name": "www.nytimes.com",
+          "published_at": null
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2137787730733961515",
+          "name": "@pequityresearch",
+          "published_at": "2026-12-29T05:48:07Z"
+        },
+        {
+          "url": "https://x.com/i/web/status/2137784052581339511",
+          "name": "x.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/pequityresearch/status/2137787730733961515",
+          "handle": "pequityresearch",
+          "published_at": "2026-12-29T05:48:07Z"
+        }
+      ],
+      "published_at": "2026-12-29T20:49:42Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-29T06:10:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 2
+    },
+    {
+      "id": "9fe5765897af24180053",
+      "headline": "Moore Threads unveils its 96GB S180 GPU for local AI and graphics",
+      "bullets": [
+        "Moore Threads unveiled the S180 GPU with 96GB of memory, a 768-bit bus and claimed bandwidth of 920GB/s. The company claims 57.6 TFLOPS FP32 and 920 TFLOPS dense FP4 performance; independent benchmarks are not provided.",
+        "The company claims up to 2.5× prefill and 2.9× decode throughput versus an RTX 5080 on an unspecified DeepSeek V4 Flash setup. Tom’s Hardware notes that the comparison may chiefly reflect the S180’s 96GB capacity versus the RTX 5080’s 16GB.",
+        "Moore Threads also showed a professional X500 version with 192GB. Pricing and availability were not announced."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Moore Threads"
+          ],
+          "name": "Moore Threads"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Nvidia"
+          ],
+          "name": "Nvidia"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · China Supply Chain",
+      "categories": [
+        "Compute",
+        "China Supply Chain"
+      ],
+      "importance": 76,
+      "priority": "High",
+      "score_reason": "The launch is a substantive Chinese GPU and local-AI hardware development, with performance claims clearly identified as unverified.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+          "name": "Tom’s Hardware",
+          "published_at": "2026-12-29T19:59:46Z"
+        },
+        {
+          "url": "https://ijiwei.com/n/1162513",
+          "name": "Ijiwei",
+          "published_at": "2026-12-29T05:05:00Z"
+        },
+        {
+          "url": "https://x.com/jukan05/status/2137749285315944472",
+          "name": "@jukan05",
+          "published_at": "2026-12-29T03:15:21Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/jukan05/status/2137749285315944472",
+          "handle": "jukan05",
+          "published_at": "2026-12-29T03:15:21Z"
+        }
+      ],
+      "published_at": "2026-12-29T19:59:46Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-29T06:10:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 3
+    },
+    {
       "id": "d0564fdfa330ed9ce7c4",
       "headline": "Nvidia Rubin rentals could lower upfront rack costs but pressure operator returns",
       "bullets": [
@@ -1653,6 +2288,202 @@
       "source_category": "Twitter"
     },
     {
+      "id": "b41f24eb5e00c7a01e45",
+      "headline": "Four states seek to pause advanced-model development in a lawsuit against major AI labs",
+      "bullets": [
+        "Four U.S. states filed suit against OpenAI, Anthropic and Meta, alleging violations of public-nuisance law and seeking to bar development or release of more advanced models until independent safety reviews are completed.",
+        "Seven current or former researchers submitted sworn statements alleging inadequate safety reviews and safeguards. OpenAI and Anthropic denied the allegations; Meta declined to comment.",
+        "The requested injunction and researchers’ claims are allegations in ongoing litigation, not findings of fact."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "OpenAI"
+          ],
+          "name": "OpenAI"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Anthropic"
+          ],
+          "name": "Anthropic"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Meta"
+          ],
+          "name": "Meta"
+        }
+      ],
+      "topic_tier": 3,
+      "topic": "Models",
+      "categories": [
+        "Models"
+      ],
+      "importance": 80,
+      "priority": "Critical",
+      "score_reason": "The case directly challenges frontier-model development and could affect AI safety review and release practices.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://money.udn.com/money/story/5612/9969645",
+          "name": "Economic Daily (UDN)",
+          "published_at": "2026-12-29T19:08:07Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2137657554025185441",
+          "name": "@pequityresearch",
+          "published_at": "2026-12-28T21:10:51Z"
+        },
+        {
+          "url": "https://twitter.com/liquidtrading/status/2137651131518013487",
+          "name": "twitter.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/pequityresearch/status/2137657554025185441",
+          "handle": "pequityresearch",
+          "published_at": "2026-12-28T21:10:51Z"
+        }
+      ],
+      "published_at": "2026-12-29T19:08:07Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-29T06:10:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 2
+    },
+    {
+      "id": "ca0c81ffa8d41e5fef2e",
+      "headline": "Optical-module prices rise as DSP supply tightens and chip vendors prepare faster products",
+      "bullets": [
+        "Taiwanese industry reporting says some Chinese optical-module makers have raised 800G prices by at least 10% and 1.6T prices by as much as 25%–30%; sources caution that increases vary by customer and urgent spot orders.",
+        "DSP shortages are identified as a constraint. MediaTek subsidiary Airoha began shipping a single-channel 100G PAM4 DSP in 3Q26; it expects the product to ramp in 1H27 and is developing a 200G generation for a targeted 2027 tape-out.",
+        "Realtek is developing PAM4 DSP solutions for 400G and 800G modules, with products expected in 2H27, according to the cited report."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "MediaTek"
+          ],
+          "name": "MediaTek"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Airoha"
+          ],
+          "name": "Airoha"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Realtek"
+          ],
+          "name": "Realtek"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Broadcom"
+          ],
+          "name": "Broadcom"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Marvell"
+          ],
+          "name": "Marvell"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Analog · Compute · Supply Chain",
+      "categories": [
+        "Analog",
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 80,
+      "priority": "Critical",
+      "score_reason": "The coverage joins reported optical-module price increases with DSP scarcity and named suppliers’ product roadmaps.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://money.udn.com/money/story/5612/9969656",
+          "name": "Economic Daily (UDN)",
+          "published_at": "2026-12-29T18:50:55Z"
+        },
+        {
+          "url": "https://money.udn.com/money/story/5612/9969660",
+          "name": "Economic Daily (UDN)",
+          "published_at": "2026-12-29T18:46:37Z"
+        },
+        {
+          "url": "https://x.com/jukan05/status/2137712165557793231",
+          "name": "@jukan05",
+          "published_at": "2026-12-29T00:47:51Z"
+        },
+        {
+          "url": "https://www.stcn.com/article/detail/4399059.html",
+          "name": "www.stcn.com",
+          "published_at": null
+        },
+        {
+          "url": "https://x.com/dnystedt/status/2137733361187905583",
+          "name": "@dnystedt",
+          "published_at": "2026-12-29T02:12:05Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2137629657734529528",
+          "name": "@pequityresearch",
+          "published_at": "2026-12-28T19:20:00Z"
+        },
+        {
+          "url": "https://x.com/qq_timmy/status/2137764937707770269",
+          "name": "@qq_timmy",
+          "published_at": "2026-12-29T04:17:33Z"
+        },
+        {
+          "url": "https://x.com/i/web/status/2137587009795621143",
+          "name": "x.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/jukan05/status/2137712165557793231",
+          "handle": "jukan05",
+          "published_at": "2026-12-29T00:47:51Z"
+        },
+        {
+          "url": "https://x.com/dnystedt/status/2137733361187905583",
+          "handle": "dnystedt",
+          "published_at": "2026-12-29T02:12:05Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2137629657734529528",
+          "handle": "pequityresearch",
+          "published_at": "2026-12-28T19:20:00Z"
+        },
+        {
+          "url": "https://x.com/qq_timmy/status/2137764937707770269",
+          "handle": "qq_timmy",
+          "published_at": "2026-12-29T04:17:33Z"
+        }
+      ],
+      "published_at": "2026-12-29T18:50:55Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-29T06:10:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 2
+    },
+    {
       "id": "16fbe56565911b866adf",
       "headline": "Tesla Optimus chip supply described as a major constraint on production plans",
       "bullets": [
@@ -1709,6 +2540,473 @@
       "source_category": "Twitter"
     },
     {
+      "id": "9257255484c7a0576b7b",
+      "headline": "Counterpoint forecasts TSMC will capture about 90% of new foundry revenue this quarter",
+      "bullets": [
+        "Counterpoint Research forecasts 2026 pure-play foundry revenue of $236 billion, up 37%, and TSMC revenue of $176 billion, up about 44%. It estimates TSMC will capture nearly $9 of every $10 in incremental global foundry revenue in the fourth quarter.",
+        "The recap says TSMC is expanding 2nm capacity, preparing for A14 pilot production in 2027 and targeting A14 mass production in 2028. It also identifies tight CoWoS capacity as a constraint on AI-product deliveries.",
+        "Counterpoint says TSMC is seeking support from OSAT partners including Amkor and Siliconware Precision Industries for advanced packaging."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "TSMC"
+          ],
+          "name": "TSMC"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Counterpoint Research"
+          ],
+          "name": "Counterpoint Research"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Amkor"
+          ],
+          "name": "Amkor"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Siliconware Precision Industries"
+          ],
+          "name": "Siliconware Precision Industries"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Foundry · Compute · Advanced Packaging · Supply Chain",
+      "categories": [
+        "Foundry",
+        "Compute",
+        "Advanced Packaging",
+        "Supply Chain"
+      ],
+      "importance": 88,
+      "priority": "Critical",
+      "score_reason": "The research combines market-share, advanced-node capacity and CoWoS bottleneck findings relevant to foundry and packaging supply.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://money.udn.com/money/story/5612/9969674",
+          "name": "money.udn.com",
+          "published_at": null
+        },
+        {
+          "url": "https://x.com/dnystedt/status/2138068700985184475",
+          "name": "@dnystedt",
+          "published_at": "2026-12-30T00:24:36Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/dnystedt/status/2138068700985184475",
+          "handle": "dnystedt",
+          "published_at": "2026-12-30T00:24:36Z"
+        }
+      ],
+      "published_at": "2026-12-29T18:42:41Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T06:10:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 2
+    },
+    {
+      "id": "0add45874740f9464f7c",
+      "headline": "Sun-E approves NT$2.095 billion in 2027 equipment spending for reclaimed-wafer capacity",
+      "bullets": [
+        "Reclaimed-wafer supplier Sun-E’s board approved a 2027 capital-spending budget of NT$2.095 billion for production equipment.",
+        "The company plans to expand its Taichung Port plant. Analysts cited in the report estimate monthly reclaimed-wafer capacity could reach 1.5 million wafers in 2027 and 1.8 million in 2028.",
+        "The expansion is tied to rising reclaimed-wafer demand as leading foundries add advanced-process capacity; the capacity estimates are analyst forecasts."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Sun-E"
+          ],
+          "name": "Sun-E"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "WFE · Materials & Inputs · Supply Chain",
+      "categories": [
+        "WFE",
+        "Materials & Inputs",
+        "Supply Chain"
+      ],
+      "importance": 72,
+      "priority": "High",
+      "score_reason": "Reclaimed wafers are a semiconductor production input, and the capex plan adds supply in response to foundry expansion.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.ctee.com.tw/news/20261230700200-430501",
+          "name": "CTEE",
+          "published_at": "2026-12-29T16:00:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-29T16:00:00Z",
+      "date_precision": "day",
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
+    },
+    {
+      "id": "767c3f654f2e691022e1",
+      "headline": "Analysts see Nanya Technology’s 2027 EPS potentially reaching NT$100",
+      "bullets": [
+        "Nanya Technology scheduled its next investor conference for Jan. 13, 2027, according to the report.",
+        "Market analysts cited in the article expect the company’s 2026 EPS to exceed NT$75 and forecast a possible move toward NT$100 in 2027. These are estimates, not company guidance.",
+        "The report says investors will focus on DRAM pricing, the ramp of the company’s 5A facility and product-mix upgrades."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Nanya Technology"
+          ],
+          "name": "Nanya Technology"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · DRAM · Supply Chain",
+      "categories": [
+        "Compute",
+        "DRAM",
+        "Supply Chain"
+      ],
+      "importance": 70,
+      "priority": "High",
+      "score_reason": "The forecast and planned investor update concern a major DRAM supplier and its capacity and product mix.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.ctee.com.tw/news/20261230700074-430501",
+          "name": "CTEE",
+          "published_at": "2026-12-29T16:00:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-29T16:00:00Z",
+      "date_precision": "day",
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
+    },
+    {
+      "id": "748d0928cf39c6634657",
+      "headline": "Nvidia plans a roughly two-trillion-parameter Nemotron flagship for late 2027",
+      "bullets": [
+        "Nvidia is developing Nemotron 4 Ultra with about 2 trillion total parameters and 100 billion active parameters, according to the report.",
+        "The model is expected in late 2027. Industry observers cited in the article expect its scale and compute requirements to drive upgrades across Taiwan’s chip, networking, power, cooling and server-assembly supply chains.",
+        "The deployment date and supply-chain implications are forecasts, not completed developments."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Nvidia"
+          ],
+          "name": "Nvidia"
+        }
+      ],
+      "topic_tier": 3,
+      "topic": "Compute · Models · Supply Chain",
+      "categories": [
+        "Compute",
+        "Models",
+        "Supply Chain"
+      ],
+      "importance": 80,
+      "priority": "Critical",
+      "score_reason": "The model-scale plan is a major AI development with explicit implications for semiconductor and server demand.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.ctee.com.tw/news/20261230700071-430501",
+          "name": "CTEE",
+          "published_at": "2026-12-29T16:00:00Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2137690055711850800",
+          "name": "@pequityresearch",
+          "published_at": "2026-12-28T23:20:00Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/pequityresearch/status/2137690055711850800",
+          "handle": "pequityresearch",
+          "published_at": "2026-12-28T23:20:00Z"
+        }
+      ],
+      "published_at": "2026-12-29T16:00:00Z",
+      "date_precision": "day",
+      "first_seen_at": "2026-12-29T06:10:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 2
+    },
+    {
+      "id": "1ccced966473de1ce108",
+      "headline": "TrendForce finds PC-maker inventories up nearly 140% as demand weakens",
+      "bullets": [
+        "TrendForce data cited in the report puts the combined inventories of Asus, Acer and MSI nearly 140% higher year over year as the PC market weakens and component prices rise.",
+        "The companies are reportedly facing inventory write-downs and cash outflows. Asus’s finished-goods inventory rose 760.8% year over year, while the report says PC makers have scaled back SSD orders and may use lower-spec memory and CPUs in 2027 systems.",
+        "These figures are based on TrendForce analysis of reported company inventories; they describe a PC supply and demand issue, not a consumer product review."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Asus"
+          ],
+          "name": "Asus"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Acer"
+          ],
+          "name": "Acer"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "MSI"
+          ],
+          "name": "MSI"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "TrendForce"
+          ],
+          "name": "TrendForce"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · DRAM · NAND · Supply Chain",
+      "categories": [
+        "Compute",
+        "DRAM",
+        "NAND",
+        "Supply Chain"
+      ],
+      "importance": 75,
+      "priority": "High",
+      "score_reason": "Inventory accumulation and reduced SSD orders are material indicators for memory and PC component demand.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.tomshardware.com/pc-components/asus-acer-and-msi-inventories-rocket-as-they-seek-to-protect-themselves-from-price-rises-but-consumers-are-losing-interest-in-their-pricey-pcs",
+          "name": "Tom’s Hardware",
+          "published_at": "2026-12-29T12:42:51Z"
+        },
+        {
+          "url": "https://www.trendforce.com/news/2026/12/28/news-asus-acer-and-msis-combined-inventories-surge-nearly-140-yoy-amid-weakening-pc-demand/",
+          "name": "www.trendforce.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-29T12:42:51Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
+    },
+    {
+      "id": "651dea45cdb9c51a51a8",
+      "headline": "China begins export controls on selected high-performance robotics technologies",
+      "bullets": [
+        "China’s Ministry of Commerce and customs authority began export licensing controls on specified high-performance robots, components, software and technologies on Dec. 29, according to the report.",
+        "The coverage says Chinese equipment is widely used by Korean universities and research organizations, while local suppliers could gain opportunities if customers diversify. Samsung and LG said their current development work faces limited immediate disruption; any longer-term effect depends on sourcing and implementation."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Samsung Electronics"
+          ],
+          "name": "Samsung Electronics"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "LG Electronics"
+          ],
+          "name": "LG Electronics"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "DeepX"
+          ],
+          "name": "DeepX"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · Models · Supply Chain",
+      "categories": [
+        "Compute",
+        "Models",
+        "Supply Chain"
+      ],
+      "importance": 60,
+      "priority": "High",
+      "score_reason": "The new controls affect a technology supply chain that includes AI chips and may influence future sourcing, though immediate semiconductor impact is limited.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.hankookilbo.com/news/article/A2026122916040000435",
+          "name": "Hankook Ilbo",
+          "published_at": "2026-12-29T08:14:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-29T08:14:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
+    },
+    {
+      "id": "def445e4d2c7f2e8c8df",
+      "headline": "Samsung hires for a 2nm production ramp at its Taylor fab",
+      "bullets": [
+        "Samsung is recruiting engineers for 2nm process transfer, yield improvement, metrology and production ramp-up at its Taylor, Texas, fab ahead of planned mass production in 2027.",
+        "The report says Samsung is also hiring for the second Taylor fab, which is targeted for production in 2030. Samsung has announced a further $75 billion investment in Taylor, including three additional factories.",
+        "The staffing drive comes amid strong demand for advanced-node capacity; Samsung previously said it expected the number of 2nm projects it won this year to more than double year over year."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Samsung Electronics"
+          ],
+          "name": "Samsung Electronics"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Samsung Austin Semiconductor"
+          ],
+          "name": "Samsung Austin Semiconductor"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Foundry · Compute · Supply Chain",
+      "categories": [
+        "Foundry",
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 86,
+      "priority": "Critical",
+      "score_reason": "A major foundry’s U.S. advanced-node ramp and hiring plan bear directly on capacity and yield execution.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://www.mt.co.kr/industry/2026/12/29/2026122915174537357",
+          "name": "www.mt.co.kr",
+          "published_at": null
+        },
+        {
+          "url": "https://x.com/dnystedt/status/2138068960998535192",
+          "name": "@dnystedt",
+          "published_at": "2026-12-30T00:25:38Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/dnystedt/status/2138068960998535192",
+          "handle": "dnystedt",
+          "published_at": "2026-12-30T00:25:38Z"
+        }
+      ],
+      "published_at": "2026-12-29T08:00:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T06:10:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 2
+    },
+    {
+      "id": "16aefabe1ccdd151e835",
+      "headline": "Rising costs and delayed fab demand strain Korean semiconductor suppliers’ U.S. expansion",
+      "bullets": [
+        "Samsung’s U.S. semiconductor suppliers report that construction costs for planned facilities have risen by at least 70%–100% versus estimates made four to five years ago, with some projects costing more than twice their original budgets.",
+        "The report says demand from U.S. fabs has arrived more slowly than expected, including delays to high-volume production at Samsung’s Taylor site. Locally produced materials also need separate customer qualification.",
+        "Some suppliers have delayed or paused U.S. expansion plans amid higher construction, staffing and operating costs and uncertain customer demand."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "Samsung Electronics"
+          ],
+          "name": "Samsung Electronics"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "SK hynix"
+          ],
+          "name": "SK hynix"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "TSMC"
+          ],
+          "name": "TSMC"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Intel"
+          ],
+          "name": "Intel"
+        },
+        {
+          "ticker": "",
+          "aliases": [
+            "Micron"
+          ],
+          "name": "Micron"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Foundry · Compute · Advanced Packaging · Supply Chain",
+      "categories": [
+        "Foundry",
+        "Compute",
+        "Advanced Packaging",
+        "Supply Chain"
+      ],
+      "importance": 84,
+      "priority": "Critical",
+      "score_reason": "The report identifies a broad cost and demand risk for suppliers building capacity around major U.S. fab projects.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.etnews.com/20261229000334",
+          "name": "ETNews",
+          "published_at": "2026-12-29T07:29:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-29T07:29:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
+    },
+    {
       "id": "8184eb23c69e6a9755b6",
       "headline": "Jukan dismisses China indium-phosphide export-halt claim as unsourced speculation",
       "bullets": [
@@ -1754,58 +3052,45 @@
       "source_category": "Twitter"
     },
     {
-      "id": "843e0fb90f1b897012a1",
-      "headline": "Elon Musk says SpaceX pays Nvidia the same price as other buyers",
+      "id": "a18891af797c4b6c7beb",
+      "headline": "SK hynix begins mass production of an eight-high HBM4E product",
       "bullets": [
-        "Elon Musk said SpaceX pays Nvidia the same price as other buyers and receives no compute-purchase discount, disputing a prior New York Times report.",
-        "Musk said Nvidia maintains consistent pricing."
+        "SK hynix says it has completed development and begun mass production of an eight-high HBM4E product, which the company describes as an industry first.",
+        "The announcement was made Dec. 27, according to the report. No production volume, customer or independent performance data is included in the supplied text."
       ],
       "companies": [
         {
-          "ticker": "SPCX",
-          "aliases": [],
-          "name": "SpaceX"
-        },
-        {
-          "ticker": "NVDA",
-          "aliases": [],
-          "name": "Nvidia"
+          "ticker": "",
+          "aliases": [
+            "SK hynix"
+          ],
+          "name": "SK hynix"
         }
       ],
-      "topic_tier": 2,
-      "topic": "Compute",
+      "topic_tier": 1,
+      "topic": "Compute · DRAM · Supply Chain",
       "categories": [
-        "Compute"
+        "Compute",
+        "DRAM",
+        "Supply Chain"
       ],
-      "importance": 55,
-      "priority": "Medium",
-      "score_reason": "The statement concerns pricing for major AI-compute purchases, but it is a brief denial without further transaction details.",
+      "importance": 80,
+      "priority": "Critical",
+      "score_reason": "A reported HBM production milestone is material to the leading AI-memory supply race.",
       "verification": "reported",
       "sources": [
         {
-          "url": "https://x.com/pequityresearch/status/2137787730733961515",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-29T05:48:07Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2137784052581339511",
-          "name": "x.com",
-          "published_at": null
+          "url": "https://m.etnews.com/20261229000354",
+          "name": "ETNews",
+          "published_at": "2026-12-29T05:48:38Z"
         }
       ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2137787730733961515",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-29T05:48:07Z"
-        }
-      ],
-      "published_at": "2026-12-29T05:48:07Z",
+      "highlights": [],
+      "published_at": "2026-12-29T05:48:38Z",
       "date_precision": "time",
-      "first_seen_at": "2026-12-29T06:10:00Z",
-      "updated_at": "2026-12-29T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
+      "first_seen_at": "2026-12-30T05:30:00Z",
+      "updated_at": "2026-12-30T05:30:00Z",
+      "revision": 1
     },
     {
       "id": "515fff3a3609f69c6b9e",
@@ -2127,59 +3412,6 @@
       "revision": 1
     },
     {
-      "id": "9fe5765897af24180053",
-      "headline": "Moore Threads unveils a domestic AI-computing stack and more than 10 products",
-      "bullets": [
-        "Moore Threads announced its “Lushan” project, which it describes as a fully domestic chain spanning chip design, wafer fabrication, packaging, modules, servers and computing clusters. It also said its developer community has surpassed one million.",
-        "The company introduced more than 10 products and solutions, including its S6000 GPU and a 100,000-card cluster proposal rated at 240 EFLOPS, with projected stability above 95%. These are company claims, not independently verified results.",
-        "The S180 graphics card is specified with 96GB of memory and 920 TFLOPS of dense AI compute; the report also cites gaming, rendering and local model-inference applications."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Moore Threads"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Compute · Advanced Packaging · China Supply Chain · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Compute",
-        "Advanced Packaging",
-        "China Supply Chain",
-        "Supply Chain"
-      ],
-      "importance": 85,
-      "priority": "Critical",
-      "score_reason": "Broad domestic GPU and datacenter product launch, with large-scale cluster claims and supply-chain ambitions.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://ijiwei.com/n/1162513",
-          "name": "Ijiwei",
-          "published_at": "2026-12-29T05:05:00Z"
-        },
-        {
-          "url": "https://x.com/jukan05/status/2137749285315944472",
-          "name": "@jukan05",
-          "published_at": "2026-12-29T03:15:21Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/jukan05/status/2137749285315944472",
-          "handle": "jukan05",
-          "published_at": "2026-12-29T03:15:21Z"
-        }
-      ],
-      "published_at": "2026-12-29T05:05:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-29T06:10:00Z",
-      "updated_at": "2026-12-29T05:30:01Z",
-      "revision": 2
-    },
-    {
       "id": "b108d30873b65abc51c4",
       "headline": "SK hynix ends its first 100MW solar power contract after about two years",
       "bullets": [
@@ -2371,102 +3603,6 @@
         }
       ],
       "published_at": "2026-12-29T04:20:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-29T06:10:00Z",
-      "updated_at": "2026-12-29T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "ca0c81ffa8d41e5fef2e",
-      "headline": "Optical-transceiver prices rise amid DSP and laser supply constraints",
-      "bullets": [
-        "Chinese media reports say some vendors raised 800G optical-transceiver prices by 10% and 1.6T prices by 25–30%; several manufacturers reportedly confirmed rising 800G spot prices.",
-        "The cited reports and market commentary point to component shortages and demand growth, with high-speed DSPs a current constraint. A circulated summary says Marvell and Broadcom are key high-end DSP suppliers.",
-        "The same summary says laser availability is a longer-lasting bottleneck, while Applied Optoelectronics expects DSP constraints to ease substantially in Q1–Q2 2027."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Marvell"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Broadcom"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Applied Optoelectronics"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · Supply Chain",
-      "categories": [
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 82,
-      "priority": "Critical",
-      "score_reason": "Reported price rises and component bottlenecks affect high-speed optical links used in data centers; the cited figures remain attributed to reporting and market commentary.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/jukan05/status/2137712165557793231",
-          "name": "@jukan05",
-          "published_at": "2026-12-29T00:47:51Z"
-        },
-        {
-          "url": "https://www.stcn.com/article/detail/4399059.html",
-          "name": "www.stcn.com",
-          "published_at": null
-        },
-        {
-          "url": "https://x.com/dnystedt/status/2137733361187905583",
-          "name": "@dnystedt",
-          "published_at": "2026-12-29T02:12:05Z"
-        },
-        {
-          "url": "https://x.com/pequityresearch/status/2137629657734529528",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-28T19:20:00Z"
-        },
-        {
-          "url": "https://x.com/qq_timmy/status/2137764937707770269",
-          "name": "@qq_timmy",
-          "published_at": "2026-12-29T04:17:33Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2137587009795621143",
-          "name": "x.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/jukan05/status/2137712165557793231",
-          "handle": "jukan05",
-          "published_at": "2026-12-29T00:47:51Z"
-        },
-        {
-          "url": "https://x.com/dnystedt/status/2137733361187905583",
-          "handle": "dnystedt",
-          "published_at": "2026-12-29T02:12:05Z"
-        },
-        {
-          "url": "https://x.com/pequityresearch/status/2137629657734529528",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-28T19:20:00Z"
-        },
-        {
-          "url": "https://x.com/qq_timmy/status/2137764937707770269",
-          "handle": "qq_timmy",
-          "published_at": "2026-12-29T04:17:33Z"
-        }
-      ],
-      "published_at": "2026-12-29T04:17:33Z",
       "date_precision": "time",
       "first_seen_at": "2026-12-29T06:10:00Z",
       "updated_at": "2026-12-29T06:10:00Z",
@@ -3897,105 +5033,6 @@
       "first_seen_at": "2026-12-29T05:30:01Z",
       "updated_at": "2026-12-29T05:30:01Z",
       "revision": 1
-    },
-    {
-      "id": "748d0928cf39c6634657",
-      "headline": "Nvidia plans a roughly two-trillion-parameter flagship Nemotron model next year",
-      "bullets": [
-        "Nvidia pretraining researcher George Grigorev said the company is developing a flagship Nemotron model with roughly two trillion total parameters and 100 billion active parameters.",
-        "The researcher said Nvidia plans to release it next year and is focusing on inference speed and throughput on Vera Rubin."
-      ],
-      "companies": [
-        {
-          "ticker": "NVDA",
-          "aliases": [],
-          "name": "Nvidia"
-        }
-      ],
-      "topic_tier": 3,
-      "topic": "Compute · Models",
-      "categories": [
-        "Compute",
-        "Models"
-      ],
-      "importance": 80,
-      "priority": "Critical",
-      "score_reason": "The reported model scale and release plan are a material AI-model and inference-efficiency development from a major compute company.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2137690055711850800",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-28T23:20:00Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2137690055711850800",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-28T23:20:00Z"
-        }
-      ],
-      "published_at": "2026-12-28T23:20:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-29T06:10:00Z",
-      "updated_at": "2026-12-29T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "b41f24eb5e00c7a01e45",
-      "headline": "Seven AI researchers allege major labs weakened or bypassed safety reviews",
-      "bullets": [
-        "Sworn statements from seven AI researchers allege that OpenAI, Anthropic and other major AI labs weakened or bypassed safety reviews to accelerate model releases.",
-        "The supplied post presents this as an allegation in court statements; it does not establish that the claims have been independently verified."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "OpenAI"
-        },
-        {
-          "ticker": "ANT",
-          "aliases": [],
-          "name": "Anthropic"
-        }
-      ],
-      "topic_tier": 3,
-      "topic": "Models",
-      "categories": [
-        "Models"
-      ],
-      "importance": 72,
-      "priority": "High",
-      "score_reason": "The allegations concern safety-review practices at leading AI labs and are explicitly presented as claims rather than established findings.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2137657554025185441",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-28T21:10:51Z"
-        },
-        {
-          "url": "https://twitter.com/liquidtrading/status/2137651131518013487",
-          "name": "twitter.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2137657554025185441",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-28T21:10:51Z"
-        }
-      ],
-      "published_at": "2026-12-28T21:10:51Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-29T06:10:00Z",
-      "updated_at": "2026-12-29T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
     },
     {
       "id": "ea246609b2817a1826a9",
@@ -274827,876 +275864,6 @@
           "text_truncated": false
         }
       ]
-    },
-    {
-      "id": "1373e227664a41ac08ca",
-      "headline": "Bernstein data show memory prices driving a sharp rise in semiconductor ASPs",
-      "bullets": [
-        "Bernstein's August 2026 data show semiconductor average selling prices up 117.4% year over year and shipments up 18.8% year over year, according to the research recap.",
-        "Per-bit NAND and DRAM prices rose 396.5% and 282.3% year over year, respectively; logic ASPs rose 26.3%, while analog standard-linear ASPs fell 11.2%.",
-        "Overall ASPs rose 24.0% month over month, while unit shipments fell 0.6% month over month."
-      ],
-      "companies": [
-        {
-          "ticker": "MU",
-          "aliases": [],
-          "name": "Micron Technology"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Analog · Compute · DRAM · NAND · Supply Chain",
-      "categories": [
-        "Analog",
-        "Compute",
-        "DRAM",
-        "NAND",
-        "Supply Chain"
-      ],
-      "importance": 76,
-      "priority": "High",
-      "score_reason": "Large reported year-on-year memory price increases materially affect semiconductor pricing, while the recap also identifies weakness in analog pricing.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2107278667134943642",
-          "name": "@pequityresearch",
-          "published_at": "2026-10-06T01:16:00Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2107190047397294150",
-          "name": "x.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2107278667134943642",
-          "handle": "pequityresearch",
-          "published_at": "2026-10-06T01:16:00Z"
-        }
-      ],
-      "published_at": "2026-10-06T01:16:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T05:10:00Z",
-      "updated_at": "2026-10-06T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "81ae510b6979e1c0dcfc",
-      "headline": "FundaAI distinguishes Intel's Terafab support role from reported Tesla chip manufacturing",
-      "bullets": [
-        "FundaAI characterizes Intel's Terafab role as technical support and IP licensing, distinct from an earlier report it references about Intel manufacturing AI chips for Tesla.",
-        "It describes TSMC-Tesla collaboration discussions as routine commercial negotiations and says they do not change its view that CPU demand remains strong.",
-        "FundaAI calls a TSMC Texas fab highly probable, citing prospective state incentives, but says it is unclear why TSMC would help a potential competitor there."
-      ],
-      "companies": [
-        {
-          "ticker": "INTC",
-          "aliases": [],
-          "name": "Intel"
-        },
-        {
-          "ticker": "TSLA",
-          "aliases": [],
-          "name": "Tesla"
-        },
-        {
-          "ticker": "TSM",
-          "aliases": [],
-          "name": "TSMC"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Compute · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 67,
-      "priority": "High",
-      "score_reason": "The post gives substantive commentary on foundry roles and negotiations, while distinguishing its analysis from an earlier report and marking the Texas-fab scenario as a view.",
-      "verification": "opinion",
-      "sources": [
-        {
-          "url": "https://x.com/fundaai/status/2107277204212383754",
-          "name": "@fundaai",
-          "published_at": "2026-10-06T01:10:11Z"
-        },
-        {
-          "url": "https://twitter.com/intel/status/2041501301318766866",
-          "name": "twitter.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/fundaai/status/2107277204212383754",
-          "handle": "fundaai",
-          "published_at": "2026-10-06T01:10:11Z"
-        }
-      ],
-      "published_at": "2026-10-06T01:10:11Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T05:10:00Z",
-      "updated_at": "2026-10-06T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "2ad5d778fe772244e03c",
-      "headline": "Hanmi Semiconductor wins KRW 24.48 billion packaging-equipment order from Samsung Electro-Mechanics",
-      "bullets": [
-        "Hanmi Semiconductor won a KRW 24.48 billion order from Samsung Electro-Mechanics for micro saw and vision-placement (MSVP) equipment, its first large-scale order from the customer.",
-        "The post-package equipment cuts, cleans, inspects and sorts semiconductor packages. The company says it can be used in DRAM, NAND, HBM, system-chip, PCB and glass-substrate production.",
-        "The order comes as Hanmi says MSVP sales are increasing and it holds a leading position in the package-saw market."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Hanmi Semiconductor"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Samsung Electro-Mechanics"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · DRAM · NAND · Advanced Packaging · Supply Chain",
-      "categories": [
-        "Compute",
-        "DRAM",
-        "NAND",
-        "Advanced Packaging",
-        "Supply Chain"
-      ],
-      "importance": 76,
-      "priority": "High",
-      "score_reason": "A significant order from a major customer supports advanced packaging equipment demand and marks a notable commercial relationship.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://zdnet.co.kr/view/?no=20261006082620",
-          "name": "ZDNet Korea",
-          "published_at": "2026-10-05T23:45:37Z"
-        },
-        {
-          "url": "https://www.mt.co.kr/industry/2026/10/06/2026100608504763009",
-          "name": "MoneyToday",
-          "published_at": "2026-10-06T00:35:30Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-10-06T00:35:30Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T04:30:01Z",
-      "updated_at": "2026-10-06T04:30:01Z",
-      "revision": 1
-    },
-    {
-      "id": "f1ca9d24d8d73234dc82",
-      "headline": "Morgan Stanley sees data-center power shortfalls worsening after 2027",
-      "bullets": [
-        "A Morgan Stanley chart recap says the power shortfall eases next year, then triples; it describes 2027 as the easier year for power availability.",
-        "The post says much of the equipment for 2027 is already booked and places the more severe constraint later, when chips arrive but facilities lack power capacity.",
-        "The recap says additional generators help but do not close the projected gap."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Morgan Stanley"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Analog · Compute · Supply Chain",
-      "categories": [
-        "Analog",
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 74,
-      "priority": "High",
-      "score_reason": "The analysis highlights a potential power bottleneck that could constrain deployment of chips and data centers beyond 2027.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/intelfabs/status/2107266817383375227",
-          "name": "@intelfabs",
-          "published_at": "2026-10-06T00:28:55Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/intelfabs/status/2107266817383375227",
-          "handle": "intelfabs",
-          "published_at": "2026-10-06T00:28:55Z"
-        }
-      ],
-      "published_at": "2026-10-06T00:28:55Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T05:10:00Z",
-      "updated_at": "2026-10-06T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "f6108fc9e402767d5a1e",
-      "headline": "Cited research forecasts 2027 TSMC capex of $75–80 billion and higher process pricing",
-      "bullets": [
-        "An unnamed U.S. broker's research recap forecasts 2027 TSMC capital expenditure of $75–80 billion, advanced-process price increases of 5–10%, and mature-process increases of 0–3%.",
-        "The same recap estimates third-quarter gross margin at the upper end of expectations, 67.5%, and next year's gross margin near 70%; it raises 2026–2028 EPS estimates to 115.3, 152.7 and 189.9.",
-        "The broker's stated topics to watch at TSMC's investor meeting include a possible Terafab collaboration, Intel outsourcing to TSMC and demand for large-reticle chips."
-      ],
-      "companies": [
-        {
-          "ticker": "2330",
-          "aliases": [],
-          "name": "TSMC"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Supply Chain"
-      ],
-      "importance": 78,
-      "priority": "High",
-      "score_reason": "The recap gives material foundry capex, pricing and margin estimates, while the broker is not identified.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107264962066616477",
-          "name": "@qq_timmy",
-          "published_at": "2026-10-06T00:21:32Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107264962066616477",
-          "handle": "qq_timmy",
-          "published_at": "2026-10-06T00:21:32Z"
-        }
-      ],
-      "published_at": "2026-10-06T00:21:32Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T05:10:00Z",
-      "updated_at": "2026-10-06T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "cd885194860959d3cb1c",
-      "headline": "Cited research expects UMC to raise 8-inch wafer prices next year",
-      "bullets": [
-        "An unnamed U.S. broker expects UMC to raise 8-inch wafer prices next year, citing Samsung display-driver chip outsourcing and demand for silicon-photonics PICs.",
-        "The recap points to UMC's single-channel 400G solution combining PIC and TFLN, and raises 2026–2028 EPS estimates to 7, 7.1 and 9."
-      ],
-      "companies": [
-        {
-          "ticker": "2303",
-          "aliases": [],
-          "name": "UMC"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Samsung Electronics"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Compute · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 70,
-      "priority": "High",
-      "score_reason": "The forecast combines potential foundry price increases with outsourced demand and silicon-photonics growth.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107264962066616477",
-          "name": "@qq_timmy",
-          "published_at": "2026-10-06T00:21:32Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107264962066616477",
-          "handle": "qq_timmy",
-          "published_at": "2026-10-06T00:21:32Z"
-        }
-      ],
-      "published_at": "2026-10-06T00:21:32Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T05:10:00Z",
-      "updated_at": "2026-10-06T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "92637b0832df4d54687c",
-      "headline": "Taiwan CCL suppliers post record monthly revenue as analysts see sustained high-end PCB demand",
-      "bullets": [
-        "The roundup says three Taiwan copper-clad laminate suppliers reported record monthly revenue; cited analysts said CPO adoption may not arrive until 2030 and high-end PCBs will still need to support 800G or 1.6T transmission.",
-        "The research says PTFE remains in qualification and is used in only limited layers of certain high-end PCBs, limiting its near-term effect on the high-end CCL market.",
-        "Supplier-specific notes cite pricing and product-mix gains for company 2383; deferred shipments and prospective M9 projects for 6274; and increased e-glass supply, M7 demand and M9 qualification for 6213."
-      ],
-      "companies": [
-        {
-          "ticker": "2383",
-          "aliases": [],
-          "name": "Taiwan CCL supplier 2383"
-        },
-        {
-          "ticker": "6274",
-          "aliases": [],
-          "name": "Taiwan CCL supplier 6274"
-        },
-        {
-          "ticker": "6213",
-          "aliases": [],
-          "name": "Taiwan CCL supplier 6213"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · Materials & Inputs · Supply Chain",
-      "categories": [
-        "Compute",
-        "Materials & Inputs",
-        "Supply Chain"
-      ],
-      "importance": 72,
-      "priority": "High",
-      "score_reason": "The roundup describes strong supplier revenue and demand for high-performance PCB materials, alongside specific capacity, pricing and qualification developments.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107264962066616477",
-          "name": "@qq_timmy",
-          "published_at": "2026-10-06T00:21:32Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107264962066616477",
-          "handle": "qq_timmy",
-          "published_at": "2026-10-06T00:21:32Z"
-        }
-      ],
-      "published_at": "2026-10-06T00:21:32Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T05:10:00Z",
-      "updated_at": "2026-10-06T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "f477fbf50b620e0e0e21",
-      "headline": "Company 3081's revenue beats estimates as AI server optics ramp",
-      "bullets": [
-        "The roundup says company 3081's third-quarter revenue beat a U.S. broker's estimate and forecasts further sequential growth in the fourth quarter.",
-        "The cited drivers are new AI server-rack deployments, optical-module upgrades toward 1.6T and capacity expansion; the broker also raised its 2026–2028 EPS estimates."
-      ],
-      "companies": [
-        {
-          "ticker": "3081",
-          "aliases": [],
-          "name": "Company 3081"
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Compute · Supply Chain",
-      "categories": [
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 64,
-      "priority": "High",
-      "score_reason": "The recap links stronger results and capacity expansion to higher-speed optics for AI server racks.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107264962066616477",
-          "name": "@qq_timmy",
-          "published_at": "2026-10-06T00:21:32Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107264962066616477",
-          "handle": "qq_timmy",
-          "published_at": "2026-10-06T00:21:32Z"
-        }
-      ],
-      "published_at": "2026-10-06T00:21:32Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T05:10:00Z",
-      "updated_at": "2026-10-06T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "de2335e79f7c45f34030",
-      "headline": "Morgan Stanley cites about $800 billion in combined AI revenue outlooks for Nvidia and Broadcom",
-      "bullets": [
-        "Morgan Stanley says Nvidia and Broadcom have given 12-month outlooks implying about $800 billion in combined AI revenue.",
-        "The research recap puts their combined share of the XPU market at about 90%."
-      ],
-      "companies": [
-        {
-          "ticker": "NVDA",
-          "aliases": [],
-          "name": "Nvidia"
-        },
-        {
-          "ticker": "AVGO",
-          "aliases": [],
-          "name": "Broadcom"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Morgan Stanley"
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Compute",
-      "categories": [
-        "Compute"
-      ],
-      "importance": 73,
-      "priority": "High",
-      "score_reason": "The estimate describes very large AI revenue outlooks and a highly concentrated XPU market, but is a research recap.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2107262309223776448",
-          "name": "@pequityresearch",
-          "published_at": "2026-10-06T00:11:00Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2107262309223776448",
-          "handle": "pequityresearch",
-          "published_at": "2026-10-06T00:11:00Z"
-        }
-      ],
-      "published_at": "2026-10-06T00:11:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T05:10:00Z",
-      "updated_at": "2026-10-06T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "6c5134a387332c67a725",
-      "headline": "TSMC and Nvidia reach reported record market capitalizations amid continued AI investment",
-      "bullets": [
-        "TSMC's market capitalization reached $2.5 trillion and Nvidia's rose to $5.76 trillion, both record highs, according to the source.",
-        "The source links the gains to continued global investment in AI."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "TSMC"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Nvidia"
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Foundry · Compute",
-      "categories": [
-        "Foundry",
-        "Compute"
-      ],
-      "importance": 55,
-      "priority": "Medium",
-      "score_reason": "The reported record valuations of two major semiconductor companies reflect market interest in AI and advanced manufacturing, though the source provides little additional context.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://m.weibo.cn/status/5350933015301958",
-          "name": "智慧芯片案内人",
-          "published_at": "2026-10-06T00:08:29Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-10-06T00:08:29Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T05:10:00Z",
-      "updated_at": "2026-10-06T05:10:00Z",
-      "revision": 1,
-      "source_category": "Weibo",
-      "weibo_posts": [
-        {
-          "source_category": "Weibo",
-          "source_name": "智慧芯片案内人",
-          "source_uid": "5932872950",
-          "source_quality": "HIGH_SIGNAL",
-          "external_post_id": "5350933015301958",
-          "published_at": "2026-10-06T00:08:29Z",
-          "original_text": "台积电和英伟达市值都创新高。全球AI的叙事逻辑继续。 就是大A不争气。。。 #台积电总市值达2.5万亿美元# #英伟达市值升至5.76万亿美元#",
-          "original_language": "zh",
-          "url": "https://m.weibo.cn/status/5350933015301958",
-          "images": [
-            "https://wx4.sinaimg.cn/mw2000/006tvJhcgy1ihsb8dw4z4j30xc1hyn8d.jpg",
-            "https://wx3.sinaimg.cn/mw2000/006tvJhcgy1ihsb8ekgu4j30xc1hs14p.jpg"
-          ],
-          "retrieved_at": "2026-10-06T05:10:00Z",
-          "own_text_truncated": false,
-          "repost_truncated": false,
-          "reposted_text": "",
-          "text_truncated": false
-        }
-      ]
-    },
-    {
-      "id": "e81b8ddcef48b81bb4b9",
-      "headline": "PCB supply-demand conditions may remain tight through 2027 before balancing in 2028",
-      "bullets": [
-        "An expert-call recap says the PCB supply-demand gap could be worse in 2027 than in 2026.",
-        "The recap says demand growth over the next two years is expected, while supply and demand could reach balance rather than oversupply by 2028."
-      ],
-      "companies": [
-        {
-          "ticker": "TTMI",
-          "aliases": [],
-          "name": "TTM Technologies"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · Supply Chain",
-      "categories": [
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 64,
-      "priority": "High",
-      "score_reason": "The commentary describes a potentially prolonged PCB capacity constraint, while the 2028 balance is explicitly a possibility.",
-      "verification": "opinion",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2107246958242841024",
-          "name": "@pequityresearch",
-          "published_at": "2026-10-05T23:10:00Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2107218521470214338",
-          "name": "x.com",
-          "published_at": null
-        },
-        {
-          "url": "https://x.com/i/article/2107215635226701824",
-          "name": "x.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2107246958242841024",
-          "handle": "pequityresearch",
-          "published_at": "2026-10-05T23:10:00Z"
-        }
-      ],
-      "published_at": "2026-10-05T23:10:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T05:10:00Z",
-      "updated_at": "2026-10-06T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "31e30d1c19729400d535",
-      "headline": "Foxconn posts record September revenue as AI-server demand strengthens",
-      "bullets": [
-        "Foxconn reported September revenue of NT$1.15 trillion, up 25.7% month over month and 38.42% year over year, a record monthly result and the first such monthly total for a listed Taiwanese company.",
-        "Third-quarter revenue reached NT$3.26 trillion, up 47.12% year over year; Foxconn attributed strong cloud-network, component and computer-terminal performance to AI product demand.",
-        "Foxconn expects AI operations to keep growing and says customers' AI capacity needs remain strong into next year; it plans further capital investment and expansion in Taiwan, the US, Mexico and Vietnam."
-      ],
-      "companies": [
-        {
-          "ticker": "2317",
-          "aliases": [
-            "Hon Hai Precision Industry"
-          ],
-          "name": "Foxconn"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · Supply Chain",
-      "categories": [
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 75,
-      "priority": "High",
-      "score_reason": "Record revenue at a major AI-server manufacturer, alongside stated capacity expansion plans, signals significant demand and supply-chain activity.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://money.udn.com/money/story/5612/9796590",
-          "name": "Economic Daily (UDN)",
-          "published_at": "2026-10-05T18:41:00Z"
-        },
-        {
-          "url": "https://ijiwei.com/n/1115486",
-          "name": "Ijiwei",
-          "published_at": "2026-10-05T23:07:56Z"
-        },
-        {
-          "url": "https://ijiwei.com/n/1115479",
-          "name": "Ijiwei",
-          "published_at": "2026-10-05T23:07:56Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-10-05T23:07:56Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T04:30:01Z",
-      "updated_at": "2026-10-06T04:30:01Z",
-      "revision": 1
-    },
-    {
-      "id": "0dd0313a362de64c601b",
-      "headline": "Rapidus builds a 17-partner ecosystem to pursue advanced-foundry customers",
-      "bullets": [
-        "Rapidus is reportedly assembling a 17-company ecosystem spanning Japan, the US and India to help customers design advanced chips and expand its potential foundry business.",
-        "The named partners include Synopsys, Cadence, Toshiba Information Systems, DNP, Toppan and Infosys. The report says partners will contribute across logic, physical and structural design.",
-        "Rapidus targets 2nm mass production in 2027 and is working with IBM and imec on process technology; those are company goals and partnerships, not evidence of achieved production."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Rapidus"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Synopsys"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Cadence"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "IBM"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "imec"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Compute · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 72,
-      "priority": "High",
-      "score_reason": "The ecosystem could help a major state-backed foundry project attract customers and strengthen advanced-node capacity plans.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://money.udn.com/money/story/5612/9796679",
-          "name": "Economic Daily (UDN)",
-          "published_at": "2026-10-05T18:31:57Z"
-        },
-        {
-          "url": "https://ijiwei.com/n/1115487",
-          "name": "Ijiwei",
-          "published_at": "2026-10-05T23:07:56Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-10-05T23:07:56Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T04:30:01Z",
-      "updated_at": "2026-10-06T04:30:01Z",
-      "revision": 1
-    },
-    {
-      "id": "b8159b3f04cc1f5b538c",
-      "headline": "Bernstein forecasts two years of strong growth for semiconductor equipment",
-      "bullets": [
-        "Bernstein's semiconductor-equipment research argues that AI investment is spreading upstream from cloud compute purchases to chipmaking equipment; it points to August Japanese equipment sales of ¥545 billion, up 50% year over year, and rising three-month averages.",
-        "The report forecasts global wafer-fab-equipment market growth of 26.3% in 2026 and 32.6% in 2027. It cites demand from AI logic, memory and advanced packaging, as well as more complex deposition, etch, inspection and testing requirements.",
-        "Bernstein highlights Japanese suppliers including Tokyo Electron, DISCO, Lasertec and Advantest, and maintains outperform ratings on 11 global equipment companies. These are the firm's research views and forecasts."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [
-            "TEL"
-          ],
-          "name": "Tokyo Electron"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "DISCO"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Lasertec"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Advantest"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Bernstein"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "WFE · Foundry · Compute · DRAM · NAND · Advanced Packaging · Supply Chain",
-      "categories": [
-        "WFE",
-        "Foundry",
-        "Compute",
-        "DRAM",
-        "NAND",
-        "Advanced Packaging",
-        "Supply Chain"
-      ],
-      "importance": 82,
-      "priority": "Critical",
-      "score_reason": "The research offers a broad, quantified outlook for equipment demand across AI logic, memory and packaging, with direct implications for capacity investment.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://ijiwei.com/n/1115477",
-          "name": "Ijiwei",
-          "published_at": "2026-10-05T23:07:56Z"
-        },
-        {
-          "url": "https://ijiwei.com/n/1115479",
-          "name": "Ijiwei",
-          "published_at": "2026-10-05T23:07:56Z"
-        },
-        {
-          "url": "https://money.udn.com/money/story/5612/9796679",
-          "name": "Economic Daily (UDN)",
-          "published_at": "2026-10-05T18:31:57Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-10-05T23:07:56Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T04:30:01Z",
-      "updated_at": "2026-10-06T04:30:01Z",
-      "revision": 1
-    },
-    {
-      "id": "a77bc11d4faa6e0b73e5",
-      "headline": "China reports more than 386 billion integrated circuits produced in January–August",
-      "bullets": [
-        "China's integrated-circuit output exceeded 386 billion units in the first eight months of 2026, according to National Bureau of Statistics data cited by Ijiwei.",
-        "IC exports reached 242.5 billion units over the same period, up 4.1% year over year, according to customs data.",
-        "These figures cover January–August 2026; they are not full-year results."
-      ],
-      "companies": [],
-      "topic_tier": 1,
-      "topic": "China Supply Chain · Supply Chain",
-      "categories": [
-        "China Supply Chain",
-        "Supply Chain"
-      ],
-      "importance": 60,
-      "priority": "High",
-      "score_reason": "The figures provide a fresh, broad indicator of Chinese semiconductor production and export activity.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://ijiwei.com/n/1115427",
-          "name": "Ijiwei",
-          "published_at": "2026-10-05T07:44:14Z"
-        },
-        {
-          "url": "https://ijiwei.com/n/1115473",
-          "name": "Ijiwei",
-          "published_at": "2026-10-05T23:07:56Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-10-05T23:07:56Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T04:30:01Z",
-      "updated_at": "2026-10-06T04:30:01Z",
-      "revision": 1
-    },
-    {
-      "id": "f8b9efa15769990acec9",
-      "headline": "Bank of America sees semiconductor substrate shortages worsening through 2028",
-      "bullets": [
-        "Bank of America sees the semiconductor packaged-substrate supply-demand shortfall worsening from 6% in 2026 to 10% in 2028, according to the research recap.",
-        "The figures are the cited research's estimates; the post provides no further definition of the percentages."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Bank of America"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Advanced Packaging · Substrates · Supply Chain",
-      "categories": [
-        "Advanced Packaging",
-        "Substrates",
-        "Supply Chain"
-      ],
-      "importance": 78,
-      "priority": "High",
-      "score_reason": "The forecast signals a worsening shortage in semiconductor packaging substrates, a key supply-chain input.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2107235130146431472",
-          "name": "@pequityresearch",
-          "published_at": "2026-10-05T22:23:00Z"
-        },
-        {
-          "url": "https://twitter.com/BUZZ__tiab/status/2107125945316622714",
-          "name": "twitter.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2107235130146431472",
-          "handle": "pequityresearch",
-          "published_at": "2026-10-05T22:23:00Z"
-        }
-      ],
-      "published_at": "2026-10-05T22:23:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-06T05:10:00Z",
-      "updated_at": "2026-10-06T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
     }
   ],
   "twitter_stories": [
@@ -277087,7 +277254,7 @@
   },
   "weibo_schedule": "06:10 Europe/London · Monday–Friday",
   "social_edition_day": "2026-12-30",
-  "web_edition_day": "2026-12-29",
+  "web_edition_day": "2026-12-30",
   "social_story_ids": [
     "def445e4d2c7f2e8c8df",
     "9257255484c7a0576b7b",
@@ -277138,5 +277305,5 @@
     "16fbe56565911b866adf",
     "fe142ca9743145a17561"
   ],
-  "published_at": "2026-12-30T06:16:55Z"
+  "published_at": "2026-12-30T06:18:13Z"
 }
