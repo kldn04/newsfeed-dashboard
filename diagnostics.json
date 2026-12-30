@@ -25770,6 +25770,106 @@
           "at": "2026-12-30T05:30:29Z",
           "stage": "fetch",
           "message": "www.tomshardware.com: direct HTTP 200, 1899612 bytes, 0.1s."
+        },
+        {
+          "at": "2026-12-30T05:30:29Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-30T05:30:29Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-30T05:30:29Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 1892003 bytes, 0.2s."
+        },
+        {
+          "at": "2026-12-30T05:30:30Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-30T05:30:30Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-30T05:30:30Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 1900596 bytes, 0.2s."
+        },
+        {
+          "at": "2026-12-30T05:30:30Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-30T05:30:30Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-30T05:30:30Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 1800511 bytes, 0.1s."
+        },
+        {
+          "at": "2026-12-30T05:30:31Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-30T05:30:31Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-30T05:30:31Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 1897939 bytes, 0.2s."
+        },
+        {
+          "at": "2026-12-30T05:30:31Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-30T05:30:31Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-30T05:30:31Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 1911828 bytes, 0.2s."
+        },
+        {
+          "at": "2026-12-30T05:30:32Z",
+          "stage": "web_discovery",
+          "message": "Initial article scrape: Tom’s Hardware"
+        },
+        {
+          "at": "2026-12-30T05:30:32Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-30T05:30:32Z",
+          "stage": "fetch",
+          "message": "www.tomshardware.com: direct HTTP 200, 1907302 bytes, 0.2s."
+        },
+        {
+          "at": "2026-12-30T05:30:32Z",
+          "stage": "web_discovery",
+          "message": "Reading Ijiwei."
+        },
+        {
+          "at": "2026-12-30T05:30:33Z",
+          "stage": "fetch",
+          "message": "ijiwei.com: direct fetch started."
         }
       ],
       "usage": [
@@ -25956,9 +26056,45 @@
           "component": "Fetch",
           "requests": 1,
           "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
         }
       ],
-      "updated_at": "2026-12-30T05:30:29Z",
+      "updated_at": "2026-12-30T05:30:33Z",
       "stage": "web_discovery"
     }
   ]
