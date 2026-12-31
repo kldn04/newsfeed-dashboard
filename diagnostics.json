@@ -26325,6 +26325,61 @@
           "at": "2026-12-31T05:34:02Z",
           "stage": "fetch",
           "message": "www.asiae.co.kr: direct HTTP 200, 169575 bytes, 1.5s."
+        },
+        {
+          "at": "2026-12-31T05:34:07Z",
+          "stage": "fetch",
+          "message": "www.asiae.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:34:09Z",
+          "stage": "fetch",
+          "message": "www.asiae.co.kr: direct HTTP 200, 175823 bytes, 1.6s."
+        },
+        {
+          "at": "2026-12-31T05:34:14Z",
+          "stage": "fetch",
+          "message": "www.asiae.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:34:15Z",
+          "stage": "fetch",
+          "message": "www.asiae.co.kr: direct HTTP 200, 171358 bytes, 1.4s."
+        },
+        {
+          "at": "2026-12-31T05:34:18Z",
+          "stage": "fetch",
+          "message": "www.asiae.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:34:19Z",
+          "stage": "fetch",
+          "message": "www.asiae.co.kr: direct HTTP 200, 163131 bytes, 1.5s."
+        },
+        {
+          "at": "2026-12-31T05:34:24Z",
+          "stage": "fetch",
+          "message": "www.asiae.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:34:26Z",
+          "stage": "fetch",
+          "message": "www.asiae.co.kr: direct HTTP 200, 171613 bytes, 1.4s."
+        },
+        {
+          "at": "2026-12-31T05:34:31Z",
+          "stage": "fetch",
+          "message": "www.asiae.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:34:32Z",
+          "stage": "fetch",
+          "message": "www.asiae.co.kr: direct HTTP 200, 175120 bytes, 1.4s."
+        },
+        {
+          "at": "2026-12-31T05:34:35Z",
+          "stage": "fetch",
+          "message": "www.asiae.co.kr: direct fetch started."
         }
       ],
       "usage": [
@@ -27073,9 +27128,39 @@
           "component": "Fetch",
           "requests": 1,
           "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
         }
       ],
-      "updated_at": "2026-12-31T05:34:02Z",
+      "updated_at": "2026-12-31T05:34:35Z",
       "stage": "web_discovery"
     }
   ]
