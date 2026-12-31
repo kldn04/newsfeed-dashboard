@@ -1,11 +1,13 @@
 {
   "summary": "Collection in progress",
   "state": "running",
-  "message": "Web scrape saved; waiting for the social edition before final compilation and merge.",
-  "stage": "waiting_social",
-  "updated_at": "2026-12-31T06:09:58Z",
-  "started_at": "2026-12-31T05:30:01Z",
-  "counts": {},
+  "message": "Weibo: fetching 数码闲聊站, page 1.",
+  "stage": "weibo_discovery",
+  "updated_at": "2026-12-31T06:10:29Z",
+  "started_at": "2026-12-31T06:10:00Z",
+  "counts": {
+    "weibo_candidates": 0
+  },
   "stored_totals": {
     "stories": 6673,
     "evidence": 21959,
@@ -20,84 +22,20 @@
   },
   "events": [
     {
-      "at": "2026-12-31T05:32:15Z",
-      "message": "ZDNet Korea: 3 candidates (ok)."
+      "at": "2026-12-31T06:10:00Z",
+      "message": "Starting Weibo + Twitter social edition."
     },
     {
-      "at": "2026-12-31T05:32:15Z",
-      "message": "Reading EET China."
+      "at": "2026-12-31T06:10:00Z",
+      "message": "Weibo: fetching 手机晶片达人, page 1."
     },
     {
-      "at": "2026-12-31T05:32:28Z",
-      "message": "EET China: 0 candidates (failed)."
+      "at": "2026-12-31T06:10:13Z",
+      "message": "Weibo: 手机晶片达人 — 0 posts in collection window, 0 new."
     },
     {
-      "at": "2026-12-31T05:32:28Z",
-      "message": "Reading IDC."
-    },
-    {
-      "at": "2026-12-31T05:32:29Z",
-      "message": "IDC: 0 dated articles captured (ok)."
-    },
-    {
-      "at": "2026-12-31T05:32:29Z",
-      "message": "Reading Counterpoint Research."
-    },
-    {
-      "at": "2026-12-31T05:32:31Z",
-      "message": "Counterpoint Research: 0 dated articles captured (failed)."
-    },
-    {
-      "at": "2026-12-31T05:32:31Z",
-      "message": "Reading Seoul Economic Daily."
-    },
-    {
-      "at": "2026-12-31T05:33:11Z",
-      "message": "Seoul Economic Daily: 24 dated articles captured (partial)."
-    },
-    {
-      "at": "2026-12-31T05:33:11Z",
-      "message": "Reading Asia Economy."
-    },
-    {
-      "at": "2026-12-31T05:34:43Z",
-      "message": "Asia Economy: 14 dated articles captured (partial)."
-    },
-    {
-      "at": "2026-12-31T05:34:43Z",
-      "message": "Reading Hankook Ilbo."
-    },
-    {
-      "at": "2026-12-31T05:34:57Z",
-      "message": "Hankook Ilbo: 13 dated articles captured (partial)."
-    },
-    {
-      "at": "2026-12-31T05:34:57Z",
-      "message": "Reading ETNews."
-    },
-    {
-      "at": "2026-12-31T05:35:48Z",
-      "message": "ETNews: 14 dated articles captured (ok)."
-    },
-    {
-      "at": "2026-12-31T05:35:48Z",
-      "message": "Reading MoneyToday."
-    },
-    {
-      "at": "2026-12-31T05:36:05Z",
-      "message": "MoneyToday: 18 dated articles captured (ok)."
-    },
-    {
-      "at": "2026-12-31T05:36:05Z",
-      "message": "Reading Economic Daily (UDN)."
-    },
-    {
-      "at": "2026-12-31T05:37:08Z",
-      "message": "Economic Daily (UDN): 20 dated articles captured (partial)."
-    },
-    {
-      "at": "2026-12-31T05:37:08Z",
-      "message": "Web scrape saved; waiting for the social edition before final compilation and merge."
+      "at": "2026-12-31T06:10:13Z",
+      "message": "Weibo: fetching 数码闲聊站, page 1."
     }
   ]
 }
