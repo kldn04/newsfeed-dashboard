@@ -26200,6 +26200,76 @@
           "at": "2026-12-31T05:33:04Z",
           "stage": "fetch",
           "message": "sedaily.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:33:05Z",
+          "stage": "fetch",
+          "message": "sedaily.com: direct HTTP 200, 143269 bytes, 1.0s."
+        },
+        {
+          "at": "2026-12-31T05:33:05Z",
+          "stage": "fetch",
+          "message": "sedaily.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:33:06Z",
+          "stage": "fetch",
+          "message": "sedaily.com: direct HTTP 200, 142360 bytes, 1.0s."
+        },
+        {
+          "at": "2026-12-31T05:33:06Z",
+          "stage": "fetch",
+          "message": "sedaily.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:33:07Z",
+          "stage": "fetch",
+          "message": "sedaily.com: direct HTTP 200, 139726 bytes, 1.0s."
+        },
+        {
+          "at": "2026-12-31T05:33:08Z",
+          "stage": "fetch",
+          "message": "sedaily.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:33:09Z",
+          "stage": "fetch",
+          "message": "sedaily.com: direct HTTP 200, 140000 bytes, 1.0s."
+        },
+        {
+          "at": "2026-12-31T05:33:09Z",
+          "stage": "fetch",
+          "message": "sedaily.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:33:10Z",
+          "stage": "fetch",
+          "message": "sedaily.com: direct HTTP 200, 147343 bytes, 1.0s."
+        },
+        {
+          "at": "2026-12-31T05:33:10Z",
+          "stage": "fetch",
+          "message": "sedaily.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:33:11Z",
+          "stage": "fetch",
+          "message": "sedaily.com: direct HTTP 200, 142583 bytes, 1.0s."
+        },
+        {
+          "at": "2026-12-31T05:33:11Z",
+          "stage": "web_discovery",
+          "message": "Seoul Economic Daily: 24 dated articles captured (partial)."
+        },
+        {
+          "at": "2026-12-31T05:33:11Z",
+          "stage": "web_discovery",
+          "message": "Reading Asia Economy."
+        },
+        {
+          "at": "2026-12-31T05:33:12Z",
+          "stage": "fetch",
+          "message": "www.asiae.co.kr: direct fetch started."
         }
       ],
       "usage": [
@@ -26876,9 +26946,45 @@
           "component": "Fetch",
           "requests": 1,
           "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
         }
       ],
-      "updated_at": "2026-12-31T05:33:04Z",
+      "updated_at": "2026-12-31T05:33:12Z",
       "stage": "web_discovery"
     }
   ]
