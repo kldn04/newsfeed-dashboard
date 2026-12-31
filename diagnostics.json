@@ -25825,6 +25825,136 @@
           "at": "2026-12-31T05:32:03Z",
           "stage": "fetch",
           "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:32:05Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 76046 bytes, 2.0s."
+        },
+        {
+          "at": "2026-12-31T05:32:05Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:32:08Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 89231 bytes, 2.3s."
+        },
+        {
+          "at": "2026-12-31T05:32:08Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:32:10Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 73197 bytes, 2.1s."
+        },
+        {
+          "at": "2026-12-31T05:32:10Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:32:13Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 72667 bytes, 2.6s."
+        },
+        {
+          "at": "2026-12-31T05:32:13Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:32:15Z",
+          "stage": "fetch",
+          "message": "zdnet.co.kr: direct HTTP 200, 76034 bytes, 2.3s."
+        },
+        {
+          "at": "2026-12-31T05:32:15Z",
+          "stage": "web_discovery",
+          "message": "ZDNet Korea: 3 candidates (ok)."
+        },
+        {
+          "at": "2026-12-31T05:32:15Z",
+          "stage": "web_discovery",
+          "message": "Reading EET China."
+        },
+        {
+          "at": "2026-12-31T05:32:15Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: fetch started."
+        },
+        {
+          "at": "2026-12-31T05:32:28Z",
+          "stage": "fetch",
+          "message": "www.eet-china.com: HTTP 200, 7658 bytes, 12.4s."
+        },
+        {
+          "at": "2026-12-31T05:32:28Z",
+          "stage": "web_discovery",
+          "message": "EET China: 0 candidates (failed)."
+        },
+        {
+          "at": "2026-12-31T05:32:28Z",
+          "stage": "web_discovery",
+          "message": "Reading IDC."
+        },
+        {
+          "at": "2026-12-31T05:32:28Z",
+          "stage": "fetch",
+          "message": "www.idc.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:32:29Z",
+          "stage": "fetch",
+          "message": "www.idc.com: direct HTTP 200, 167359 bytes, 1.3s."
+        },
+        {
+          "at": "2026-12-31T05:32:29Z",
+          "stage": "web_discovery",
+          "message": "IDC: 0 dated articles captured (ok)."
+        },
+        {
+          "at": "2026-12-31T05:32:29Z",
+          "stage": "web_discovery",
+          "message": "Reading Counterpoint Research."
+        },
+        {
+          "at": "2026-12-31T05:32:29Z",
+          "stage": "fetch",
+          "message": "counterpointresearch.com: fetch started."
+        },
+        {
+          "at": "2026-12-31T05:32:31Z",
+          "stage": "fetch",
+          "message": "counterpointresearch.com: HTTP 200, 342114 bytes, 1.0s."
+        },
+        {
+          "at": "2026-12-31T05:32:31Z",
+          "stage": "web_discovery",
+          "message": "Counterpoint Research: 0 dated articles captured (failed)."
+        },
+        {
+          "at": "2026-12-31T05:32:31Z",
+          "stage": "web_discovery",
+          "message": "Reading Seoul Economic Daily."
+        },
+        {
+          "at": "2026-12-31T05:32:31Z",
+          "stage": "fetch",
+          "message": "sedaily.com: direct fetch started."
+        },
+        {
+          "at": "2026-12-31T05:32:34Z",
+          "stage": "fetch",
+          "message": "sedaily.com: direct HTTP 200, 90613 bytes, 2.7s."
+        },
+        {
+          "at": "2026-12-31T05:32:34Z",
+          "stage": "fetch",
+          "message": "sedaily.com: direct fetch started."
         }
       ],
       "usage": [
@@ -26300,9 +26430,65 @@
           "component": "Fetch",
           "requests": 1,
           "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Direct HTTPS",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": 0
         }
       ],
-      "updated_at": "2026-12-31T05:32:03Z",
+      "updated_at": "2026-12-31T05:32:34Z",
       "stage": "web_discovery"
     }
   ]
