@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "demo": false,
-  "generated_at": "2026-12-31T06:10:00Z",
-  "next_refresh_at": "2027-01-01T06:10:00Z",
+  "generated_at": "2027-01-01T06:10:00Z",
+  "next_refresh_at": "2027-01-04T06:10:00Z",
   "window": {
-    "start": "2026-12-30T05:30:01Z",
-    "end": "2026-12-31T06:10:00Z",
+    "start": "2026-12-31T06:10:00Z",
+    "end": "2027-01-01T06:10:00Z",
     "weekend_coverage": false
   },
   "schedule": "Web 05:30 · Twitter & Weibo 06:10 Europe/London · Monday–Friday",
@@ -25,129 +25,6 @@
     "qq_timmy"
   ],
   "source_status": [
-    {
-      "name": "Weibo · 手机晶片达人",
-      "status": "ok",
-      "discovered": 0
-    },
-    {
-      "name": "Weibo · 数码闲聊站",
-      "status": "failed",
-      "discovered": 0
-    },
-    {
-      "name": "Weibo · 智慧芯片案内人",
-      "status": "ok",
-      "discovered": 3
-    },
-    {
-      "name": "Weibo · 芯谋研究顾文军",
-      "status": "failed",
-      "discovered": 0
-    },
-    {
-      "name": "Weibo · 集微网官方微博",
-      "status": "partial",
-      "discovered": 10
-    },
-    {
-      "name": "Weibo · 芯智讯官微",
-      "status": "partial",
-      "discovered": 8
-    },
-    {
-      "name": "Weibo · 电子工程专辑",
-      "status": "ok",
-      "discovered": 0
-    },
-    {
-      "name": "Weibo · Trendforce集邦咨询",
-      "status": "ok",
-      "discovered": 1
-    },
-    {
-      "name": "Weibo · 数码王小机",
-      "status": "partial",
-      "discovered": 9
-    },
-    {
-      "name": "@jukan05",
-      "status": "ok",
-      "discovered": 9,
-      "retrieval": "x_api"
-    },
-    {
-      "name": "@zephyr_z9",
-      "status": "ok",
-      "discovered": 2,
-      "retrieval": "x_api"
-    },
-    {
-      "name": "@dnystedt",
-      "status": "ok",
-      "discovered": 9,
-      "retrieval": "x_api"
-    },
-    {
-      "name": "@pequityresearch",
-      "status": "ok",
-      "discovered": 17,
-      "retrieval": "x_api"
-    },
-    {
-      "name": "@intelfabs",
-      "status": "ok",
-      "discovered": 0,
-      "retrieval": "x_api"
-    },
-    {
-      "name": "@ryanhingshing",
-      "status": "ok",
-      "discovered": 0,
-      "retrieval": "x_api"
-    },
-    {
-      "name": "@sssjeffpu",
-      "status": "ok",
-      "discovered": 0,
-      "retrieval": "x_api"
-    },
-    {
-      "name": "@zartbotf",
-      "status": "ok",
-      "discovered": 0,
-      "retrieval": "x_api"
-    },
-    {
-      "name": "@fundaai",
-      "status": "ok",
-      "discovered": 3,
-      "retrieval": "x_api"
-    },
-    {
-      "name": "@shanghaojin",
-      "status": "ok",
-      "discovered": 0,
-      "retrieval": "x_api"
-    },
-    {
-      "name": "@mingchikuo",
-      "status": "ok",
-      "discovered": 0,
-      "retrieval": "x_api"
-    },
-    {
-      "name": "@sean_________",
-      "status": "ok",
-      "discovered": 0,
-      "retrieval": "x_api"
-    },
-    {
-      "name": "@qq_timmy",
-      "status": "ok",
-      "discovered": 7,
-      "retrieval": "x_api"
-    },
     {
       "name": "CTEE",
       "status": "ok",
@@ -254,40 +131,1639 @@
       "retrieval_failures": 0,
       "undated": 0,
       "previews": 1
+    },
+    {
+      "name": "Weibo · 手机晶片达人",
+      "status": "ok",
+      "discovered": 0
+    },
+    {
+      "name": "Weibo · 数码闲聊站",
+      "status": "ok",
+      "discovered": 4
+    },
+    {
+      "name": "Weibo · 智慧芯片案内人",
+      "status": "failed",
+      "discovered": 0
+    },
+    {
+      "name": "Weibo · 芯谋研究顾文军",
+      "status": "ok",
+      "discovered": 1
+    },
+    {
+      "name": "Weibo · 集微网官方微博",
+      "status": "partial",
+      "discovered": 11
+    },
+    {
+      "name": "Weibo · 芯智讯官微",
+      "status": "ok",
+      "discovered": 4
+    },
+    {
+      "name": "Weibo · 电子工程专辑",
+      "status": "ok",
+      "discovered": 0
+    },
+    {
+      "name": "Weibo · Trendforce集邦咨询",
+      "status": "ok",
+      "discovered": 2
+    },
+    {
+      "name": "Weibo · 数码王小机",
+      "status": "partial",
+      "discovered": 9
+    },
+    {
+      "name": "@jukan05",
+      "status": "ok",
+      "discovered": 4,
+      "retrieval": "x_api"
+    },
+    {
+      "name": "@zephyr_z9",
+      "status": "ok",
+      "discovered": 9,
+      "retrieval": "x_api"
+    },
+    {
+      "name": "@dnystedt",
+      "status": "ok",
+      "discovered": 0,
+      "retrieval": "x_api"
+    },
+    {
+      "name": "@pequityresearch",
+      "status": "ok",
+      "discovered": 8,
+      "retrieval": "x_api"
+    },
+    {
+      "name": "@intelfabs",
+      "status": "ok",
+      "discovered": 2,
+      "retrieval": "x_api"
+    },
+    {
+      "name": "@ryanhingshing",
+      "status": "ok",
+      "discovered": 0,
+      "retrieval": "x_api"
+    },
+    {
+      "name": "@sssjeffpu",
+      "status": "ok",
+      "discovered": 0,
+      "retrieval": "x_api"
+    },
+    {
+      "name": "@zartbotf",
+      "status": "ok",
+      "discovered": 0,
+      "retrieval": "x_api"
+    },
+    {
+      "name": "@fundaai",
+      "status": "ok",
+      "discovered": 1,
+      "retrieval": "x_api"
+    },
+    {
+      "name": "@shanghaojin",
+      "status": "ok",
+      "discovered": 0,
+      "retrieval": "x_api"
+    },
+    {
+      "name": "@mingchikuo",
+      "status": "ok",
+      "discovered": 0,
+      "retrieval": "x_api"
+    },
+    {
+      "name": "@sean_________",
+      "status": "ok",
+      "discovered": 0,
+      "retrieval": "x_api"
+    },
+    {
+      "name": "@qq_timmy",
+      "status": "ok",
+      "discovered": 1,
+      "retrieval": "x_api"
     }
   ],
   "partial": true,
   "x_digest_ids": [
-    "501be9a731500ea24b77",
-    "94ba31d8a643311a3657",
-    "579c5e39b5769143eb09",
-    "5ce2f9f563c109f3f471",
-    "69023cfd58f09a80ef6d",
-    "4d6029c8ffd57d0a5854",
-    "56bf2460393da1addf83",
-    "aab312a26d56e7fd6be0",
-    "9238eb150892b39a240d",
-    "48c91081ec29c0577dc1",
-    "8a07ba8594f41c7be861",
-    "d2c2e083dc38afed2b60",
-    "827ecd65dcc54d3739c8",
-    "92cff2b18c76c9b1fdb4",
-    "d44f9e25ce370bbbfc85",
-    "3fd247f7017bd82433f3",
-    "b077cd2a4943e029388b",
-    "7fd41346e94b6d88544d",
-    "cee1c715b88c3fe0f184",
-    "5e785f078d647ed8248d",
-    "1b2567db3556dd810d75",
-    "a6591384a2e5ea3631ff",
-    "eb4afb0737d47a7496dd",
-    "69fabd47299e1489eb10",
-    "8920816d1a9e53bd3c12",
-    "b48a87f5fc9016372630",
-    "1888056844c253522c8d",
-    "40c904155db281f31f4b"
+    "b3c4615eb240b79ac65d",
+    "213925810d1909dcfb05",
+    "0c905afe868093d8b565",
+    "ce20c1704aa0fc087d8d",
+    "9001a46b11dc7c384bda",
+    "76d3a1243a456b4a180d",
+    "71c73c4428f24756dbec",
+    "04704be8b1320187e4ec",
+    "106ffd768c0da8a391fc",
+    "5d58f6cb6e29a9ab1eee",
+    "f81dbf397c3c9423d21a",
+    "db0e7a3116881590c40b"
   ],
   "stories": [
+    {
+      "id": "96009e0e3bd81b6247d4",
+      "headline": "Aolai De plans to buy a 31.05% stake in glass-substrate equipment maker",
+      "bullets": [
+        "Aolai De announced plans to acquire a 31.05% stake in Guihua Intelligent for RMB 248.3753 million.",
+        "The reported deal would expand Aolai De's presence in through-glass-via equipment for glass substrates."
+      ],
+      "companies": [
+        {
+          "ticker": "688378",
+          "aliases": [],
+          "name": "Aolai De"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Guihua Intelligent"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "WFE · Advanced Packaging · Substrates · Supply Chain",
+      "categories": [
+        "WFE",
+        "Advanced Packaging",
+        "Substrates",
+        "Supply Chain"
+      ],
+      "importance": 63,
+      "priority": "High",
+      "score_reason": "A meaningful investment tied to through-glass-via equipment and advanced-packaging substrates.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.weibo.cn/status/5382543937111084",
+          "name": "集微网官方微博",
+          "published_at": "2027-01-01T05:39:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2027-01-01T05:39:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Weibo",
+      "weibo_posts": [
+        {
+          "source_category": "Weibo",
+          "source_name": "集微网官方微博",
+          "source_uid": "1862172703",
+          "source_quality": "INDUSTRY",
+          "external_post_id": "5382543937111084",
+          "published_at": "2027-01-01T05:39:00Z",
+          "original_text": "【 #奥来德2.48亿元收购圭华智能31.05%股权# 布局玻璃基板TGV设备】#奥来德 sh688378[股票]# 吉林奥来德光电材料股份有限公司（688378）公告，拟以人民币24837.53万元受让周建红、深圳聚源芯创私募股权投资基金合伙企业（有限合伙）等14名股东合计持有的深圳市圭华智能科技有限公司31.05%股权，资金来 ... 全文",
+          "original_language": "zh",
+          "url": "https://m.weibo.cn/status/5382543937111084",
+          "images": [
+            "https://wx4.sinaimg.cn/mw2000/00221ubBly1ikl08zlns7j60p00goq9c02.jpg"
+          ],
+          "retrieved_at": "2027-01-01T06:10:00Z",
+          "own_text_truncated": true,
+          "repost_truncated": false,
+          "reposted_text": "",
+          "text_truncated": true
+        }
+      ]
+    },
+    {
+      "id": "b3c4615eb240b79ac65d",
+      "headline": "1.6T optical components face shortages as module costs and shipments rise",
+      "bullets": [
+        "TrendForce says upstream shortages are raising 1.6T transceiver costs, while large cloud providers’ long-term agreements limit contract-price increases. Chinese capacity is holding contract prices flat below 800G; smaller buyers in China’s spot market face reported increases of 10% for 800G and 25–30% for 1.6T.",
+        "TrendForce estimates export licensing and demand leave about two-thirds of indium phosphide substrate demand unmet; 3-inch wafers reached $1,600 in 4Q26, about 3.56 times year over year. After a December 2026 Furukawa Electric fire, Broadcom and Lumentum raised laser prices 8–9%; 400mW laser prices rose more than 10%.",
+        "TrendForce says Broadcom and Marvell are the only reliable 1.6T DSP suppliers, with 1–2-year lead times and prices up about 10% in 2026. MaxLinear is expected to enter in 2027. mSAP PCB supply lagged demand, lifting 2026 prices nearly 50%.",
+        "KGI Securities says recent 1.6T price increases mainly reflect rush orders and may add little to Taiwanese suppliers’ profits. IBF forecasts 1.6T shipments rising from 22 million in 2026 to 45 million in 2027, then 80 million in 2028; it estimates 800G shipments at 50 million in 2027 and 48 million in 2028."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Furukawa Electric"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Broadcom"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Lumentum"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Marvell"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "MaxLinear"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "TSMC"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Unimicron"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Zhen Ding Tech."
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Compeq"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Advanced Packaging · Substrates · Materials & Inputs · China Supply Chain · Supply Chain",
+      "categories": [
+        "Advanced Packaging",
+        "Substrates",
+        "Materials & Inputs",
+        "China Supply Chain",
+        "Supply Chain"
+      ],
+      "importance": 91,
+      "priority": "Critical",
+      "score_reason": "Multiple reported component and substrate bottlenecks, price effects, and shipment forecasts.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/pequityresearch/status/2138862804169810251",
+          "name": "@pequityresearch",
+          "published_at": "2027-01-01T05:00:05Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2138741992838328789",
+          "name": "@pequityresearch",
+          "published_at": "2026-12-31T21:00:01Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/pequityresearch/status/2138862804169810251",
+          "handle": "pequityresearch",
+          "published_at": "2027-01-01T05:00:05Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2138741992838328789",
+          "handle": "pequityresearch",
+          "published_at": "2026-12-31T21:00:01Z"
+        }
+      ],
+      "published_at": "2027-01-01T05:00:05Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "2d36fdd6e13c330fe0b2",
+      "headline": "China's IC design revenue grew 23.2% in January–November 2026",
+      "bullets": [
+        "China's Ministry of Industry and Information Technology said integrated-circuit design revenue grew 23.2% year over year in January–November 2026.",
+        "The figures were included in software-industry operating data released December 31."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Ministry of Industry and Information Technology"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute",
+      "categories": [
+        "Compute"
+      ],
+      "importance": 58,
+      "priority": "Medium",
+      "score_reason": "A current official sector-growth indicator, though the post provides no absolute IC-design revenue figure.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.weibo.cn/status/5382528585959802",
+          "name": "集微网官方微博",
+          "published_at": "2027-01-01T04:38:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2027-01-01T04:38:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Weibo",
+      "weibo_posts": [
+        {
+          "source_category": "Weibo",
+          "source_name": "集微网官方微博",
+          "source_uid": "1862172703",
+          "source_quality": "INDUSTRY",
+          "external_post_id": "5382528585959802",
+          "published_at": "2027-01-01T04:38:00Z",
+          "original_text": "【 #工信部：前11个月我国集成电路设计收入同比增长23.2%# 】 #集成电路设计收入# 据工业和信息化部12月31日发布的2026年1—11月份软件业运行情况，前11个月我国软件业务收入达147497亿元，同比增长8.4%；软件业利润总额15906亿元，同比增长0.3%；软件业务出口650.7亿美元，同比增长11.6%。 分领域看，信息技术服务收入同比增长9.3%，占全行业收入的69.7%。其中，集成电路设计收入同比增长23.2%，增速居主要细分领域前列，成为软件业增长最突出的亮点之一；云计算、大数据服务收入同比增长11.2%，占信息技术服务收入的18.1%；电子商务平台技术服务收入同比增长3.6%。 工信部：前11个月我国集成电路设计收入同比增长23.2%",
+          "original_language": "zh",
+          "url": "https://m.weibo.cn/status/5382528585959802",
+          "images": [
+            "https://wx4.sinaimg.cn/mw2000/00221ubBly1ikl07vn56wj60p00godo002.jpg"
+          ],
+          "retrieved_at": "2027-01-01T06:10:00Z",
+          "own_text_truncated": true,
+          "repost_truncated": false,
+          "reposted_text": "",
+          "text_truncated": false
+        }
+      ]
+    },
+    {
+      "id": "76d3a1243a456b4a180d",
+      "headline": "Anthropic apologizes for two privacy incidents and pledges audits",
+      "bullets": [
+        "Anthropic engineering head Rahul Patil apologized for two privacy incidents, saying the company was too slow to inform users. A FundaAI recap describes one incident as a fraud-prevention telemetry test affecting under 10% of consumer accounts, without collecting chat content, and another as unintentional sharing of chat titles and limited location data with vendor Sift.",
+        "Anthropic said it plans to publish privacy principles, audit vendors and its data collection, remove unnecessary collection, and increase privacy staffing and infrastructure investment.",
+        "A user post from December 31, recirculated in-window, alleged Sift received account IDs, device fingerprints, chat URLs, and plaintext chat titles. That specific account remains an unverified claim in the supplied material."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Anthropic"
+        }
+      ],
+      "topic_tier": 3,
+      "topic": "Models",
+      "categories": [
+        "Models"
+      ],
+      "importance": 82,
+      "priority": "Critical",
+      "score_reason": "Frontier-AI company disclosed privacy failures and a response plan.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/zephyr_z9/status/2138842852214100053",
+          "name": "@zephyr_z9",
+          "published_at": "2027-01-01T03:40:48Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138826608475844651",
+          "name": "@zephyr_z9",
+          "published_at": "2027-01-01T02:36:15Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138826206816637425",
+          "name": "@zephyr_z9",
+          "published_at": "2027-01-01T02:34:39Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2138847617366827467",
+          "name": "@pequityresearch",
+          "published_at": "2027-01-01T03:59:44Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2138811399254004183",
+          "name": "@pequityresearch",
+          "published_at": "2027-01-01T01:35:49Z"
+        },
+        {
+          "url": "https://x.com/intelfabs/status/2138855897518801168",
+          "name": "@intelfabs",
+          "published_at": "2027-01-01T04:32:38Z"
+        },
+        {
+          "url": "https://x.com/fundaai/status/2138829599337488453",
+          "name": "@fundaai",
+          "published_at": "2027-01-01T02:48:08Z"
+        },
+        {
+          "url": "https://x.com/i/web/status/2138823724597948788",
+          "name": "x.com",
+          "published_at": null
+        },
+        {
+          "url": "https://twitter.com/DavidRBellamy/status/2138458339247833340",
+          "name": "twitter.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/zephyr_z9/status/2138842852214100053",
+          "handle": "zephyr_z9",
+          "published_at": "2027-01-01T03:40:48Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138826608475844651",
+          "handle": "zephyr_z9",
+          "published_at": "2027-01-01T02:36:15Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138826206816637425",
+          "handle": "zephyr_z9",
+          "published_at": "2027-01-01T02:34:39Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2138847617366827467",
+          "handle": "pequityresearch",
+          "published_at": "2027-01-01T03:59:44Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2138811399254004183",
+          "handle": "pequityresearch",
+          "published_at": "2027-01-01T01:35:49Z"
+        },
+        {
+          "url": "https://x.com/intelfabs/status/2138855897518801168",
+          "handle": "intelfabs",
+          "published_at": "2027-01-01T04:32:38Z"
+        },
+        {
+          "url": "https://x.com/fundaai/status/2138829599337488453",
+          "handle": "fundaai",
+          "published_at": "2027-01-01T02:48:08Z"
+        }
+      ],
+      "published_at": "2027-01-01T04:32:38Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "f81dbf397c3c9423d21a",
+      "headline": "Zephyr argues China could accept an AI pause only if its capabilities match the US",
+      "bullets": [
+        "Zephyr argues China might agree to an AI-development pause only if its capabilities were better than, or at least on par with, those of the United States.",
+        "The surrounding commentary disputes claims that coordination on an AI pause is impossible, arguing that political leaders may be more risk-averse than some AI commentators assume."
+      ],
+      "companies": [],
+      "topic_tier": 3,
+      "topic": "Models",
+      "categories": [
+        "Models"
+      ],
+      "importance": 65,
+      "priority": "High",
+      "score_reason": "Substantive commentary on international AI coordination and development pacing.",
+      "verification": "opinion",
+      "sources": [
+        {
+          "url": "https://x.com/zephyr_z9/status/2138831901335183645",
+          "name": "@zephyr_z9",
+          "published_at": "2027-01-01T02:57:17Z"
+        },
+        {
+          "url": "https://twitter.com/corsaren/status/2138799187047461135",
+          "name": "twitter.com",
+          "published_at": null
+        },
+        {
+          "url": "https://twitter.com/kuhhbin/status/2138656793756606738",
+          "name": "twitter.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/zephyr_z9/status/2138831901335183645",
+          "handle": "zephyr_z9",
+          "published_at": "2027-01-01T02:57:17Z"
+        }
+      ],
+      "published_at": "2027-01-01T02:57:17Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "5e5f92eb786562ea1819",
+      "headline": "Jichuang Beifang plans another listing bid and RMB 5 billion fundraising",
+      "bullets": [
+        "The report title says Jichuang Beifang is making another bid for a STAR Market listing and plans to raise RMB 5 billion.",
+        "The post provides no further details on the proposed offering."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Jichuang Beifang"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 59,
+      "priority": "Medium",
+      "score_reason": "A sizable proposed fundraising by a company described as a leading domestic display-chip maker, but the supplied report summary is limited.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.weibo.cn/status/5382502472484921",
+          "name": "芯智讯官微",
+          "published_at": "2027-01-01T02:54:14Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2027-01-01T02:54:14Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Weibo",
+      "weibo_posts": [
+        {
+          "source_category": "Weibo",
+          "source_name": "芯智讯官微",
+          "source_uid": "5772303575",
+          "source_quality": "INDUSTRY",
+          "external_post_id": "5382502472484921",
+          "published_at": "2027-01-01T02:54:14Z",
+          "original_text": "发布了文章 《拟募资50亿元！国产显示芯片龙头集创北方再闯科创板》 拟募资50亿元！国产显示芯片龙头集创北方再闯科创板",
+          "original_language": "zh",
+          "url": "https://m.weibo.cn/status/5382502472484921",
+          "images": [],
+          "retrieved_at": "2027-01-01T06:10:00Z",
+          "own_text_truncated": false,
+          "repost_truncated": false,
+          "reposted_text": "",
+          "text_truncated": false
+        }
+      ]
+    },
+    {
+      "id": "ce20c1704aa0fc087d8d",
+      "headline": "Starcloud outlines an 88,000-satellite orbital data-center plan",
+      "bullets": [
+        "A supplied roundup says Starcloud-3 is in development, with a first launch planned for 2028 and at least one NVL72-class rack containing 72 NVIDIA GPUs per satellite. It gives the satellite mass as both more than 2,000 kg and about 2,500 kg.",
+        "The roundup says Starcloud-2 is planned for 2027 with eight NVIDIA H100 GPUs, while Starcloud-1 has been in orbit since 2025 with an H100.",
+        "Starcloud’s stated plan is for a constellation of up to 88,000 satellites and more than 20 GW of orbital computing capacity; the post also estimates about 10 MW of computing capacity per Starship-class launch."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Starcloud"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "NVIDIA"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 70,
+      "priority": "High",
+      "score_reason": "Large proposed orbital compute capacity and stated deployment schedule.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/qq_timmy/status/2138825676296003979",
+          "name": "@qq_timmy",
+          "published_at": "2027-01-01T02:32:33Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/qq_timmy/status/2138825676296003979",
+          "handle": "qq_timmy",
+          "published_at": "2027-01-01T02:32:33Z"
+        }
+      ],
+      "published_at": "2027-01-01T02:32:33Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "e4b9ff9a7dac635e45a7",
+      "headline": "SemiAnalysis analyst forecasts AMD will lead CPUs in 2027",
+      "bullets": [
+        "SemiAnalysis analyst Sagar Kumathe expects CPUs to become a major AI-agent demand area in 2027.",
+        "The cited view forecasts AMD leading the CPU field ahead of Nvidia and Intel; this is an analyst expectation, not a confirmed outcome."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SemiAnalysis"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "AMD"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Nvidia"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Intel"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute",
+      "categories": [
+        "Compute"
+      ],
+      "importance": 66,
+      "priority": "High",
+      "score_reason": "A specific, attributed forecast on CPU demand and competitive positioning as AI agents spread.",
+      "verification": "opinion",
+      "sources": [
+        {
+          "url": "https://m.weibo.cn/status/5382495491066436",
+          "name": "集微网官方微博",
+          "published_at": "2027-01-01T02:26:30Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2027-01-01T02:26:30Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Weibo",
+      "weibo_posts": [
+        {
+          "source_category": "Weibo",
+          "source_name": "集微网官方微博",
+          "source_uid": "1862172703",
+          "source_quality": "INDUSTRY",
+          "external_post_id": "5382495491066436",
+          "published_at": "2027-01-01T02:26:30Z",
+          "original_text": "【AI下一个战场是CPU？ #SemiAnalysis看好AMD 2027年称霸# 力压英伟达、英特尔】 #AMD# #CPU# 人工智能（AI）热潮让图形处理器（GPU）最先成为市场宠儿，但随着AI代理（AI Agent）加速普及，中央处理器（CPU）可能成为2027年下一个需求爆发的领域。半导体研究机构SemiAnalysis分析师Sagar Kumathe预期， ... 全文",
+          "original_language": "zh",
+          "url": "https://m.weibo.cn/status/5382495491066436",
+          "images": [
+            "https://wx4.sinaimg.cn/mw2000/00221ubBly1ikl06cr7b0j60p00gok5e02.jpg"
+          ],
+          "retrieved_at": "2027-01-01T06:10:00Z",
+          "own_text_truncated": true,
+          "repost_truncated": false,
+          "reposted_text": "",
+          "text_truncated": true
+        }
+      ]
+    },
+    {
+      "id": "5b0769b9d2d92a2fc44c",
+      "headline": "Intel reportedly weighs acquiring CPU startup Rosaic Labs",
+      "bullets": [
+        "The Information reported that Intel may acquire Rosaic Labs, a CPU startup founded about six months ago.",
+        "The claim is attributed to statements the startup's founders reportedly made to recruiting prospects and industry contacts; the supplied post gives no confirmation of a deal."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Intel"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Rosaic Labs"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute",
+      "categories": [
+        "Compute"
+      ],
+      "importance": 64,
+      "priority": "High",
+      "score_reason": "A potentially strategic CPU acquisition involving Intel, but the report is unconfirmed and based on secondhand accounts.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.weibo.cn/status/5382494990107087",
+          "name": "集微网官方微博",
+          "published_at": "2027-01-01T02:24:29Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2027-01-01T02:24:29Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Weibo",
+      "weibo_posts": [
+        {
+          "source_category": "Weibo",
+          "source_name": "集微网官方微博",
+          "source_uid": "1862172703",
+          "source_quality": "INDUSTRY",
+          "external_post_id": "5382494990107087",
+          "published_at": "2027-01-01T02:24:29Z",
+          "original_text": "【 #英特尔被曝拟收购CPU初创Rosaic Labs# 此前罕见开放Atom技术授权】#英特尔 INTC[股票]# 据美国科技媒体The Information报道，英特尔可能收购成立约半年的CPU初创公司Rosaic Labs。报道称，Rosaic Labs创始团队已向其接触的招聘对象及业内人士表示，英特尔最终或将买下这家公司。针对上述消息，英 ... 全文",
+          "original_language": "zh",
+          "url": "https://m.weibo.cn/status/5382494990107087",
+          "images": [
+            "https://wx3.sinaimg.cn/mw2000/00221ubBly1ikl030zjg5j60n70dv49302.jpg"
+          ],
+          "retrieved_at": "2027-01-01T06:10:00Z",
+          "own_text_truncated": true,
+          "repost_truncated": false,
+          "reposted_text": "",
+          "text_truncated": true
+        }
+      ]
+    },
+    {
+      "id": "49dd2915cb196a6726b2",
+      "headline": "Korea Development Bank plans KRW 4 trillion for semiconductor and AI projects",
+      "bullets": [
+        "South Korea's Korea Development Bank plans KRW 4 trillion (about $3 billion) in new financing for semiconductor, physical-AI and AI-datacenter projects.",
+        "The policy financing framework is included in the bank's 2027 business plan, according to a report citing documents disclosed December 30."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [
+            "KDB"
+          ],
+          "name": "Korea Development Bank"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 72,
+      "priority": "High",
+      "score_reason": "Large-scale planned policy financing includes semiconductors and AI datacenters, with potential relevance to strategic capacity.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.weibo.cn/status/5382494124770561",
+          "name": "集微网官方微博",
+          "published_at": "2027-01-01T02:21:04Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2027-01-01T02:21:04Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Weibo",
+      "weibo_posts": [
+        {
+          "source_category": "Weibo",
+          "source_name": "集微网官方微博",
+          "source_uid": "1862172703",
+          "source_quality": "INDUSTRY",
+          "external_post_id": "5382494124770561",
+          "published_at": "2027-01-01T02:21:04Z",
+          "original_text": "【 #韩国产业银行将设4万亿韩元专项贷款# 支持半导体与AI三大超级项目】 #韩国产业银行# 据外电报道，韩国政策性银行——韩国产业银行（KDB）计划为半导体、物理人工智能（Physical AI）与AI数据中心三大政府主导“超级项目”提供合计4万亿韩元（约合30亿美元）的新增融资，以强化韩国战略产业竞争力。 据韩国共同民主党议员孙明洙（Son Myung-soo）周三（12月30日）公开的文件，韩国产业银行已在2027年业务计划中，纳入为上述三大“超级项目”建立政策融资框架的安排。三个领域均被李在明政府列为优先发展方向。 韩国产业银行将设4万亿韩元专项贷款 支持半导体与AI三大超级项目",
+          "original_language": "zh",
+          "url": "https://m.weibo.cn/status/5382494124770561",
+          "images": [
+            "https://wx3.sinaimg.cn/mw2000/00221ubBly1ikl00tlt5kj60p90gwk4602.jpg"
+          ],
+          "retrieved_at": "2027-01-01T06:10:00Z",
+          "own_text_truncated": true,
+          "repost_truncated": false,
+          "reposted_text": "",
+          "text_truncated": false
+        }
+      ]
+    },
+    {
+      "id": "d4797994dd5f9e440e09",
+      "headline": "Wingtech-Nexperia talks reportedly stall as Wingtech faces conditional delisting risk",
+      "bullets": [
+        "A December 31 update says Wingtech's production and operations remain normal and that it will disclose progress on the matter monthly.",
+        "The report says negotiations with Nexperia Netherlands have made no substantive progress; it warns that a non-standard audit opinion on Wingtech's annual report could lead to delisting."
+      ],
+      "companies": [
+        {
+          "ticker": "600745",
+          "aliases": [],
+          "name": "Wingtech"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Nexperia"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Analog · Supply Chain",
+      "categories": [
+        "Analog",
+        "Supply Chain"
+      ],
+      "importance": 73,
+      "priority": "High",
+      "score_reason": "A material corporate and supply-chain dispute involving a semiconductor company, with a stated but conditional listing risk.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.weibo.cn/status/5382493614114033",
+          "name": "集微网官方微博",
+          "published_at": "2027-01-01T02:19:02Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2027-01-01T02:19:02Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Weibo",
+      "weibo_posts": [
+        {
+          "source_category": "Weibo",
+          "source_name": "集微网官方微博",
+          "source_uid": "1862172703",
+          "source_quality": "INDUSTRY",
+          "external_post_id": "5382493614114033",
+          "published_at": "2027-01-01T02:19:02Z",
+          "original_text": "【 #与安世荷兰谈判无实质进展 *ST闻泰年报若被“非标”将被终止上市# 】#*ST闻泰 sh600745[股票]# 12月31日盘后，*ST闻泰披露《关于公司股票被实施其他风险警示的进展公告》，就近一个月来公司股票被实施风险警示后的相关事项进展作出说明。公告称，公司目前生产经营情况正常，后续将按上市规则每月披露一次提示性公告，分阶段披露涉及事项的解决进展。 网页链接",
+          "original_language": "zh",
+          "url": "https://m.weibo.cn/status/5382493614114033",
+          "images": [
+            "https://wx3.sinaimg.cn/mw2000/00221ubBly1ikkzyoj1ypj60sg0izthx02.jpg"
+          ],
+          "retrieved_at": "2027-01-01T06:10:00Z",
+          "own_text_truncated": true,
+          "repost_truncated": false,
+          "reposted_text": "",
+          "text_truncated": false
+        }
+      ]
+    },
+    {
+      "id": "9001a46b11dc7c384bda",
+      "headline": "Tesla says Optimus Gen 3 operates autonomously using onboard AI compute",
+      "bullets": [
+        "Tesla said the Optimus Gen 3 demonstration was autonomous, without teleoperation, and ran using the robot’s cameras and onboard AI compute."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Tesla"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute",
+      "categories": [
+        "Compute"
+      ],
+      "importance": 68,
+      "priority": "High",
+      "score_reason": "A major technology company described an on-device AI robotics capability.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/jukan05/status/2138810479191757097",
+          "name": "@jukan05",
+          "published_at": "2027-01-01T01:32:10Z"
+        },
+        {
+          "url": "https://x.com/i/web/status/2138675713834365309",
+          "name": "x.com",
+          "published_at": null
+        },
+        {
+          "url": "https://x.com/Tesla/status/2138675713834365309/video/1",
+          "name": "x.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/jukan05/status/2138810479191757097",
+          "handle": "jukan05",
+          "published_at": "2027-01-01T01:32:10Z"
+        }
+      ],
+      "published_at": "2027-01-01T01:32:10Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "71c73c4428f24756dbec",
+      "headline": "TeortaxesTex argues Grok 5’s training disclosures put near-frontier models within reach",
+      "bullets": [
+        "In a long analysis of Elon Musk’s Grok 5 disclosures, TeortaxesTex argues that a developer with substantial compute could rapidly approach leading models.",
+        "The analysis estimates a training run using 220,000 GB300 GPUs could take 11 days at more than 25% BF16 model FLOPs utilization, or about 1.3×10^26 FLOPs. It estimates roughly 1.8 trillion parameters, 150 billion uniquely active parameters, and 100 trillion training tokens.",
+        "TeortaxesTex argues that serving the model at $2 per million input tokens and $6 per million output tokens could be profitable, estimating output-token break-even near $1.50 per million. A separate post lists $0.20 per million cached tokens and a 50% beta discount with higher usage limits."
+      ],
+      "companies": [],
+      "topic_tier": 3,
+      "topic": "Compute · Models",
+      "categories": [
+        "Compute",
+        "Models"
+      ],
+      "importance": 80,
+      "priority": "Critical",
+      "score_reason": "Detailed commentary on frontier-model training scale, compute, and serving economics.",
+      "verification": "opinion",
+      "sources": [
+        {
+          "url": "https://x.com/zephyr_z9/status/2138782311709819376",
+          "name": "@zephyr_z9",
+          "published_at": "2026-12-31T23:40:14Z"
+        },
+        {
+          "url": "https://x.com/i/web/status/2138747708118831385",
+          "name": "x.com",
+          "published_at": null
+        },
+        {
+          "url": "https://x.com/intelfabs/status/2138804167296856124",
+          "name": "@intelfabs",
+          "published_at": "2027-01-01T01:07:05Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/zephyr_z9/status/2138782311709819376",
+          "handle": "zephyr_z9",
+          "published_at": "2026-12-31T23:40:14Z"
+        },
+        {
+          "url": "https://x.com/intelfabs/status/2138804167296856124",
+          "handle": "intelfabs",
+          "published_at": "2027-01-01T01:07:05Z"
+        }
+      ],
+      "published_at": "2027-01-01T01:07:05Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "106ffd768c0da8a391fc",
+      "headline": "The Information predicts Musk may prioritize AI infrastructure over frontier models",
+      "bullets": [
+        "The Information’s 2027 prediction says Elon Musk may give up on building the most advanced AI models and focus more on AI infrastructure.",
+        "The article’s rationale, as quoted in the supplied posts, is that other xAI founders have left and selling computing power is already SpaceX’s largest revenue source."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "xAI"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "SpaceX"
+        }
+      ],
+      "topic_tier": 3,
+      "topic": "Compute · Models",
+      "categories": [
+        "Compute",
+        "Models"
+      ],
+      "importance": 74,
+      "priority": "High",
+      "score_reason": "A forecast about a major AI lab’s direction and infrastructure economics.",
+      "verification": "opinion",
+      "sources": [
+        {
+          "url": "https://x.com/jukan05/status/2138789230684069929",
+          "name": "@jukan05",
+          "published_at": "2027-01-01T00:07:44Z"
+        },
+        {
+          "url": "https://x.com/jukan05/status/2138788935841333617",
+          "name": "@jukan05",
+          "published_at": "2027-01-01T00:06:33Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138785653777408434",
+          "name": "@zephyr_z9",
+          "published_at": "2026-12-31T23:53:31Z"
+        },
+        {
+          "url": "https://twitter.com/theinformation/status/2138648888777019699",
+          "name": "twitter.com",
+          "published_at": null
+        },
+        {
+          "url": "https://www.theinformation.com/articles/predictions-2027-musk-will-give-frontier-ai",
+          "name": "www.theinformation.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/jukan05/status/2138789230684069929",
+          "handle": "jukan05",
+          "published_at": "2027-01-01T00:07:44Z"
+        },
+        {
+          "url": "https://x.com/jukan05/status/2138788935841333617",
+          "handle": "jukan05",
+          "published_at": "2027-01-01T00:06:33Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138785653777408434",
+          "handle": "zephyr_z9",
+          "published_at": "2026-12-31T23:53:31Z"
+        }
+      ],
+      "published_at": "2027-01-01T00:07:44Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "db0e7a3116881590c40b",
+      "headline": "Musk says Grok 5 will improve rapidly and claims it ranks first for AI/SI work",
+      "bullets": [
+        "Musk says Grok 5 will continue improving rapidly, potentially almost every day, and that he sees a clear path for it to rank first.",
+        "Musk also claims Grok 5 is not restricted from helping with AI and SI work and scores first globally in that area; the supplied posts provide no benchmark details."
+      ],
+      "companies": [],
+      "topic_tier": 3,
+      "topic": "Models",
+      "categories": [
+        "Models"
+      ],
+      "importance": 64,
+      "priority": "High",
+      "score_reason": "Direct claims about a frontier model’s performance and development pace.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/jukan05/status/2138777624914940352",
+          "name": "@jukan05",
+          "published_at": "2026-12-31T23:21:37Z"
+        },
+        {
+          "url": "https://x.com/i/web/status/2138741044728733747",
+          "name": "x.com",
+          "published_at": null
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138784756095648255",
+          "name": "@zephyr_z9",
+          "published_at": "2026-12-31T23:49:57Z"
+        },
+        {
+          "url": "https://twitter.com/elonmusk/status/2138751939575746665",
+          "name": "twitter.com",
+          "published_at": null
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138768201634963659",
+          "name": "@zephyr_z9",
+          "published_at": "2026-12-31T22:44:10Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/jukan05/status/2138777624914940352",
+          "handle": "jukan05",
+          "published_at": "2026-12-31T23:21:37Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138784756095648255",
+          "handle": "zephyr_z9",
+          "published_at": "2026-12-31T23:49:57Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138768201634963659",
+          "handle": "zephyr_z9",
+          "published_at": "2026-12-31T22:44:10Z"
+        }
+      ],
+      "published_at": "2026-12-31T23:49:57Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "213925810d1909dcfb05",
+      "headline": "Shinhan Securities maintains forecasts for DRAM and NAND price growth",
+      "bullets": [
+        "Shinhan Securities lowered shipment-growth expectations amid softer consumer demand and disruptions to Chinese cloud-provider data-center expansion, but expects North American inventory building to absorb deferred shipments from 4Q26.",
+        "The research maintains forecasts for 9% DRAM and 11% NAND average selling-price growth. It expects HBM4 shipments to ramp meaningfully from 1Q27, supporting continued double-digit ASP growth alongside a larger enterprise-SSD mix.",
+        "Shinhan expects memory operating margins of 78% in 2026 and more than 80% in 2027. It says a NAND price decline of 20% or more per quarter is unlikely given tight supply and technology-migration constraints."
+      ],
+      "companies": [],
+      "topic_tier": 1,
+      "topic": "Compute · DRAM · NAND · Supply Chain",
+      "categories": [
+        "Compute",
+        "DRAM",
+        "NAND",
+        "Supply Chain"
+      ],
+      "importance": 86,
+      "priority": "Critical",
+      "score_reason": "Material memory pricing, HBM4 ramp, shipment, and margin forecasts.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/pequityresearch/status/2138772221233688943",
+          "name": "@pequityresearch",
+          "published_at": "2026-12-31T23:00:08Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/pequityresearch/status/2138772221233688943",
+          "handle": "pequityresearch",
+          "published_at": "2026-12-31T23:00:08Z"
+        }
+      ],
+      "published_at": "2026-12-31T23:00:08Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "04704be8b1320187e4ec",
+      "headline": "Meta’s Muse faces high inference costs and low purchase conversion, according to an expert recap",
+      "bullets": [
+        "A recap attributed to a former Meta employee puts Muse’s internal cross-app reach at more than 30 million daily and 100 million monthly users, compared with about 13 million standalone daily users cited from Sensor Tower. The 30 million figure is explicitly described as unverified; the recap also gives retention estimates of about 55% on day one and 35% by day 21.",
+        "The cited expert estimates a cost near $0.50 per daily active user per day, about 90% of it GPU inference, and expects 2–3× real-world efficiency gains rather than Meta’s stated 10× target. Paid penetration is estimated at about 2% of users two to three months after launch.",
+        "The recap estimates that 2% of daily users start checkout and 1.2% complete a purchase, with 80–90% of onboarded merchants using Meta’s direct Connector framework. The expert identifies continuously updated behavioral context as Muse’s advantage and data scarcity as a current bottleneck. The post says its takeaways were AI-summarized and cautions that not all supplied information may be accurate."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Meta"
+        }
+      ],
+      "topic_tier": 3,
+      "topic": "Compute",
+      "categories": [
+        "Compute"
+      ],
+      "importance": 75,
+      "priority": "High",
+      "score_reason": "Detailed, caveated estimates of AI-agent usage, inference costs, and monetization.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/pequityresearch/status/2138726898809106859",
+          "name": "@pequityresearch",
+          "published_at": "2026-12-31T20:00:02Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/pequityresearch/status/2138726898809106859",
+          "handle": "pequityresearch",
+          "published_at": "2026-12-31T20:00:02Z"
+        }
+      ],
+      "published_at": "2026-12-31T20:00:02Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "5d58f6cb6e29a9ab1eee",
+      "headline": "River AI says a four-person team built an open model in about 60 days",
+      "bullets": [
+        "River AI says a four-person team trained an open-weight language model from scratch in about 60 days and that it outperformed the other models the team tested.",
+        "The company says training took a few weeks on hardware costing less than $8 million. Post-training and reinforcement learning are underway, with a larger-compute training run planned."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "River AI"
+        }
+      ],
+      "topic_tier": 3,
+      "topic": "Models",
+      "categories": [
+        "Models"
+      ],
+      "importance": 72,
+      "priority": "High",
+      "score_reason": "A claimed open-model training result with unusually low stated team size, time, and hardware cost.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/zephyr_z9/status/2138715139247632457",
+          "name": "@zephyr_z9",
+          "published_at": "2026-12-31T19:13:19Z"
+        },
+        {
+          "url": "https://twitter.com/ibab/status/2138700042487873969",
+          "name": "twitter.com",
+          "published_at": null
+        },
+        {
+          "url": "https://twitter.com/i/status/2138699333369495631",
+          "name": "twitter.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/zephyr_z9/status/2138715139247632457",
+          "handle": "zephyr_z9",
+          "published_at": "2026-12-31T19:13:19Z"
+        }
+      ],
+      "published_at": "2026-12-31T19:13:19Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "0c905afe868093d8b565",
+      "headline": "Kyber Galaxy component and material stocking demand pegged at about 1,000 racks",
+      "bullets": [
+        "Grand Fortune Securities supply-chain checks put 2027 component and material stocking demand for Nvidia’s Kyber Galaxy at about 1,000 rack-equivalents, versus roughly 6,000–7,000 racks at the assembly stage.",
+        "The research says system testing may begin in 1Q27."
+      ],
+      "companies": [
+        {
+          "ticker": "NVDA",
+          "aliases": [],
+          "name": "NVIDIA"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 77,
+      "priority": "High",
+      "score_reason": "Near-term supply-chain estimate for a major computing system.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/pequityresearch/status/2138711788841553977",
+          "name": "@pequityresearch",
+          "published_at": "2026-12-31T19:00:00Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/pequityresearch/status/2138711788841553977",
+          "handle": "pequityresearch",
+          "published_at": "2026-12-31T19:00:00Z"
+        }
+      ],
+      "published_at": "2026-12-31T19:00:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "05b15504b66d28b5f739",
+      "headline": "Changcun Holdings' IPO process is suspended",
+      "bullets": [
+        "A report titled “Changcun Holdings' IPO suspended” says the company's listing process has been put on hold.",
+        "The supplied post does not specify the reason or provide further details."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Changcun Holdings"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 68,
+      "priority": "High",
+      "score_reason": "A reported IPO halt involving a semiconductor company, though the available summary does not explain the cause or consequences.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.weibo.cn/status/5382266408933414",
+          "name": "芯智讯官微",
+          "published_at": "2026-12-31T11:16:12Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-31T11:16:12Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Weibo",
+      "weibo_posts": [
+        {
+          "source_category": "Weibo",
+          "source_name": "芯智讯官微",
+          "source_uid": "5772303575",
+          "source_quality": "INDUSTRY",
+          "external_post_id": "5382266408933414",
+          "published_at": "2026-12-31T11:16:12Z",
+          "original_text": "发布了文章 《长存控股IPO“中止”！》 长存控股IPO“中止”！",
+          "original_language": "zh",
+          "url": "https://m.weibo.cn/status/5382266408933414",
+          "images": [],
+          "retrieved_at": "2027-01-01T06:10:00Z",
+          "own_text_truncated": false,
+          "repost_truncated": false,
+          "reposted_text": "",
+          "text_truncated": false
+        }
+      ]
+    },
+    {
+      "id": "b78eea2098d22083a732",
+      "headline": "Li Auto's chip subsidiary is valued at RMB 16.8 billion after new investment",
+      "bullets": [
+        "Li Auto's chip subsidiary reportedly received another RMB 200 million investment and reached a stated valuation of RMB 16.8 billion.",
+        "The supplied summary does not identify the subsidiary or give further terms."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Li Auto"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 62,
+      "priority": "High",
+      "score_reason": "A sizable reported valuation for an automotive-chip business, with limited details on the investment and subsidiary.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.weibo.cn/status/5382266159373487",
+          "name": "芯智讯官微",
+          "published_at": "2026-12-31T11:15:13Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-31T11:15:13Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Weibo",
+      "weibo_posts": [
+        {
+          "source_category": "Weibo",
+          "source_name": "芯智讯官微",
+          "source_uid": "5772303575",
+          "source_quality": "INDUSTRY",
+          "external_post_id": "5382266159373487",
+          "published_at": "2026-12-31T11:15:13Z",
+          "original_text": "发布了文章 《再获2亿元投资，理想汽车芯片子公司估值达168亿元》 再获2亿元投资，理想汽车芯片子公司估值达168亿元",
+          "original_language": "zh",
+          "url": "https://m.weibo.cn/status/5382266159373487",
+          "images": [],
+          "retrieved_at": "2027-01-01T06:10:00Z",
+          "own_text_truncated": false,
+          "repost_truncated": false,
+          "reposted_text": "",
+          "text_truncated": false
+        }
+      ]
+    },
+    {
+      "id": "e9c65253c8b9ee2a1fb8",
+      "headline": "Chinese suppliers reach 21% of the 2025 image-sensor market",
+      "bullets": [
+        "Jiwei Consulting's 2026 report, posted December 31, covers the 2025 global CMOS image sensor market.",
+        "It puts the market at a record $25.3 billion and says Chinese suppliers reached 21% share, overtaking South Korea to rank second globally."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Jiwei Consulting"
+        }
+      ],
+      "topic_tier": 2,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 68,
+      "priority": "High",
+      "score_reason": "A substantial market-share shift in a major semiconductor component, supported by a reported industry research release.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.weibo.cn/status/5382228003524926",
+          "name": "集微网官方微博",
+          "published_at": "2026-12-31T08:43:36Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-31T08:43:36Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Weibo",
+      "weibo_posts": [
+        {
+          "source_category": "Weibo",
+          "source_name": "集微网官方微博",
+          "source_uid": "1862172703",
+          "source_quality": "INDUSTRY",
+          "external_post_id": "5382228003524926",
+          "published_at": "2026-12-31T08:43:36Z",
+          "original_text": "【 #集微咨询发布《2026年图像传感器CIS行业研究报告》# 中国厂商份额升至21%超韩国】 #集微咨询# 2025年全球CMOS图像传感器（CIS）市场规模达253亿美元创历史新高，中国厂商全球份额升至21%，首次超越韩国位列全球第二。 CIS是摄像头模组中将光信号转换为电信号的核心半导体器件，当前智能手机贡献行 ... 全文",
+          "original_language": "zh",
+          "url": "https://m.weibo.cn/status/5382228003524926",
+          "images": [
+            "https://wx4.sinaimg.cn/mw2000/00221ubBgy1ikk5ghkmo3j60p00go45g02.jpg"
+          ],
+          "retrieved_at": "2027-01-01T06:10:00Z",
+          "own_text_truncated": true,
+          "repost_truncated": false,
+          "reposted_text": "",
+          "text_truncated": true
+        }
+      ]
+    },
+    {
+      "id": "bb812380c157139cf2ce",
+      "headline": "TrendForce flags optical-component shortages and rising 1.6T module costs",
+      "bullets": [
+        "TrendForce's report highlights broad shortages of optical-communications components.",
+        "It says costs for 1.6T optical modules are surging and new specifications are being considered for price adjustments."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "TrendForce"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 75,
+      "priority": "High",
+      "score_reason": "A reported component shortage and potential pricing changes affecting high-speed datacenter connectivity.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.weibo.cn/status/5382210389020212",
+          "name": "Trendforce集邦咨询",
+          "published_at": "2026-12-31T07:33:36Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-31T07:33:36Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Weibo",
+      "weibo_posts": [
+        {
+          "source_category": "Weibo",
+          "source_name": "Trendforce集邦咨询",
+          "source_uid": "2348354687",
+          "source_quality": "INDUSTRY",
+          "external_post_id": "5382210389020212",
+          "published_at": "2026-12-31T07:33:36Z",
+          "original_text": "发布了头条文章：《研报 | 光通信零部件全面紧缺，1.6T光模块成本飙升、新规格酝酿调价》 光通信零部件全面紧缺，1.6T光模块成本飙升、新规格酝酿调价",
+          "original_language": "zh",
+          "url": "https://m.weibo.cn/status/5382210389020212",
+          "images": [],
+          "retrieved_at": "2027-01-01T06:10:00Z",
+          "own_text_truncated": false,
+          "repost_truncated": false,
+          "reposted_text": "",
+          "text_truncated": false
+        }
+      ]
+    },
+    {
+      "id": "f2fc267669d98346bea1",
+      "headline": "Chinese smartphone makers tipped to adopt QLC storage in 2027",
+      "bullets": [
+        "A high-signal Weibo tip says Chinese smartphone makers are also planning to adopt QLC storage in 2027.",
+        "The post gives no handset makers, product names or implementation details."
+      ],
+      "companies": [],
+      "topic_tier": 2,
+      "topic": "Compute · NAND · Supply Chain",
+      "categories": [
+        "Compute",
+        "NAND",
+        "Supply Chain"
+      ],
+      "importance": 61,
+      "priority": "High",
+      "score_reason": "A relevant, forward-looking NAND-storage claim for smartphones, but it is brief and lacks named companies or supporting detail.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://m.weibo.cn/status/5382190608942038",
+          "name": "数码闲聊站",
+          "published_at": "2026-12-31T06:15:00Z"
+        }
+      ],
+      "highlights": [],
+      "published_at": "2026-12-31T06:15:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Weibo",
+      "weibo_posts": [
+        {
+          "source_category": "Weibo",
+          "source_name": "数码闲聊站",
+          "source_uid": "6048569942",
+          "source_quality": "HIGH_SIGNAL",
+          "external_post_id": "5382190608942038",
+          "published_at": "2026-12-31T06:15:00Z",
+          "original_text": "对标苹果！2027年国产机也要上QLC内存了🤗",
+          "original_language": "zh",
+          "url": "https://m.weibo.cn/status/5382190608942038",
+          "images": [],
+          "retrieved_at": "2027-01-01T06:10:00Z",
+          "own_text_truncated": false,
+          "repost_truncated": false,
+          "reposted_text": "",
+          "text_truncated": false
+        }
+      ]
+    },
     {
       "id": "a2e2eaab5c8ca9b72519",
       "headline": "SmartSens launches a 68-megapixel square-format smartphone image sensor",
@@ -274780,87 +276256,214 @@
       "first_seen_at": "2026-10-07T04:30:01Z",
       "updated_at": "2026-10-07T04:30:01Z",
       "revision": 1
-    },
+    }
+  ],
+  "twitter_stories": [
     {
-      "id": "6052cff49a0ce9ebdaf8",
-      "headline": "Applied Materials and Intel partner on AI processes and 3D packaging",
+      "id": "b3c4615eb240b79ac65d",
+      "headline": "1.6T optical components face shortages as module costs and shipments rise",
       "bullets": [
-        "Applied Materials and Intel agreed to jointly develop next-generation transistor, interconnect and advanced-packaging technologies for AI chips, using Applied’s EPIC Center in Silicon Valley and Intel’s Oregon R&D campus.",
-        "The work includes materials and process research for advanced logic and Intel Foveros-based 3D stacking, targeting denser chip connections and improved power delivery and thermal performance.",
-        "The companies did not disclose investment amounts or a manufacturing schedule. Samsung Electronics and SK hynix are also reported as EPIC Center participants."
+        "TrendForce says upstream shortages are raising 1.6T transceiver costs, while large cloud providers’ long-term agreements limit contract-price increases. Chinese capacity is holding contract prices flat below 800G; smaller buyers in China’s spot market face reported increases of 10% for 800G and 25–30% for 1.6T.",
+        "TrendForce estimates export licensing and demand leave about two-thirds of indium phosphide substrate demand unmet; 3-inch wafers reached $1,600 in 4Q26, about 3.56 times year over year. After a December 2026 Furukawa Electric fire, Broadcom and Lumentum raised laser prices 8–9%; 400mW laser prices rose more than 10%.",
+        "TrendForce says Broadcom and Marvell are the only reliable 1.6T DSP suppliers, with 1–2-year lead times and prices up about 10% in 2026. MaxLinear is expected to enter in 2027. mSAP PCB supply lagged demand, lifting 2026 prices nearly 50%.",
+        "KGI Securities says recent 1.6T price increases mainly reflect rush orders and may add little to Taiwanese suppliers’ profits. IBF forecasts 1.6T shipments rising from 22 million in 2026 to 45 million in 2027, then 80 million in 2028; it estimates 800G shipments at 50 million in 2027 and 48 million in 2028."
       ],
       "companies": [
         {
           "ticker": "",
           "aliases": [],
-          "name": "Applied Materials"
+          "name": "Furukawa Electric"
         },
         {
           "ticker": "",
           "aliases": [],
-          "name": "Intel"
+          "name": "Broadcom"
         },
         {
           "ticker": "",
           "aliases": [],
-          "name": "Samsung Electronics"
+          "name": "Lumentum"
         },
         {
           "ticker": "",
           "aliases": [],
-          "name": "SK hynix"
+          "name": "Marvell"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "MaxLinear"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "TSMC"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Unimicron"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Zhen Ding Tech."
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Compeq"
         }
       ],
       "topic_tier": 1,
-      "topic": "WFE · Foundry · Analog · Compute · Advanced Packaging · Materials & Inputs",
+      "topic": "Advanced Packaging · Substrates · Materials & Inputs · China Supply Chain · Supply Chain",
       "categories": [
-        "WFE",
-        "Foundry",
-        "Analog",
-        "Compute",
         "Advanced Packaging",
-        "Materials & Inputs"
+        "Substrates",
+        "Materials & Inputs",
+        "China Supply Chain",
+        "Supply Chain"
       ],
-      "importance": 81,
+      "importance": 91,
       "priority": "Critical",
-      "score_reason": "The partnership targets advanced logic and 3D packaging bottlenecks central to future AI-compute performance.",
+      "score_reason": "Multiple reported component and substrate bottlenecks, price effects, and shipment forecasts.",
       "verification": "reported",
       "sources": [
         {
-          "url": "https://m.etnews.com/20261007000126",
-          "name": "ETNews",
-          "published_at": "2026-10-07T01:31:11Z"
+          "url": "https://x.com/pequityresearch/status/2138862804169810251",
+          "name": "@pequityresearch",
+          "published_at": "2027-01-01T05:00:05Z"
         },
         {
-          "url": "https://ijiwei.com/n/1115549",
-          "name": "Ijiwei",
-          "published_at": "2026-10-06T23:21:44Z"
-        },
-        {
-          "url": "https://ijiwei.com/n/1115531",
-          "name": "Ijiwei",
-          "published_at": "2026-10-06T23:22:32Z"
+          "url": "https://x.com/pequityresearch/status/2138741992838328789",
+          "name": "@pequityresearch",
+          "published_at": "2026-12-31T21:00:01Z"
         }
       ],
-      "highlights": [],
-      "published_at": "2026-10-07T01:31:11Z",
+      "highlights": [
+        {
+          "url": "https://x.com/pequityresearch/status/2138862804169810251",
+          "handle": "pequityresearch",
+          "published_at": "2027-01-01T05:00:05Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2138741992838328789",
+          "handle": "pequityresearch",
+          "published_at": "2026-12-31T21:00:01Z"
+        }
+      ],
+      "published_at": "2027-01-01T05:00:05Z",
       "date_precision": "time",
-      "first_seen_at": "2026-10-07T04:30:01Z",
-      "updated_at": "2026-10-07T04:30:01Z",
-      "revision": 1
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
     },
     {
-      "id": "c08aba3184bbe9cfead2",
-      "headline": "Samsung SDI expands ESS strategy as AI data-center power needs grow",
+      "id": "213925810d1909dcfb05",
+      "headline": "Shinhan Securities maintains forecasts for DRAM and NAND price growth",
       "bullets": [
-        "Samsung SDI said it plans to address growing data-center and renewable-grid demand with ESS technology; it cited 629MW of awards in South Korea’s first two central-contract-market rounds, or 55.8% of the total.",
-        "The company has converted part of its Indiana plant to ternary-chemistry ESS batteries and plans to begin LFP-based ESS production in the fourth quarter, according to a preview of an upcoming industry presentation."
+        "Shinhan Securities lowered shipment-growth expectations amid softer consumer demand and disruptions to Chinese cloud-provider data-center expansion, but expects North American inventory building to absorb deferred shipments from 4Q26.",
+        "The research maintains forecasts for 9% DRAM and 11% NAND average selling-price growth. It expects HBM4 shipments to ramp meaningfully from 1Q27, supporting continued double-digit ASP growth alongside a larger enterprise-SSD mix.",
+        "Shinhan expects memory operating margins of 78% in 2026 and more than 80% in 2027. It says a NAND price decline of 20% or more per quarter is unlikely given tight supply and technology-migration constraints."
+      ],
+      "companies": [],
+      "topic_tier": 1,
+      "topic": "Compute · DRAM · NAND · Supply Chain",
+      "categories": [
+        "Compute",
+        "DRAM",
+        "NAND",
+        "Supply Chain"
+      ],
+      "importance": 86,
+      "priority": "Critical",
+      "score_reason": "Material memory pricing, HBM4 ramp, shipment, and margin forecasts.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/pequityresearch/status/2138772221233688943",
+          "name": "@pequityresearch",
+          "published_at": "2026-12-31T23:00:08Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/pequityresearch/status/2138772221233688943",
+          "handle": "pequityresearch",
+          "published_at": "2026-12-31T23:00:08Z"
+        }
+      ],
+      "published_at": "2026-12-31T23:00:08Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "0c905afe868093d8b565",
+      "headline": "Kyber Galaxy component and material stocking demand pegged at about 1,000 racks",
+      "bullets": [
+        "Grand Fortune Securities supply-chain checks put 2027 component and material stocking demand for Nvidia’s Kyber Galaxy at about 1,000 rack-equivalents, versus roughly 6,000–7,000 racks at the assembly stage.",
+        "The research says system testing may begin in 1Q27."
+      ],
+      "companies": [
+        {
+          "ticker": "NVDA",
+          "aliases": [],
+          "name": "NVIDIA"
+        }
+      ],
+      "topic_tier": 1,
+      "topic": "Compute · Supply Chain",
+      "categories": [
+        "Compute",
+        "Supply Chain"
+      ],
+      "importance": 77,
+      "priority": "High",
+      "score_reason": "Near-term supply-chain estimate for a major computing system.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/pequityresearch/status/2138711788841553977",
+          "name": "@pequityresearch",
+          "published_at": "2026-12-31T19:00:00Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/pequityresearch/status/2138711788841553977",
+          "handle": "pequityresearch",
+          "published_at": "2026-12-31T19:00:00Z"
+        }
+      ],
+      "published_at": "2026-12-31T19:00:00Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "ce20c1704aa0fc087d8d",
+      "headline": "Starcloud outlines an 88,000-satellite orbital data-center plan",
+      "bullets": [
+        "A supplied roundup says Starcloud-3 is in development, with a first launch planned for 2028 and at least one NVL72-class rack containing 72 NVIDIA GPUs per satellite. It gives the satellite mass as both more than 2,000 kg and about 2,500 kg.",
+        "The roundup says Starcloud-2 is planned for 2027 with eight NVIDIA H100 GPUs, while Starcloud-1 has been in orbit since 2025 with an H100.",
+        "Starcloud’s stated plan is for a constellation of up to 88,000 satellites and more than 20 GW of orbital computing capacity; the post also estimates about 10 MW of computing capacity per Starship-class launch."
       ],
       "companies": [
         {
           "ticker": "",
           "aliases": [],
-          "name": "Samsung SDI"
+          "name": "Starcloud"
+        },
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "NVIDIA"
         }
       ],
       "topic_tier": 2,
@@ -274869,41 +276472,42 @@
         "Compute",
         "Supply Chain"
       ],
-      "importance": 53,
-      "priority": "Medium",
-      "score_reason": "The capacity and production plans address grid flexibility and energy storage relevant to data-center power demand.",
+      "importance": 70,
+      "priority": "High",
+      "score_reason": "Large proposed orbital compute capacity and stated deployment schedule.",
       "verification": "reported",
       "sources": [
         {
-          "url": "https://www.mt.co.kr/industry/2026/10/07/2026100610350749301",
-          "name": "MoneyToday",
-          "published_at": "2026-10-07T01:30:00Z"
+          "url": "https://x.com/qq_timmy/status/2138825676296003979",
+          "name": "@qq_timmy",
+          "published_at": "2027-01-01T02:32:33Z"
         }
       ],
-      "highlights": [],
-      "published_at": "2026-10-07T01:30:00Z",
+      "highlights": [
+        {
+          "url": "https://x.com/qq_timmy/status/2138825676296003979",
+          "handle": "qq_timmy",
+          "published_at": "2027-01-01T02:32:33Z"
+        }
+      ],
+      "published_at": "2027-01-01T02:32:33Z",
       "date_precision": "time",
-      "first_seen_at": "2026-10-07T04:30:01Z",
-      "updated_at": "2026-10-07T04:30:01Z",
-      "revision": 1
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
     },
     {
-      "id": "e8d13be39407223d5d10",
-      "headline": "Qualcomm seeks a five-year royalty-free period and V10 licensing in suit against Arm",
+      "id": "9001a46b11dc7c384bda",
+      "headline": "Tesla says Optimus Gen 3 operates autonomously using onboard AI compute",
       "bullets": [
-        "A published article title says Qualcomm is suing Arm and seeks to avoid royalty payments for five years.",
-        "The suit reportedly also seeks to compel Arm to license its V10 instruction set; the supplied text provides no further legal details."
+        "Tesla said the Optimus Gen 3 demonstration was autonomous, without teleoperation, and ran using the robot’s cameras and onboard AI compute."
       ],
       "companies": [
         {
-          "ticker": "QCOM",
-          "aliases": [],
-          "name": "Qualcomm"
-        },
-        {
           "ticker": "",
           "aliases": [],
-          "name": "Arm"
+          "name": "Tesla"
         }
       ],
       "topic_tier": 2,
@@ -274911,2683 +276515,273 @@
       "categories": [
         "Compute"
       ],
-      "importance": 69,
+      "importance": 68,
       "priority": "High",
-      "score_reason": "A major licensing dispute between semiconductor companies over royalties and instruction-set access.",
+      "score_reason": "A major technology company described an on-device AI robotics capability.",
       "verification": "reported",
       "sources": [
         {
-          "url": "https://m.weibo.cn/status/5351315192152214",
-          "name": "芯智讯官微",
-          "published_at": "2026-10-07T01:27:06Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-10-07T01:27:06Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Weibo",
-      "weibo_posts": [
-        {
-          "source_category": "Weibo",
-          "source_name": "芯智讯官微",
-          "source_uid": "5772303575",
-          "source_quality": "INDUSTRY",
-          "external_post_id": "5351315192152214",
-          "published_at": "2026-10-07T01:27:06Z",
-          "original_text": "发布了文章 《高通起诉Arm：要求5年不交授权费、强制授权V10指令集！》 高通起诉Arm：要求5年不交授权费、强制授权V10指令集！",
-          "original_language": "zh",
-          "url": "https://m.weibo.cn/status/5351315192152214",
-          "images": [],
-          "retrieved_at": "2026-10-07T05:10:00Z",
-          "own_text_truncated": false,
-          "repost_truncated": false,
-          "reposted_text": "",
-          "text_truncated": false
-        }
-      ]
-    },
-    {
-      "id": "a09214908e6c66456085",
-      "headline": "DeepSeek reportedly secures at least RMB 80 billion in financing",
-      "bullets": [
-        "The article headline says DeepSeek has secured at least RMB 80 billion in financing, with Tencent and CATL participating.",
-        "The supplied summary does not provide further terms or details about the financing."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "DeepSeek"
+          "url": "https://x.com/jukan05/status/2138810479191757097",
+          "name": "@jukan05",
+          "published_at": "2027-01-01T01:32:10Z"
         },
         {
-          "ticker": "",
-          "aliases": [],
-          "name": "Tencent"
+          "url": "https://x.com/i/web/status/2138675713834365309",
+          "name": "x.com",
+          "published_at": null
         },
         {
-          "ticker": "",
-          "aliases": [],
-          "name": "CATL"
-        }
-      ],
-      "topic_tier": 4,
-      "topic": "Models · China Models",
-      "categories": [
-        "Models",
-        "China Models"
-      ],
-      "importance": 70,
-      "priority": "High",
-      "score_reason": "The reported financing would be a major funding event for a leading Chinese AI lab.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://m.weibo.cn/status/5351311350171391",
-          "name": "芯智讯官微",
-          "published_at": "2026-10-07T01:11:51Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-10-07T01:11:51Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Weibo",
-      "weibo_posts": [
-        {
-          "source_category": "Weibo",
-          "source_name": "芯智讯官微",
-          "source_uid": "5772303575",
-          "source_quality": "INDUSTRY",
-          "external_post_id": "5351311350171391",
-          "published_at": "2026-10-07T01:11:51Z",
-          "original_text": "发布了文章 《DeepSeek锁定至少800亿元融资，腾讯、宁德时代参与》 DeepSeek锁定至少800亿元融资，腾讯、宁德时代参与",
-          "original_language": "zh",
-          "url": "https://m.weibo.cn/status/5351311350171391",
-          "images": [],
-          "retrieved_at": "2026-10-07T05:10:00Z",
-          "own_text_truncated": false,
-          "repost_truncated": false,
-          "reposted_text": "",
-          "text_truncated": false
-        }
-      ]
-    },
-    {
-      "id": "ad63c8c4c43916dc273f",
-      "headline": "LS Eco Energy to double busduct capacity for AI data centers",
-      "bullets": [
-        "LS Eco Energy is investing KRW 8 billion at its Ho Chi Minh City subsidiary to add epoxy-insulated busduct production for AI data centers, with production targeted to start in the second half of 2027.",
-        "The company says the addition will double total busduct capacity. Its existing film-type busduct sales rose more than threefold year over year in the first half, with supply to hyperscale data centers in Indonesia and Malaysia."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "LS Eco Energy"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Analog · Compute · Supply Chain",
-      "categories": [
-        "Analog",
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 62,
-      "priority": "High",
-      "score_reason": "The investment adds power-distribution capacity for high-load data centers, a growing infrastructure bottleneck.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://m.etnews.com/20261007000093",
-          "name": "ETNews",
-          "published_at": "2026-10-07T01:07:07Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-10-07T01:07:07Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T04:30:01Z",
-      "updated_at": "2026-10-07T04:30:01Z",
-      "revision": 1
-    },
-    {
-      "id": "3a7a607f9e67d7e38322",
-      "headline": "Taiwan packaging firms cite AI demand as Winstek more than doubles 2026 capex",
-      "bullets": [
-        "Taiwanese media report that packaging firms Winstek Semi and Sigurd Micro forecast strong sales in 2027 on AI-related demand.",
-        "Winstek's stated 2026 capital spending rose to NT$13.427 billion from NT$5.648 billion. Sigurd listed NT$8.8 billion in 2026 capex and said it could raise the figure."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Winstek Semi"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Sigurd Micro"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Advanced Packaging · Supply Chain",
-      "categories": [
-        "Advanced Packaging",
-        "Supply Chain"
-      ],
-      "importance": 66,
-      "priority": "High",
-      "score_reason": "Significant investment and forward sales expectations from two packaging suppliers, with explicit capex figures.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2107632474259931583",
-          "name": "@dnystedt",
-          "published_at": "2026-10-07T00:41:54Z"
-        },
-        {
-          "url": "https://money.udn.com/money/story/5612/9798306",
-          "name": "money.udn.com",
+          "url": "https://x.com/Tesla/status/2138675713834365309/video/1",
+          "name": "x.com",
           "published_at": null
         }
       ],
       "highlights": [
         {
-          "url": "https://x.com/dnystedt/status/2107632474259931583",
-          "handle": "dnystedt",
-          "published_at": "2026-10-07T00:41:54Z"
+          "url": "https://x.com/jukan05/status/2138810479191757097",
+          "handle": "jukan05",
+          "published_at": "2027-01-01T01:32:10Z"
         }
       ],
-      "published_at": "2026-10-07T00:41:54Z",
+      "published_at": "2027-01-01T01:32:10Z",
       "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
       "revision": 1,
       "source_category": "Twitter"
     },
     {
-      "id": "0976026ab66d254b60c9",
-      "headline": "Memory expert-call recap points to longer contracts, HBM price increases and wafer-allocation competition",
+      "id": "76d3a1243a456b4a180d",
+      "headline": "Anthropic apologizes for two privacy incidents and pledges audits",
       "bullets": [
-        "A memory-supply expert call held a few weeks earlier, according to the post, described contracts shifting from flexible two-to-three-year terms toward five-year-plus take-or-pay agreements, deposits and price floors or ceilings.",
-        "The cited call estimates HBM long-term-agreement gross margins near 58% and says tight conventional DRAM supply can compete with HBM for wafer allocation.",
-        "It cites HBM4/HBM4E prices of about $800–$1,400 per device versus roughly $530–$550 for HBM3/3E, while warning that tight supply may not equal current AI consumption because data centers can be built ahead of power and utilization."
+        "Anthropic engineering head Rahul Patil apologized for two privacy incidents, saying the company was too slow to inform users. A FundaAI recap describes one incident as a fraud-prevention telemetry test affecting under 10% of consumer accounts, without collecting chat content, and another as unintentional sharing of chat titles and limited location data with vendor Sift.",
+        "Anthropic said it plans to publish privacy principles, audit vendors and its data collection, remove unnecessary collection, and increase privacy staffing and infrastructure investment.",
+        "A user post from December 31, recirculated in-window, alleged Sift received account IDs, device fingerprints, chat URLs, and plaintext chat titles. That specific account remains an unverified claim in the supplied material."
       ],
       "companies": [
         {
           "ticker": "",
           "aliases": [],
-          "name": "Micron"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "SanDisk"
+          "name": "Anthropic"
         }
       ],
-      "topic_tier": 1,
-      "topic": "DRAM · Advanced Packaging · Supply Chain",
+      "topic_tier": 3,
+      "topic": "Models",
       "categories": [
-        "DRAM",
-        "Advanced Packaging",
-        "Supply Chain"
+        "Models"
       ],
       "importance": 82,
       "priority": "Critical",
-      "score_reason": "The recap covers material changes to memory contracting, pricing and allocation; it also explicitly qualifies the demand interpretation.",
+      "score_reason": "Frontier-AI company disclosed privacy failures and a response plan.",
       "verification": "reported",
       "sources": [
         {
-          "url": "https://x.com/pequityresearch/status/2107630777563525248",
-          "name": "@pequityresearch",
-          "published_at": "2026-10-07T00:35:09Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2107473451657130180",
-          "name": "x.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2107630777563525248",
-          "handle": "pequityresearch",
-          "published_at": "2026-10-07T00:35:09Z"
-        }
-      ],
-      "published_at": "2026-10-07T00:35:09Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "38be3df032aa94f26ce3",
-      "headline": "J.P. Morgan assesses possible TSMC U.S. capacity talks with Tesla and SpaceX",
-      "bullets": [
-        "J.P. Morgan's excerpt describes possible U.S. semiconductor-capacity talks involving TSMC and Tesla/SpaceX; it says the collaboration is not finalized.",
-        "The possible structure could be pure foundry capacity or a joint venture for dedicated capacity, with production expected after 2030. The excerpt says TSMC would likely retain process, technology and operating control.",
-        "J.P. Morgan argues a deal could weaken the narrative that customers will build competing fabs, but presents this as a potential valuation benefit rather than a confirmed outcome."
-      ],
-      "companies": [
-        {
-          "ticker": "TSM",
-          "aliases": [],
-          "name": "TSMC"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Tesla"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "SpaceX"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "J.P. Morgan"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Compute · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 83,
-      "priority": "Critical",
-      "score_reason": "Potential foundry capacity investment with major customers, explicitly described as preliminary and not finalized.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107629774973911504",
-          "name": "@qq_timmy",
-          "published_at": "2026-10-07T00:31:10Z"
-        },
-        {
-          "url": "https://twitter.com/ParadisLabs/status/2107505201225593334",
-          "name": "twitter.com",
-          "published_at": null
-        },
-        {
-          "url": "https://x.com/i/web/status/2107505201225593334",
-          "name": "x.com",
-          "published_at": null
-        },
-        {
-          "url": "https://x.com/ParadisLabs/status/2107505201225593334/photo/1",
-          "name": "x.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107629774973911504",
-          "handle": "qq_timmy",
-          "published_at": "2026-10-07T00:31:10Z"
-        }
-      ],
-      "published_at": "2026-10-07T00:31:10Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "ed042f45a6c800a8459b",
-      "headline": "Asian brokerage raises 3189 substrate-maker margin forecasts on mix and pricing",
-      "bullets": [
-        "An unnamed Asian brokerage raised its third- and fourth-quarter 2026 gross-margin forecasts for Taiwan substrate maker 3189 to 33.2–35.1%, from 28.9–30.3%, citing improved product mix and higher CPU-substrate contribution.",
-        "The research says high-end chipset substrates may have gross margins near 50% and forecasts 10% price increases for both ABF and BT substrates in the third quarter."
-      ],
-      "companies": [
-        {
-          "ticker": "3189",
-          "aliases": [],
-          "name": "Taiwan substrate maker 3189"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Advanced Packaging · Substrates · Supply Chain",
-      "categories": [
-        "Advanced Packaging",
-        "Substrates",
-        "Supply Chain"
-      ],
-      "importance": 70,
-      "priority": "High",
-      "score_reason": "Quantified margin and substrate-pricing forecasts from sell-side research, with direct relevance to advanced packaging supply.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107627203584536987",
-          "name": "@qq_timmy",
-          "published_at": "2026-10-07T00:20:57Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107627203584536987",
-          "handle": "qq_timmy",
-          "published_at": "2026-10-07T00:20:57Z"
-        }
-      ],
-      "published_at": "2026-10-07T00:20:57Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "fd583eec14cd71877914",
-      "headline": "U.S. brokerage cuts 2308 target despite expected fourth-quarter revenue growth",
-      "bullets": [
-        "An unnamed U.S. brokerage cut its target for Taiwan AI-power supplier 2308, while forecasting double-digit sequential revenue growth in 4Q26.",
-        "The brokerage estimates 2026–28 EPS at 39.8, 64.8 and 100.8, and expects some gross-margin pressure from expansion spending and foreign exchange."
-      ],
-      "companies": [
-        {
-          "ticker": "2308",
-          "aliases": [],
-          "name": "Delta Electronics"
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Analog · Compute · Supply Chain",
-      "categories": [
-        "Analog",
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 66,
-      "priority": "High",
-      "score_reason": "Relevant sell-side estimates for a major AI power supplier, including revenue growth and margin risks.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107627203584536987",
-          "name": "@qq_timmy",
-          "published_at": "2026-10-07T00:20:57Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107627203584536987",
-          "handle": "qq_timmy",
-          "published_at": "2026-10-07T00:20:57Z"
-        }
-      ],
-      "published_at": "2026-10-07T00:20:57Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "03b67acee76cce6fc64d",
-      "headline": "U.S. brokerage raises 2301 target on expected ASIC, GPU-server and optical growth",
-      "bullets": [
-        "An unnamed U.S. brokerage raised its target for Taiwan electronics supplier 2301 and expects it to work with hyperscalers on ASIC and Nvidia GPU servers.",
-        "The post says optical products account for an estimated 10–20% of 2026 revenue and gives brokerage EPS estimates of 11.1, 15.9 and 21 for 2026–28."
-      ],
-      "companies": [
-        {
-          "ticker": "2301",
-          "aliases": [],
-          "name": "Lite-On Technology"
-        },
-        {
-          "ticker": "NVDA",
-          "aliases": [],
-          "name": "Nvidia"
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Compute · Supply Chain",
-      "categories": [
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 64,
-      "priority": "High",
-      "score_reason": "The research links a supplier's growth outlook to hyperscaler compute systems and optical products.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107627203584536987",
-          "name": "@qq_timmy",
-          "published_at": "2026-10-07T00:20:57Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107627203584536987",
-          "handle": "qq_timmy",
-          "published_at": "2026-10-07T00:20:57Z"
-        }
-      ],
-      "published_at": "2026-10-07T00:20:57Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "726a8f6eda5e39d34678",
-      "headline": "U.S. brokerage cites semiconductor and photonics demand in 2360 revenue beat",
-      "bullets": [
-        "An unnamed U.S. brokerage said third-quarter revenue at Taiwan test-equipment company 2360 significantly exceeded its estimate, led by semiconductor and photonics businesses including SLT, metrology and optical-transceiver/CPO testing.",
-        "The brokerage expects small-volume shipments of new final-test handlers and ovens to begin around late 2026 or early 2027 and reaffirmed a positive view."
-      ],
-      "companies": [
-        {
-          "ticker": "2360",
-          "aliases": [],
-          "name": "Chroma ATE"
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "WFE · Compute · Advanced Packaging · Supply Chain",
-      "categories": [
-        "WFE",
-        "Compute",
-        "Advanced Packaging",
-        "Supply Chain"
-      ],
-      "importance": 67,
-      "priority": "High",
-      "score_reason": "A reported revenue beat and prospective shipment start for semiconductor and photonics test equipment.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107627203584536987",
-          "name": "@qq_timmy",
-          "published_at": "2026-10-07T00:20:57Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107627203584536987",
-          "handle": "qq_timmy",
-          "published_at": "2026-10-07T00:20:57Z"
-        }
-      ],
-      "published_at": "2026-10-07T00:20:57Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "e8d0ca92973022356f69",
-      "headline": "U.S. brokerage sees margin support and further growth for Taiwan supplier 2345",
-      "bullets": [
-        "An unnamed U.S. brokerage said Taiwan networking supplier 2345's third-quarter revenue was in line with its estimate and that DRAM and PCB consignment arrangements introduced from August could support margins.",
-        "The brokerage expected sequential revenue growth in 4Q26 and cited potential new customers and products next year."
-      ],
-      "companies": [
-        {
-          "ticker": "2345",
-          "aliases": [],
-          "name": "Accton Technology"
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Compute · DRAM · Supply Chain",
-      "categories": [
-        "Compute",
-        "DRAM",
-        "Supply Chain"
-      ],
-      "importance": 61,
-      "priority": "High",
-      "score_reason": "The research links customer arrangements and prospective product wins to a major networking supplier's outlook.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107627203584536987",
-          "name": "@qq_timmy",
-          "published_at": "2026-10-07T00:20:57Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107627203584536987",
-          "handle": "qq_timmy",
-          "published_at": "2026-10-07T00:20:57Z"
-        }
-      ],
-      "published_at": "2026-10-07T00:20:57Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "f683a6c049184c225733",
-      "headline": "U.S. brokerage sees HPC, power and optical interconnect driving 3665",
-      "bullets": [
-        "An unnamed U.S. brokerage expects high-performance computing to remain the main growth driver for Taiwan interconnect supplier 3665 in the second half of 2026.",
-        "The recap cites progress in power and data interconnect and investment in optical interconnect, and says the brokerage reaffirmed a positive view."
-      ],
-      "companies": [
-        {
-          "ticker": "3665",
-          "aliases": [],
-          "name": "BizLink"
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Analog · Compute · Supply Chain",
-      "categories": [
-        "Analog",
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 56,
-      "priority": "Medium",
-      "score_reason": "Relevant research on interconnect demand for computing systems, though the supplied forecast has few quantified details.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107627203584536987",
-          "name": "@qq_timmy",
-          "published_at": "2026-10-07T00:20:57Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107627203584536987",
-          "handle": "qq_timmy",
-          "published_at": "2026-10-07T00:20:57Z"
-        }
-      ],
-      "published_at": "2026-10-07T00:20:57Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "6020ba3e92ac3e158e92",
-      "headline": "U.S. brokerage sees AI GPU and ASIC sockets supporting 6515 margin recovery",
-      "bullets": [
-        "An unnamed U.S. brokerage said third-quarter revenue at Taiwan test-socket and probe-card supplier 6515 exceeded its estimate, while September revenue fell as shipments on a major probe-card project paused.",
-        "It expects probe-card contribution to remain low in 4Q26 but says AI GPU and ASIC sockets continue to ramp, supporting a gradual gross-margin recovery."
-      ],
-      "companies": [
-        {
-          "ticker": "6515",
-          "aliases": [],
-          "name": "Taiwan test-socket supplier 6515"
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Compute · Supply Chain",
-      "categories": [
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 59,
-      "priority": "Medium",
-      "score_reason": "The research connects a supplier's product mix and margin outlook to AI accelerator and ASIC demand.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107627203584536987",
-          "name": "@qq_timmy",
-          "published_at": "2026-10-07T00:20:57Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2107627203584536987",
-          "handle": "qq_timmy",
-          "published_at": "2026-10-07T00:20:57Z"
-        }
-      ],
-      "published_at": "2026-10-07T00:20:57Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "9826d7035dd0c7df6fa8",
-      "headline": "SpaceX seeks $40 billion in financing to buy Nvidia chips",
-      "bullets": [
-        "The Financial Times report linked in the post says SpaceX is seeking to raise $40 billion to buy Nvidia chips, with financing led by Apollo.",
-        "The captured text provides no further terms or status for the proposed financing."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "SpaceX"
-        },
-        {
-          "ticker": "NVDA",
-          "aliases": [],
-          "name": "Nvidia"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Apollo"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · Supply Chain",
-      "categories": [
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 82,
-      "priority": "Critical",
-      "score_reason": "A very large proposed financing tied to AI compute procurement, though the supplied excerpt does not detail its terms.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2107625472020418611",
-          "name": "@pequityresearch",
-          "published_at": "2026-10-07T00:14:04Z"
-        },
-        {
-          "url": "https://twitter.com/FT/status/2107604925937037530",
-          "name": "twitter.com",
-          "published_at": null
-        },
-        {
-          "url": "https://x.com/i/web/status/2107604925937037530",
-          "name": "x.com",
-          "published_at": null
-        },
-        {
-          "url": "https://www.ft.com/content/d3f5928d-f38c-4666-8f7a-8737f9c45f51?syn-25a6b1a6=1",
-          "name": "www.ft.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2107625472020418611",
-          "handle": "pequityresearch",
-          "published_at": "2026-10-07T00:14:04Z"
-        }
-      ],
-      "published_at": "2026-10-07T00:14:04Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "1bbc98ae0a890baaa4f6",
-      "headline": "Most surveyed Korean memory veterans have left CXMT after short tenures",
-      "bullets": [
-        "A review of public career profiles found 27 former Samsung Electronics and SK hynix employees had joined Chinese memory maker CXMT; 26 had since left, with an average reported tenure of 2.9 years.",
-        "The surveyed employees included senior manufacturing, design, process and packaging specialists. A Korean lawmaker’s office raised the possibility that CXMT used their experience, but the article says public profiles cannot establish individual reasons for departure or actual technology transfer."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "CXMT"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Samsung Electronics"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "SK hynix"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "DRAM · Advanced Packaging · China Supply Chain · Supply Chain",
-      "categories": [
-        "DRAM",
-        "Advanced Packaging",
-        "China Supply Chain",
-        "Supply Chain"
-      ],
-      "importance": 76,
-      "priority": "High",
-      "score_reason": "Reported movement of experienced memory engineers is relevant to China’s manufacturing capabilities, while alleged knowledge transfer remains unverified.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://sedaily.com/article/20098832",
-          "name": "Seoul Economic Daily",
-          "published_at": "2026-10-07T00:13:01Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-10-07T00:13:01Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T04:30:01Z",
-      "updated_at": "2026-10-07T04:30:01Z",
-      "revision": 1
-    },
-    {
-      "id": "48314b3171453df7ef33",
-      "headline": "Taiwan editorial argues TSMC should avoid a Musk TeraFab partnership",
-      "bullets": [
-        "A Taiwanese editorial argues that TSMC should not partner with Elon Musk on TeraFab, describing Musk as politically pro-China for business reasons and unfriendly to Taiwan.",
-        "The editorial argues that TSMC clients could object to the arrangement, noting that even Nvidia does not have a joint-venture fab with TSMC."
-      ],
-      "companies": [
-        {
-          "ticker": "TSM",
-          "aliases": [],
-          "name": "TSMC"
-        },
-        {
-          "ticker": "NVDA",
-          "aliases": [],
-          "name": "Nvidia"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Supply Chain"
-      ],
-      "importance": 39,
-      "priority": "Low",
-      "score_reason": "A substantive industry opinion about a potential foundry relationship, but it is commentary rather than confirmed deal news.",
-      "verification": "opinion",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2107623574857040126",
-          "name": "@dnystedt",
-          "published_at": "2026-10-07T00:06:32Z"
-        },
-        {
-          "url": "https://ec.ltn.com.tw/article/paper/1773422",
-          "name": "ec.ltn.com.tw",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2107623574857040126",
-          "handle": "dnystedt",
-          "published_at": "2026-10-07T00:06:32Z"
-        }
-      ],
-      "published_at": "2026-10-07T00:06:32Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "2f865b14feaab87ab1dd",
-      "headline": "Taiwan indicts 10 executives over alleged diversion of ADI and TI chips to China",
-      "bullets": [
-        "Taiwanese media report that prosecutors indicted 10 executives over the alleged resale of U.S. military-grade chips from Analog Devices and Texas Instruments to China.",
-        "The reported charges include fraud, forgery and money laundering; prosecutors are seeking sentences of one to 10 years. The allegations are not a finding of guilt."
-      ],
-      "companies": [
-        {
-          "ticker": "ADI",
-          "aliases": [],
-          "name": "Analog Devices"
-        },
-        {
-          "ticker": "TXN",
-          "aliases": [],
-          "name": "Texas Instruments"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Analog · China Supply Chain · Supply Chain",
-      "categories": [
-        "Analog",
-        "China Supply Chain",
-        "Supply Chain"
-      ],
-      "importance": 79,
-      "priority": "High",
-      "score_reason": "A serious alleged diversion involving major analog chip suppliers and military-grade components.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2107622611660202154",
-          "name": "@dnystedt",
-          "published_at": "2026-10-07T00:02:43Z"
-        },
-        {
-          "url": "https://udn.com/news/story/7315/9799057",
-          "name": "udn.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2107622611660202154",
-          "handle": "dnystedt",
-          "published_at": "2026-10-07T00:02:43Z"
-        }
-      ],
-      "published_at": "2026-10-07T00:02:43Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "c1d7479d0d4d08445a2d",
-      "headline": "Marvell targets $70 billion–$90 billion in fiscal 2031 revenue",
-      "bullets": [
-        "Marvell’s investor-day targets call for revenue growth of 70% CAGR in 2026–2028 and 55%–70% in 2028–2031.",
-        "The company set a fiscal 2031 revenue target of $70 billion–$90 billion, described as about 10 times its 2026 revenue.",
-        "The post identifies interconnect, ASICs, and switch-and-storage products as the three growth drivers."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Marvell"
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Compute · Supply Chain",
-      "categories": [
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 76,
-      "priority": "High",
-      "score_reason": "The ambitious long-term targets and named growth drivers provide material guidance for a major semiconductor supplier.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://m.weibo.cn/status/5351292009975035",
-          "name": "智慧芯片案内人",
-          "published_at": "2026-10-06T23:55:00Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-10-06T23:55:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Weibo",
-      "weibo_posts": [
-        {
-          "source_category": "Weibo",
-          "source_name": "智慧芯片案内人",
-          "source_uid": "5932872950",
-          "source_quality": "HIGH_SIGNAL",
-          "external_post_id": "5351292009975035",
-          "published_at": "2026-10-06T23:55:00Z",
-          "original_text": "Marvell投资者日。2026-2028年营收复合增长率70%，2028-2031年营收复合增长率55-70%。2031财年的营收目标为700-900亿美元，相当于2026年的10倍。 互联，ASIC和交换机存储业务是业务增长的三大驱动。",
-          "original_language": "zh",
-          "url": "https://m.weibo.cn/status/5351292009975035",
-          "images": [
-            "https://wx3.sinaimg.cn/mw2000/006tvJhcly1iht23p9lc5j31yf0xb7fz.jpg",
-            "https://wx3.sinaimg.cn/mw2000/006tvJhcly1iht2b24szcj31uj0uqe22.jpg"
-          ],
-          "retrieved_at": "2026-10-07T05:10:00Z",
-          "own_text_truncated": false,
-          "repost_truncated": false,
-          "reposted_text": "",
-          "text_truncated": false
-        }
-      ]
-    },
-    {
-      "id": "2000d330d10ae8ca1825",
-      "headline": "Meritz Securities expects Apple mobile-memory prices to rise at least 50% in 1Q27",
-      "bullets": [
-        "Meritz Securities expects mobile memory prices for a key customer, identified in the cited commentary as Apple, to rise at least 50% quarter over quarter from 1Q27.",
-        "The research attributes the forecast to memory makers shifting production from LPDDR toward server DRAM and HBM; it says Apple may have to absorb the increase for its anniversary flagship phone."
-      ],
-      "companies": [
-        {
-          "ticker": "AAPL",
-          "aliases": [],
-          "name": "Apple"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · DRAM · Supply Chain",
-      "categories": [
-        "Compute",
-        "DRAM",
-        "Supply Chain"
-      ],
-      "importance": 78,
-      "priority": "High",
-      "score_reason": "A large forecasted price increase for a major mobile customer, linked to production allocation shifts across memory types.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/jukan05/status/2107620509605409232",
-          "name": "@jukan05",
-          "published_at": "2026-10-06T23:54:21Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/jukan05/status/2107620509605409232",
-          "handle": "jukan05",
-          "published_at": "2026-10-06T23:54:21Z"
-        }
-      ],
-      "published_at": "2026-10-06T23:54:21Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T05:10:00Z",
-      "updated_at": "2026-10-07T05:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "dcae26c8edbe76171874",
-      "headline": "Huawei outlines Peerium and UnifiedBus AI-compute architecture amid supply constraints",
-      "bullets": [
-        "Huawei described its Peerium computing architecture and UnifiedBus as a way to connect CPUs, NPUs, memory, SSDs and network devices; a 256,000-accelerator cluster is reportedly under deployment and testing.",
-        "Huawei said UnifiedBus can provide up to 800GB/s between racks and cited about 150ns for protocol transition. The figures and performance claims are Huawei’s, not independently verified here.",
-        "Huawei said Ascend supply remains insufficient for domestic demand and that 950DT training systems could reach volume supply around year-end or early 2027. Its claim that Ascend has surpassed Nvidia in China refers to data Huawei says it can measure."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Huawei"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Nvidia"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · NAND · Advanced Packaging · China Supply Chain · Supply Chain",
-      "categories": [
-        "Compute",
-        "NAND",
-        "Advanced Packaging",
-        "China Supply Chain",
-        "Supply Chain"
-      ],
-      "importance": 86,
-      "priority": "Critical",
-      "score_reason": "A major Chinese supplier presented a large-scale accelerator and interconnect roadmap while acknowledging capacity constraints and prioritizing domestic supply.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://ijiwei.com/n/1115532",
-          "name": "Ijiwei",
-          "published_at": "2026-10-06T23:22:32Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-10-06T23:22:32Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T04:30:01Z",
-      "updated_at": "2026-10-07T04:30:01Z",
-      "revision": 1
-    },
-    {
-      "id": "9e83952062f17f8dbfc4",
-      "headline": "Huawei executive says memory inflation has added over $200 to phone costs",
-      "bullets": [
-        "Huawei executive Richard Yu said rising memory-component prices have added more than US$200 to the cost of each phone and that the company may have to raise prices after absorbing some cost increases.",
-        "The comments were disclosed in a summary of a September 29 media roundtable. Huawei did not say that memory shortages were the sole reason for any specific product’s configuration or price."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Huawei"
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Compute · DRAM · China Supply Chain · Supply Chain",
-      "categories": [
-        "Compute",
-        "DRAM",
-        "China Supply Chain",
-        "Supply Chain"
-      ],
-      "importance": 66,
-      "priority": "High",
-      "score_reason": "The reported per-phone cost increase illustrates how memory-price pressure is reaching a major smartphone maker; the underlying comments predate the article.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://ijiwei.com/n/1115535",
-          "name": "Ijiwei",
-          "published_at": "2026-10-06T23:21:44Z"
-        },
-        {
-          "url": "https://ijiwei.com/n/1115534",
-          "name": "Ijiwei",
-          "published_at": "2026-10-06T23:22:32Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-10-06T23:22:32Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T04:30:01Z",
-      "updated_at": "2026-10-07T04:30:01Z",
-      "revision": 1
-    },
-    {
-      "id": "e7c7c78b35e7c4385e6f",
-      "headline": "Skyworks completes its merger with Qorvo to expand RF-chip scale",
-      "bullets": [
-        "Skyworks completed its merger with Qorvo on October 6, with the combined company retaining the Skyworks name, according to Ijiwei.",
-        "The report values the combined company at about US$22 billion at the agreement’s signing and cites expected annual cost synergies of at least US$500 million within 24–36 months.",
-        "The companies plan to broaden activity beyond smartphone RF components into data-center, automotive and aerospace markets."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Skyworks"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Qorvo"
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Analog · Compute · Supply Chain",
-      "categories": [
-        "Analog",
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 78,
-      "priority": "High",
-      "score_reason": "Completion consolidates two major RF-chip suppliers and could reshape the competitive landscape across several electronics markets.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://ijiwei.com/n/1115531",
-          "name": "Ijiwei",
-          "published_at": "2026-10-06T23:22:32Z"
-        }
-      ],
-      "highlights": [],
-      "published_at": "2026-10-06T23:22:32Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-10-07T04:30:01Z",
-      "updated_at": "2026-10-07T04:30:01Z",
-      "revision": 1
-    }
-  ],
-  "twitter_stories": [
-    {
-      "id": "501be9a731500ea24b77",
-      "headline": "Samsung and SK Hynix reportedly limit planned NAND capacity expansion",
-      "bullets": [
-        "Samsung reportedly told investment banks that its NAND wafer-capacity expansion plans for the next 18–24 months are limited.",
-        "SK Hynix reportedly expects most of its 2027 NAND supply increase to come from upgrades to existing process lines, with equipment purchases and capacity expansion adjusted to market conditions."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Samsung Electronics"
-        },
-        {
-          "ticker": "SKHY",
-          "aliases": [],
-          "name": "SK Hynix"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "WFE · NAND · Supply Chain",
-      "categories": [
-        "WFE",
-        "NAND",
-        "Supply Chain"
-      ],
-      "importance": 78,
-      "priority": "High",
-      "score_reason": "Reported changes to expansion plans at two major memory makers could affect NAND supply and equipment demand.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2138447963005567358",
-          "name": "@dnystedt",
-          "published_at": "2026-12-31T01:31:39Z"
-        },
-        {
-          "url": "https://money.udn.com/money/story/5612/9971928",
-          "name": "money.udn.com",
-          "published_at": null
-        },
-        {
-          "url": "https://x.com/pequityresearch/status/2138450081158222202",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-31T01:40:04Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2138447963005567358",
-          "handle": "dnystedt",
-          "published_at": "2026-12-31T01:31:39Z"
-        },
-        {
-          "url": "https://x.com/pequityresearch/status/2138450081158222202",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-31T01:40:04Z"
-        }
-      ],
-      "published_at": "2026-12-31T01:40:04Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "94ba31d8a643311a3657",
-      "headline": "Wedbush expects TSMC capex to reach about $80 billion in 2027",
-      "bullets": [
-        "Wedbush analyst Matt Bryson expects TSMC's 2027 capital spending to reach roughly $80 billion.",
-        "Bryson says the investment plan supports a robust 2027–28 semiconductor and hardware outlook, and is modestly positive for Nvidia, Broadcom, MediaTek and Marvell."
-      ],
-      "companies": [
-        {
-          "ticker": "TSM",
-          "aliases": [],
-          "name": "TSMC"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Nvidia"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Broadcom"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "MediaTek"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Marvell"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Compute · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 77,
-      "priority": "High",
-      "score_reason": "The forecast concerns very large foundry investment and its implications for semiconductor and hardware demand.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138493852331745464",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-31T04:34:00Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138493852331745464",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-31T04:34:00Z"
-        }
-      ],
-      "published_at": "2026-12-31T04:34:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "579c5e39b5769143eb09",
-      "headline": "Creative Strategies sees AI accelerators driving 2027 leading-edge wafer growth",
-      "bullets": [
-        "Creative Strategies projects 2027 demand at 3nm and below to rise 44%, from 2.44 million to 3.52 million wafers. It forecasts AI-accelerator volume up 155%, reaching 41% of demand and 81% of incremental growth.",
-        "The report says wafer availability alone will not lift AI-system shipments: HBM, advanced packaging, substrates, PCBs and data-center power must also align.",
-        "It projects TSMC taking 82.2% of incremental foundry revenue in 2027, up 28% year over year; Intel's external foundry revenue is forecast to rise 110%, and Samsung's about 13%. The analysis sees mature-node pricing support and estimates 2027 wafer premiums of 80% from 7nm to 5nm, 42% from 5nm to 3nm and 25% from 3nm to N2."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "TSMC"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Intel"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Samsung Electronics"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Nvidia"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Broadcom"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "AMD"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Compute · DRAM · Advanced Packaging · Substrates · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Compute",
-        "DRAM",
-        "Advanced Packaging",
-        "Substrates",
-        "Supply Chain"
-      ],
-      "importance": 76,
-      "priority": "High",
-      "score_reason": "The research combines substantial leading-edge wafer and accelerator growth forecasts with system-level packaging and supply constraints.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138418606673220021",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-30T23:35:00Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138418606673220021",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-30T23:35:00Z"
-        }
-      ],
-      "published_at": "2026-12-30T23:35:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "5ce2f9f563c109f3f471",
-      "headline": "OpenAI may eventually build a chip fab, but no plan is confirmed",
-      "bullets": [
-        "A Semafor interview with Richard Ho is cited as saying OpenAI may eventually build its own chip fab; the captured text gives no confirmed plan or timetable.",
-        "Jukan raises a possible joint venture with Intel or TSMC. That is speculation, not an announced deal."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "OpenAI"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Intel"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "TSMC"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Compute · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 72,
-      "priority": "High",
-      "score_reason": "Potential vertical integration by a major AI lab could affect foundry demand, but the possibility remains speculative.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/jukan05/status/2138446746279870814",
-          "name": "@jukan05",
-          "published_at": "2026-12-31T01:26:49Z"
-        },
-        {
-          "url": "https://x.com/jukan05/status/2138418257686315491",
-          "name": "@jukan05",
-          "published_at": "2026-12-30T23:33:37Z"
-        },
-        {
-          "url": "https://x.com/dnystedt/status/2138469481337033037",
-          "name": "@dnystedt",
-          "published_at": "2026-12-31T02:57:09Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2138316265865552155",
-          "name": "x.com",
-          "published_at": null
-        },
-        {
-          "url": "https://x.com/AndrewCurran_/status/2138316265865552155/photo/1",
-          "name": "x.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/jukan05/status/2138446746279870814",
-          "handle": "jukan05",
-          "published_at": "2026-12-31T01:26:49Z"
-        },
-        {
-          "url": "https://x.com/jukan05/status/2138418257686315491",
-          "handle": "jukan05",
-          "published_at": "2026-12-30T23:33:37Z"
-        },
-        {
-          "url": "https://x.com/dnystedt/status/2138469481337033037",
-          "handle": "dnystedt",
-          "published_at": "2026-12-31T02:57:09Z"
-        }
-      ],
-      "published_at": "2026-12-31T02:57:09Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "69023cfd58f09a80ef6d",
-      "headline": "An unnamed U.S. broker sees tighter chip controls favoring TSMC",
-      "bullets": [
-        "An unnamed U.S. brokerage view says tighter chip export controls structurally favor TSMC by slowing some regional semiconductor-capacity expansion.",
-        "The recap says orders from major U.S. cloud providers and leading AI labs remain effective under the policy; it also names ASE and Foxconn positively and says UMC and Vanguard International Semiconductor may benefit indirectly.",
-        "The cited view flags delayed shipments and geopolitical retaliation as downside risks, with greater exposure for neoclouds."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "TSMC"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "ASE"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Foxconn"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "UMC"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Vanguard International Semiconductor"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Foundry · Compute · Advanced Packaging · Supply Chain",
-      "categories": [
-        "Foundry",
-        "Compute",
-        "Advanced Packaging",
-        "Supply Chain"
-      ],
-      "importance": 70,
-      "priority": "High",
-      "score_reason": "The commentary addresses export-control effects on foundry, packaging and AI-compute supply chains, while retaining explicit downside risks.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/qq_timmy/status/2138427075161985482",
-          "name": "@qq_timmy",
-          "published_at": "2026-12-31T00:08:39Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/qq_timmy/status/2138427075161985482",
-          "handle": "qq_timmy",
-          "published_at": "2026-12-31T00:08:39Z"
-        }
-      ],
-      "published_at": "2026-12-31T00:08:39Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "4d6029c8ffd57d0a5854",
-      "headline": "Fubon sees NAND oversupply widening as YMTC output grows",
-      "bullets": [
-        "Fubon Securities estimates NAND flash supply surplus at about 3% since 4Q26, rising to roughly 5% in 2027 and potentially 9% later that year.",
-        "The research cites a projected 20% decline in enterprise-SSD purchases by Chinese cloud providers and forecasts YMTC bit output up 46% year over year in 2027, versus 28% global growth.",
-        "Fubon expects downward pressure on enterprise-SSD prices as early as 2Q27 and says the recent rise in memory-module makers' shares may have run its course."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "YMTC"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "ADATA"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Transcend"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Phison"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "NAND · China Supply Chain · Supply Chain",
-      "categories": [
-        "NAND",
-        "China Supply Chain",
-        "Supply Chain"
-      ],
-      "importance": 69,
-      "priority": "High",
-      "score_reason": "The forecast gives specific supply, demand and output estimates for NAND, including a material Chinese capacity contribution.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138339334231146629",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-30T18:20:00Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138339334231146629",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-30T18:20:00Z"
-        }
-      ],
-      "published_at": "2026-12-30T18:20:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "56bf2460393da1addf83",
-      "headline": "Taiwan approves Nvidia, Foxconn and supplier investments in AI infrastructure",
-      "bullets": [
-        "Taiwan approved Nvidia's NT$1.5 billion (about US$45 million) capital injection for its Taiwan headquarters project.",
-        "Foxconn received approval for US$188 million toward a Silicon Valley AI-rack lab and product-introduction line, plus a combined US$231 million for server and storage factories in Vietnam.",
-        "Approved projects also include US$150 million from Wistron for U.S. AI-server production, US$100 million from Wistron NeWeb, and US$110 million from Tripod for Vietnamese PCB manufacturing."
-      ],
-      "companies": [
-        {
-          "ticker": "NVDA",
-          "aliases": [],
-          "name": "Nvidia"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Foxconn"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Wistron"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Wistron NeWeb"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Tripod Technology"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · Supply Chain",
-      "categories": [
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 68,
-      "priority": "High",
-      "score_reason": "The approvals cover sizable AI-rack, server, storage and PCB manufacturing investments across Taiwan, the United States and Vietnam.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2138456215839727783",
-          "name": "@dnystedt",
-          "published_at": "2026-12-31T02:04:27Z"
-        },
-        {
-          "url": "https://x.com/qq_timmy/status/2138460129070928239",
-          "name": "@qq_timmy",
-          "published_at": "2026-12-31T02:20:00Z"
-        },
-        {
-          "url": "https://www.cna.com.tw/news/afe/202612300269.aspx",
-          "name": "www.cna.com.tw",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2138456215839727783",
-          "handle": "dnystedt",
-          "published_at": "2026-12-31T02:04:27Z"
-        },
-        {
-          "url": "https://x.com/qq_timmy/status/2138460129070928239",
-          "handle": "qq_timmy",
-          "published_at": "2026-12-31T02:20:00Z"
-        }
-      ],
-      "published_at": "2026-12-31T02:20:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "aab312a26d56e7fd6be0",
-      "headline": "Guotai Junan Futures sees DRAM tightness through 2028 and NAND returning to surplus",
-      "bullets": [
-        "Guotai Junan Futures forecasts global DRAM supply to remain below demand through 2028, while NAND returns to surplus.",
-        "The post labels the outlook a 2024–28 estimate; it is a research forecast, not a newly reported supply result."
-      ],
-      "companies": [],
-      "topic_tier": 1,
-      "topic": "Compute · DRAM · NAND · Supply Chain",
-      "categories": [
-        "Compute",
-        "DRAM",
-        "NAND",
-        "Supply Chain"
-      ],
-      "importance": 68,
-      "priority": "High",
-      "score_reason": "The forecast addresses multi-year global balances in both major memory markets.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138479255839527317",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-31T03:36:00Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138479255839527317",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-31T03:36:00Z"
-        }
-      ],
-      "published_at": "2026-12-31T03:36:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "9238eb150892b39a240d",
-      "headline": "Grand Fortune Securities forecasts rapid growth in 800G and 1.6T optical modules",
-      "bullets": [
-        "Grand Fortune Securities estimates 800G optical-module demand at 90 million, 100 million and 110 million units in 2026, 2027 and 2028, respectively.",
-        "Its 1.6T demand estimates are 20 million units in 2026, 90 million in 2027 and 120 million in 2028."
-      ],
-      "companies": [],
-      "topic_tier": 1,
-      "topic": "Compute · Supply Chain",
-      "categories": [
-        "Compute",
-        "Supply Chain"
-      ],
-      "importance": 66,
-      "priority": "High",
-      "score_reason": "The research provides substantial multi-year unit forecasts for data-center optical interconnect demand.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138434208985203003",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-31T00:37:00Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138434208985203003",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-31T00:37:00Z"
-        }
-      ],
-      "published_at": "2026-12-31T00:37:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "48c91081ec29c0577dc1",
-      "headline": "TSMC patent proposes softer contact layers to reduce EUV reticle-pod particles",
-      "bullets": [
-        "A newly granted TSMC patent, US 12,846,232, describes adding thin elastomer or gel layers to EUV reticle-pod contact surfaces.",
-        "The proposed layers are intended to reduce metal-on-metal wear and particles that could reach a reticle when pods are opened, closed or slightly tilted."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "TSMC"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "WFE · Foundry · Supply Chain",
-      "categories": [
-        "WFE",
-        "Foundry",
-        "Supply Chain"
-      ],
-      "importance": 65,
-      "priority": "High",
-      "score_reason": "The patent addresses contamination control in EUV lithography, a critical manufacturing process.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2138469532436152404",
-          "name": "@dnystedt",
-          "published_at": "2026-12-31T02:57:22Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2138393866411954380",
-          "name": "x.com",
-          "published_at": null
-        },
-        {
-          "url": "https://lithowar.com/patents/",
-          "name": "lithowar.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2138469532436152404",
-          "handle": "dnystedt",
-          "published_at": "2026-12-31T02:57:22Z"
-        }
-      ],
-      "published_at": "2026-12-31T02:57:22Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "d2c2e083dc38afed2b60",
-      "headline": "Asian hedge fund sees NAND oversupply risk as supplier count grows",
-      "bullets": [
-        "The Asian hedge fund cited by @pequityresearch sees seven NAND suppliers emerging within two years, creating a risk of substantial oversupply.",
-        "The fund expressed some bearishness on the tickers AXTI and SNDK, while saying it preferred selling the semiconductor rally to shorting at current price levels."
-      ],
-      "companies": [],
-      "topic_tier": 1,
-      "topic": "NAND · Supply Chain",
-      "categories": [
-        "NAND",
-        "Supply Chain"
-      ],
-      "importance": 62,
-      "priority": "High",
-      "score_reason": "The forecast raises a specific medium-term NAND-supply risk, though the source is an unnamed investor conversation.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138463905357955274",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-31T02:35:00Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138463905357955274",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-31T02:35:00Z"
-        }
-      ],
-      "published_at": "2026-12-31T02:35:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "8a07ba8594f41c7be861",
-      "headline": "Reported memory and SSD prices drop sharply in Shenzhen",
-      "bullets": [
-        "Media reports say prices at Shenzhen's Huaqiangbei electronics market fell sharply: Kingston 16GB DDR4 modules were down nearly 30% in two weeks, while 1TB SSD prices fell more than 20%."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Kingston"
-        }
-      ],
-      "topic_tier": 1,
-      "topic": "Compute · DRAM · NAND · China Supply Chain · Supply Chain",
-      "categories": [
-        "Compute",
-        "DRAM",
-        "NAND",
-        "China Supply Chain",
-        "Supply Chain"
-      ],
-      "importance": 59,
-      "priority": "Medium",
-      "score_reason": "The reported short-term price declines are material to memory and flash-storage demand and inventory expectations.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2138448159517081948",
-          "name": "@dnystedt",
-          "published_at": "2026-12-31T01:32:26Z"
-        },
-        {
-          "url": "https://money.udn.com/money/story/5612/9971918",
-          "name": "money.udn.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2138448159517081948",
-          "handle": "dnystedt",
-          "published_at": "2026-12-31T01:32:26Z"
-        }
-      ],
-      "published_at": "2026-12-31T01:32:26Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "827ecd65dcc54d3739c8",
-      "headline": "SemiAnalysis says DRAM margins could remain above 80% even after a 50% price cut",
-      "bullets": [
-        "SemiAnalysis' Sagar Kumathe says Micron and SanDisk had about 85% overall gross margins, while commodity DRAM margins were around 92%.",
-        "Kumathe argues that even a 50% drop in DRAM prices would leave gross margins above 80%, and says memory prices may not fall enough to make consumer devices affordable again."
-      ],
-      "companies": [
-        {
-          "ticker": "MU",
-          "aliases": [],
-          "name": "Micron"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "SanDisk"
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "Compute · DRAM · NAND · Supply Chain",
-      "categories": [
-        "Compute",
-        "DRAM",
-        "NAND",
-        "Supply Chain"
-      ],
-      "importance": 64,
-      "priority": "High",
-      "score_reason": "The commentary quantifies unusually high memory margins and their potential resilience to a large price decline.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138375586321977590",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-30T20:44:03Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138375586321977590",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-30T20:44:03Z"
-        }
-      ],
-      "published_at": "2026-12-30T20:44:03Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "92cff2b18c76c9b1fdb4",
-      "headline": "Micron Taiwan labor dispute appears to be nearing resolution",
-      "bullets": [
-        "Media reports say 2,072 of roughly 2,400 members of Micron Taiwan's Taoyuan union have left, hoping to receive quarterly profit bonuses.",
-        "Micron Taiwan reportedly said it would follow the mediation once paperwork is complete; the cited wording leaves the company's precise position unclear."
-      ],
-      "companies": [
-        {
-          "ticker": "MU",
-          "aliases": [],
-          "name": "Micron"
-        }
-      ],
-      "topic_tier": 2,
-      "topic": "DRAM · Supply Chain",
-      "categories": [
-        "DRAM",
-        "Supply Chain"
-      ],
-      "importance": 58,
-      "priority": "Medium",
-      "score_reason": "The reported union movement is a material personnel development at a major memory supplier, though the resolution remains uncertain.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/dnystedt/status/2138448374936543352",
-          "name": "@dnystedt",
-          "published_at": "2026-12-31T01:33:17Z"
-        },
-        {
-          "url": "https://www.taisounds.com/news/content/77/318143",
-          "name": "www.taisounds.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/dnystedt/status/2138448374936543352",
-          "handle": "dnystedt",
-          "published_at": "2026-12-31T01:33:17Z"
-        }
-      ],
-      "published_at": "2026-12-31T01:33:17Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "d44f9e25ce370bbbfc85",
-      "headline": "Grok 5 beta opens to select users after Musk claims engineering benchmark lead",
-      "bullets": [
-        "Elon Musk says the new Grok model exceeds all publicly released frontier models on some real-world Tesla and SpaceX engineering benchmarks.",
-        "Musk says a Grok 5 beta has been opened to a select group for feedback on remaining issues."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Tesla"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "SpaceX"
-        }
-      ],
-      "topic_tier": 3,
-      "topic": "Models",
-      "categories": [
-        "Models"
-      ],
-      "importance": 74,
-      "priority": "High",
-      "score_reason": "The post describes a new frontier-model beta and a performance claim on engineering benchmarks.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/jukan05/status/2138446968091443630",
-          "name": "@jukan05",
-          "published_at": "2026-12-31T01:27:42Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2138440381725319215",
-          "name": "x.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/jukan05/status/2138446968091443630",
-          "handle": "jukan05",
-          "published_at": "2026-12-31T01:27:42Z"
-        }
-      ],
-      "published_at": "2026-12-31T01:27:42Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "3fd247f7017bd82433f3",
-      "headline": "SemiAnalysis sees AI-lab cybersecurity ARR in the mid-to-high single-digit billions",
-      "bullets": [
-        "SemiAnalysis analyst Joey Brookhart says AI labs were exiting 4Q with cybersecurity ARR in the mid-to-high single-digit billions.",
-        "He describes deal sizes growing from $20–50 million with large companies in early September to $100–200 million at financial institutions in 4Q, and expects a revenue ramp in 1H27.",
-        "An Asian hedge fund separately cited by @pequityresearch is bullish on Anthropic's cyber ARR but expects growth to be uncertain and volatile in 2027."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Anthropic"
-        }
-      ],
-      "topic_tier": 3,
-      "topic": "Models",
-      "categories": [
-        "Models"
-      ],
-      "importance": 68,
-      "priority": "High",
-      "score_reason": "The research cites large enterprise deal sizes and an aggregate ARR estimate for a growing frontier-AI application market.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138435868847223144",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-31T00:43:36Z"
-        },
-        {
-          "url": "https://x.com/pequityresearch/status/2138463905357955274",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-31T02:35:00Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138435868847223144",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-31T00:43:36Z"
-        },
-        {
-          "url": "https://x.com/pequityresearch/status/2138463905357955274",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-31T02:35:00Z"
-        }
-      ],
-      "published_at": "2026-12-31T02:35:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "b077cd2a4943e029388b",
-      "headline": "SemiAnalysis says SpaceX rents GPU capacity at a premium",
-      "bullets": [
-        "SemiAnalysis analyst Jordan Nanos says SpaceX is monetizing GPU capacity at about $40–50 million per megawatt, roughly four times the rate of leading providers.",
-        "Nanos describes five-year Google and Anthropic agreements with mutual 90-day cancellation rights, leaving both the customers and SpaceX exposed if demand or economics change.",
-        "He says SpaceX can offer capacity quickly at a premium, while retaining the option to use GPUs for its own models if that becomes more valuable."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "SpaceX"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Google"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Anthropic"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "CoreWeave"
-        }
-      ],
-      "topic_tier": 3,
-      "topic": "Compute · Models · Supply Chain",
-      "categories": [
-        "Compute",
-        "Models",
-        "Supply Chain"
-      ],
-      "importance": 68,
-      "priority": "High",
-      "score_reason": "The analysis gives unusual GPU-rental pricing and contract terms relevant to datacenter economics and frontier-AI compute supply.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138389414367625443",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-30T21:39:00Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138389414367625443",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-30T21:39:00Z"
-        }
-      ],
-      "published_at": "2026-12-30T21:39:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "7fd41346e94b6d88544d",
-      "headline": "Anthropic elevates security after reportedly thwarting intrusion attempts",
-      "bullets": [
-        "Anthropic says security is its top priority for 2027, after reallocating some capabilities staff to security in recent months and planning to intensify that focus in January.",
-        "The company says stronger security could slow model development and supports legislation linking available AI R&D compute to security milestones or standards.",
-        "Separately, Reuters-sourced reporting says hackers tried and failed to enter Anthropic's systems around the time of a Google breach; a source said Anthropic had no indication anything was stolen. Zephyr characterized Anthropic and OpenAI as less leaky than Google."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Anthropic"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Google"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "OpenAI"
-        }
-      ],
-      "topic_tier": 3,
-      "topic": "Models",
-      "categories": [
-        "Models"
-      ],
-      "importance": 67,
-      "priority": "High",
-      "score_reason": "The story combines a reported attempted breach with a concrete change in a leading AI lab's security priorities and policy stance.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138430315123314977",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-31T00:21:31Z"
-        },
-        {
-          "url": "https://x.com/DarioAmodei/status/2138418069097906601",
-          "name": "x.com",
-          "published_at": null
-        },
-        {
-          "url": "https://x.com/fundaai/status/2138441498089885920",
-          "name": "@fundaai",
-          "published_at": "2026-12-31T01:05:58Z"
-        },
-        {
-          "url": "https://x.com/zephyr_z9/status/2138346990555758942",
+          "url": "https://x.com/zephyr_z9/status/2138842852214100053",
           "name": "@zephyr_z9",
-          "published_at": "2026-12-30T18:50:25Z"
+          "published_at": "2027-01-01T03:40:48Z"
         },
         {
-          "url": "https://x.com/pequityresearch/status/2138346653979734135",
+          "url": "https://x.com/zephyr_z9/status/2138826608475844651",
+          "name": "@zephyr_z9",
+          "published_at": "2027-01-01T02:36:15Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138826206816637425",
+          "name": "@zephyr_z9",
+          "published_at": "2027-01-01T02:34:39Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2138847617366827467",
           "name": "@pequityresearch",
-          "published_at": "2026-12-30T18:49:05Z"
+          "published_at": "2027-01-01T03:59:44Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2138811399254004183",
+          "name": "@pequityresearch",
+          "published_at": "2027-01-01T01:35:49Z"
+        },
+        {
+          "url": "https://x.com/intelfabs/status/2138855897518801168",
+          "name": "@intelfabs",
+          "published_at": "2027-01-01T04:32:38Z"
+        },
+        {
+          "url": "https://x.com/fundaai/status/2138829599337488453",
+          "name": "@fundaai",
+          "published_at": "2027-01-01T02:48:08Z"
+        },
+        {
+          "url": "https://x.com/i/web/status/2138823724597948788",
+          "name": "x.com",
+          "published_at": null
+        },
+        {
+          "url": "https://twitter.com/DavidRBellamy/status/2138458339247833340",
+          "name": "twitter.com",
+          "published_at": null
         }
       ],
       "highlights": [
         {
-          "url": "https://x.com/pequityresearch/status/2138430315123314977",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-31T00:21:31Z"
-        },
-        {
-          "url": "https://x.com/fundaai/status/2138441498089885920",
-          "handle": "fundaai",
-          "published_at": "2026-12-31T01:05:58Z"
-        },
-        {
-          "url": "https://x.com/zephyr_z9/status/2138346990555758942",
+          "url": "https://x.com/zephyr_z9/status/2138842852214100053",
           "handle": "zephyr_z9",
-          "published_at": "2026-12-30T18:50:25Z"
+          "published_at": "2027-01-01T03:40:48Z"
         },
         {
-          "url": "https://x.com/pequityresearch/status/2138346653979734135",
+          "url": "https://x.com/zephyr_z9/status/2138826608475844651",
+          "handle": "zephyr_z9",
+          "published_at": "2027-01-01T02:36:15Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138826206816637425",
+          "handle": "zephyr_z9",
+          "published_at": "2027-01-01T02:34:39Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2138847617366827467",
           "handle": "pequityresearch",
-          "published_at": "2026-12-30T18:49:05Z"
+          "published_at": "2027-01-01T03:59:44Z"
+        },
+        {
+          "url": "https://x.com/pequityresearch/status/2138811399254004183",
+          "handle": "pequityresearch",
+          "published_at": "2027-01-01T01:35:49Z"
+        },
+        {
+          "url": "https://x.com/intelfabs/status/2138855897518801168",
+          "handle": "intelfabs",
+          "published_at": "2027-01-01T04:32:38Z"
+        },
+        {
+          "url": "https://x.com/fundaai/status/2138829599337488453",
+          "handle": "fundaai",
+          "published_at": "2027-01-01T02:48:08Z"
         }
       ],
-      "published_at": "2026-12-31T01:05:58Z",
+      "published_at": "2027-01-01T04:32:38Z",
       "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
       "revision": 1,
       "source_category": "Twitter"
     },
     {
-      "id": "cee1c715b88c3fe0f184",
-      "headline": "Asian hedge fund warns compute deflation could weaken AI-hardware demand",
+      "id": "71c73c4428f24756dbec",
+      "headline": "TeortaxesTex argues Grok 5’s training disclosures put near-frontier models within reach",
       "bullets": [
-        "An Asian hedge fund, in a conversation recapped by @pequityresearch, is bearish on semiconductors and worries capex could peak in 2028, prompting later earnings revisions.",
-        "The fund flags “compute deflation”: distillation and model compression could sharply lower inference cost and latency while preserving similar performance, potentially weakening AI-hardware demand."
+        "In a long analysis of Elon Musk’s Grok 5 disclosures, TeortaxesTex argues that a developer with substantial compute could rapidly approach leading models.",
+        "The analysis estimates a training run using 220,000 GB300 GPUs could take 11 days at more than 25% BF16 model FLOPs utilization, or about 1.3×10^26 FLOPs. It estimates roughly 1.8 trillion parameters, 150 billion uniquely active parameters, and 100 trillion training tokens.",
+        "TeortaxesTex argues that serving the model at $2 per million input tokens and $6 per million output tokens could be profitable, estimating output-token break-even near $1.50 per million. A separate post lists $0.20 per million cached tokens and a 50% beta discount with higher usage limits."
       ],
       "companies": [],
       "topic_tier": 3,
-      "topic": "Compute · Models · Supply Chain",
+      "topic": "Compute · Models",
       "categories": [
         "Compute",
-        "Models",
-        "Supply Chain"
-      ],
-      "importance": 66,
-      "priority": "High",
-      "score_reason": "The commentary links model-efficiency improvements and a possible capex peak to a material downside risk for AI-compute demand.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138463905357955274",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-31T02:35:00Z"
-        },
-        {
-          "url": "https://x.com/fundaai/status/2138432871413268775",
-          "name": "@fundaai",
-          "published_at": "2026-12-31T00:31:41Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2138407790305542481",
-          "name": "x.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138463905357955274",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-31T02:35:00Z"
-        },
-        {
-          "url": "https://x.com/fundaai/status/2138432871413268775",
-          "handle": "fundaai",
-          "published_at": "2026-12-31T00:31:41Z"
-        }
-      ],
-      "published_at": "2026-12-31T02:35:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "5e785f078d647ed8248d",
-      "headline": "Enterprise AI expert sees open-weight models pressuring cheaper closed tiers",
-      "bullets": [
-        "An unnamed expert quoted via AlphaSense says Claude's strengths include autonomous coding across complex codebases and long context windows of about one million tokens.",
-        "The expert estimates AI tools still deliver 5x–10x velocity gains, but says ROI has fallen from roughly 10x to about 5x as frontier-model prices rose.",
-        "The expert says open-weight models could outperform cheaper closed tiers on cost and performance, and describes plans to migrate onboarding, customer-service and finance workloads when alternatives are close enough."
-      ],
-      "companies": [],
-      "topic_tier": 3,
-      "topic": "Models",
-      "categories": [
         "Models"
       ],
-      "importance": 65,
-      "priority": "High",
-      "score_reason": "The recap covers frontier-model capability, pricing, enterprise ROI and workload substitution.",
-      "verification": "reported",
+      "importance": 80,
+      "priority": "Critical",
+      "score_reason": "Detailed commentary on frontier-model training scale, compute, and serving economics.",
+      "verification": "opinion",
       "sources": [
         {
-          "url": "https://x.com/pequityresearch/status/2138402752237895962",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-30T22:32:00Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138402752237895962",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-30T22:32:00Z"
-        }
-      ],
-      "published_at": "2026-12-30T22:32:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "1b2567db3556dd810d75",
-      "headline": "A year-end AI forecast scorecard gives mixed marks to OpenAI agent predictions",
-      "bullets": [
-        "A post-reposted prediction scorecard marks an automated OpenAI AI research intern by September 2026 as directionally right but below expectations.",
-        "Its prediction of a $1,000-per-month AI agent is described as close to OpenAI's $500 tier; the post is a retrospective assessment, not confirmation of a new launch."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "OpenAI"
-        }
-      ],
-      "topic_tier": 3,
-      "topic": "Models",
-      "categories": [
-        "Models"
-      ],
-      "importance": 63,
-      "priority": "High",
-      "score_reason": "The post offers a substantive, current retrospective on frontier-AI product and pricing forecasts.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/jukan05/status/2138509036681335201",
-          "name": "@jukan05",
-          "published_at": "2026-12-31T05:34:20Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2006405336534745258",
-          "name": "x.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/jukan05/status/2138509036681335201",
-          "handle": "jukan05",
-          "published_at": "2026-12-31T05:34:20Z"
-        }
-      ],
-      "published_at": "2026-12-31T05:34:20Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "a6591384a2e5ea3631ff",
-      "headline": "A cybersecurity engineering team uses multiple frontier models to validate outputs",
-      "bullets": [
-        "A software-company engineering VP quoted via AlphaSense describes using one frontier model to build cybersecurity tools and another to validate or pressure-test the output.",
-        "The example names Opus, Sol and Astra, and presents multi-model testing as a way to increase confidence in the resulting product or artifacts."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "OpenAI"
-        }
-      ],
-      "topic_tier": 3,
-      "topic": "Models",
-      "categories": [
-        "Models"
-      ],
-      "importance": 62,
-      "priority": "High",
-      "score_reason": "The quote provides a concrete enterprise use case for multiple frontier models in cybersecurity workflows.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138449057026560322",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-31T01:36:00Z"
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138449057026560322",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-31T01:36:00Z"
-        }
-      ],
-      "published_at": "2026-12-31T01:36:00Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "eb4afb0737d47a7496dd",
-      "headline": "Kimi K3.2 Flash is said to be coming with 335 billion parameters",
-      "bullets": [
-        "A post says Kimi K3.2 Flash is coming soon and gives its parameter count as 335 billion."
-      ],
-      "companies": [],
-      "topic_tier": 3,
-      "topic": "Models · China Models",
-      "categories": [
-        "Models",
-        "China Models"
-      ],
-      "importance": 62,
-      "priority": "High",
-      "score_reason": "The post gives a specific scale and prospective release for a Chinese AI model, though the launch remains unconfirmed.",
-      "verification": "reported",
-      "sources": [
-        {
-          "url": "https://x.com/zephyr_z9/status/2138357406279319902",
+          "url": "https://x.com/zephyr_z9/status/2138782311709819376",
           "name": "@zephyr_z9",
-          "published_at": "2026-12-30T19:31:49Z"
+          "published_at": "2026-12-31T23:40:14Z"
+        },
+        {
+          "url": "https://x.com/i/web/status/2138747708118831385",
+          "name": "x.com",
+          "published_at": null
+        },
+        {
+          "url": "https://x.com/intelfabs/status/2138804167296856124",
+          "name": "@intelfabs",
+          "published_at": "2027-01-01T01:07:05Z"
         }
       ],
       "highlights": [
         {
-          "url": "https://x.com/zephyr_z9/status/2138357406279319902",
+          "url": "https://x.com/zephyr_z9/status/2138782311709819376",
           "handle": "zephyr_z9",
-          "published_at": "2026-12-30T19:31:49Z"
+          "published_at": "2026-12-31T23:40:14Z"
+        },
+        {
+          "url": "https://x.com/intelfabs/status/2138804167296856124",
+          "handle": "intelfabs",
+          "published_at": "2027-01-01T01:07:05Z"
         }
       ],
-      "published_at": "2026-12-30T19:31:49Z",
+      "published_at": "2027-01-01T01:07:05Z",
       "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
       "revision": 1,
       "source_category": "Twitter"
     },
     {
-      "id": "69fabd47299e1489eb10",
-      "headline": "SpaceX and Tesla restored Anthropic access after a brief data dispute",
+      "id": "04704be8b1320187e4ec",
+      "headline": "Meta’s Muse faces high inference costs and low purchase conversion, according to an expert recap",
       "bullets": [
-        "Elon Musk says he briefly stopped Anthropic usage at SpaceX and Tesla over a dispute about “tainted data,” then restored access within days.",
-        "Musk says Grok is trained on about 130 trillion tokens and that the Anthropic coding examples at issue were negligible; investor Gavin Baker separately estimated Claude tokens at about 0.0001% of Grok's training data.",
-        "Musk says Tesla signed a long-term Anthropic usage agreement the previous week and argues that processing company data with AI should not transfer ownership of that data."
+        "A recap attributed to a former Meta employee puts Muse’s internal cross-app reach at more than 30 million daily and 100 million monthly users, compared with about 13 million standalone daily users cited from Sensor Tower. The 30 million figure is explicitly described as unverified; the recap also gives retention estimates of about 55% on day one and 35% by day 21.",
+        "The cited expert estimates a cost near $0.50 per daily active user per day, about 90% of it GPU inference, and expects 2–3× real-world efficiency gains rather than Meta’s stated 10× target. Paid penetration is estimated at about 2% of users two to three months after launch.",
+        "The recap estimates that 2% of daily users start checkout and 1.2% complete a purchase, with 80–90% of onboarded merchants using Meta’s direct Connector framework. The expert identifies continuously updated behavioral context as Muse’s advantage and data scarcity as a current bottleneck. The post says its takeaways were AI-summarized and cautions that not all supplied information may be accurate."
       ],
       "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "Meta"
+        }
+      ],
+      "topic_tier": 3,
+      "topic": "Compute",
+      "categories": [
+        "Compute"
+      ],
+      "importance": 75,
+      "priority": "High",
+      "score_reason": "Detailed, caveated estimates of AI-agent usage, inference costs, and monetization.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/pequityresearch/status/2138726898809106859",
+          "name": "@pequityresearch",
+          "published_at": "2026-12-31T20:00:02Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/pequityresearch/status/2138726898809106859",
+          "handle": "pequityresearch",
+          "published_at": "2026-12-31T20:00:02Z"
+        }
+      ],
+      "published_at": "2026-12-31T20:00:02Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "106ffd768c0da8a391fc",
+      "headline": "The Information predicts Musk may prioritize AI infrastructure over frontier models",
+      "bullets": [
+        "The Information’s 2027 prediction says Elon Musk may give up on building the most advanced AI models and focus more on AI infrastructure.",
+        "The article’s rationale, as quoted in the supplied posts, is that other xAI founders have left and selling computing power is already SpaceX’s largest revenue source."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "xAI"
+        },
         {
           "ticker": "",
           "aliases": [],
           "name": "SpaceX"
-        },
-        {
-          "ticker": "TSLA",
-          "aliases": [],
-          "name": "Tesla"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Anthropic"
-        }
-      ],
-      "topic_tier": 3,
-      "topic": "Models",
-      "categories": [
-        "Models"
-      ],
-      "importance": 60,
-      "priority": "High",
-      "score_reason": "The dispute and subsequent agreement concern the use of a leading AI lab's models by major companies and the treatment of customer data.",
-      "verification": "source_checked",
-      "sources": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138341769184006397",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-30T18:29:40Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2138339888462438470",
-          "name": "x.com",
-          "published_at": null
-        },
-        {
-          "url": "https://x.com/qq_timmy/status/2138438016469475745",
-          "name": "@qq_timmy",
-          "published_at": "2026-12-31T00:52:08Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2138338069463912780",
-          "name": "x.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/pequityresearch/status/2138341769184006397",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-30T18:29:40Z"
-        },
-        {
-          "url": "https://x.com/qq_timmy/status/2138438016469475745",
-          "handle": "qq_timmy",
-          "published_at": "2026-12-31T00:52:08Z"
-        }
-      ],
-      "published_at": "2026-12-31T00:52:08Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "8920816d1a9e53bd3c12",
-      "headline": "Jukan calls South Korea's reported $7 billion AI effort an outdated approach",
-      "bullets": [
-        "Jukan criticizes a South Korean government-backed AI effort as an outdated approach and says its stated ambition is only to match open-source models.",
-        "The quoted context refers to about $7 billion in taxpayer funding; the underlying post is unavailable in the captured text."
-      ],
-      "companies": [],
-      "topic_tier": 3,
-      "topic": "Models",
-      "categories": [
-        "Models"
-      ],
-      "importance": 58,
-      "priority": "Medium",
-      "score_reason": "The post is a substantive opinion on government AI investment and model ambition, but the underlying source is unavailable.",
-      "verification": "opinion",
-      "sources": [
-        {
-          "url": "https://x.com/jukan05/status/2138441404460532093",
-          "name": "@jukan05",
-          "published_at": "2026-12-31T01:05:35Z"
-        },
-        {
-          "url": "https://twitter.com/wallstengine/status/2138240280314998834",
-          "name": "twitter.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/jukan05/status/2138441404460532093",
-          "handle": "jukan05",
-          "published_at": "2026-12-31T01:05:35Z"
-        }
-      ],
-      "published_at": "2026-12-31T01:05:35Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "b48a87f5fc9016372630",
-      "headline": "Jukan argues macro data is missing AI productivity gains",
-      "bullets": [
-        "Jukan argues that AI productivity gains are not being captured by macroeconomic data, despite anecdotes from people using AI."
-      ],
-      "companies": [],
-      "topic_tier": 3,
-      "topic": "Models",
-      "categories": [
-        "Models"
-      ],
-      "importance": 58,
-      "priority": "Medium",
-      "score_reason": "This is a concise, relevant opinion about AI's economic effects, without independent productivity measurements.",
-      "verification": "opinion",
-      "sources": [
-        {
-          "url": "https://x.com/jukan05/status/2138448222469386638",
-          "name": "@jukan05",
-          "published_at": "2026-12-31T01:32:41Z"
-        },
-        {
-          "url": "https://x.com/i/web/status/2138447742372606019",
-          "name": "x.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/jukan05/status/2138448222469386638",
-          "handle": "jukan05",
-          "published_at": "2026-12-31T01:32:41Z"
-        }
-      ],
-      "published_at": "2026-12-31T01:32:41Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "1888056844c253522c8d",
-      "headline": "Jukan warns that unresolved AI backlash could threaten progress",
-      "bullets": [
-        "Jukan endorses a call to listen to people harmed by AI and address their concerns before public opposition impedes AI progress.",
-        "He speculates that people harmed by AI could attack data centers; this is his stated concern, not a reported threat."
-      ],
-      "companies": [],
-      "topic_tier": 3,
-      "topic": "Models",
-      "categories": [
-        "Models"
-      ],
-      "importance": 57,
-      "priority": "Medium",
-      "score_reason": "The commentary addresses AI's social risks and potential effects on development, while its data-center attack scenario remains speculative.",
-      "verification": "opinion",
-      "sources": [
-        {
-          "url": "https://x.com/jukan05/status/2138472235816104137",
-          "name": "@jukan05",
-          "published_at": "2026-12-31T03:08:06Z"
-        },
-        {
-          "url": "https://twitter.com/buccocapital/status/2138470726424227985",
-          "name": "twitter.com",
-          "published_at": null
-        }
-      ],
-      "highlights": [
-        {
-          "url": "https://x.com/jukan05/status/2138472235816104137",
-          "handle": "jukan05",
-          "published_at": "2026-12-31T03:08:06Z"
-        }
-      ],
-      "published_at": "2026-12-31T03:08:06Z",
-      "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
-      "revision": 1,
-      "source_category": "Twitter"
-    },
-    {
-      "id": "40c904155db281f31f4b",
-      "headline": "Asian hedge fund sees model compression enabling an embodied-AI opportunity",
-      "bullets": [
-        "The Asian hedge fund cited by @pequityresearch says model compression could enable practical edge-side applications, particularly robotics.",
-        "The fund sees a possible 2027 breakout for embodied AI and AI-powered consumer electronics, citing anticipated advances in embodied-AI models at OpenAI and Anthropic."
-      ],
-      "companies": [
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "OpenAI"
-        },
-        {
-          "ticker": "",
-          "aliases": [],
-          "name": "Anthropic"
         }
       ],
       "topic_tier": 3,
@@ -277596,107 +276790,275 @@
         "Compute",
         "Models"
       ],
-      "importance": 57,
-      "priority": "Medium",
-      "score_reason": "The post offers a substantive AI-model and edge-computing outlook, but it is an investor view rather than a confirmed development.",
-      "verification": "reported",
+      "importance": 74,
+      "priority": "High",
+      "score_reason": "A forecast about a major AI lab’s direction and infrastructure economics.",
+      "verification": "opinion",
       "sources": [
         {
-          "url": "https://x.com/pequityresearch/status/2138463905357955274",
-          "name": "@pequityresearch",
-          "published_at": "2026-12-31T02:35:00Z"
+          "url": "https://x.com/jukan05/status/2138789230684069929",
+          "name": "@jukan05",
+          "published_at": "2027-01-01T00:07:44Z"
+        },
+        {
+          "url": "https://x.com/jukan05/status/2138788935841333617",
+          "name": "@jukan05",
+          "published_at": "2027-01-01T00:06:33Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138785653777408434",
+          "name": "@zephyr_z9",
+          "published_at": "2026-12-31T23:53:31Z"
+        },
+        {
+          "url": "https://twitter.com/theinformation/status/2138648888777019699",
+          "name": "twitter.com",
+          "published_at": null
+        },
+        {
+          "url": "https://www.theinformation.com/articles/predictions-2027-musk-will-give-frontier-ai",
+          "name": "www.theinformation.com",
+          "published_at": null
         }
       ],
       "highlights": [
         {
-          "url": "https://x.com/pequityresearch/status/2138463905357955274",
-          "handle": "pequityresearch",
-          "published_at": "2026-12-31T02:35:00Z"
+          "url": "https://x.com/jukan05/status/2138789230684069929",
+          "handle": "jukan05",
+          "published_at": "2027-01-01T00:07:44Z"
+        },
+        {
+          "url": "https://x.com/jukan05/status/2138788935841333617",
+          "handle": "jukan05",
+          "published_at": "2027-01-01T00:06:33Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138785653777408434",
+          "handle": "zephyr_z9",
+          "published_at": "2026-12-31T23:53:31Z"
         }
       ],
-      "published_at": "2026-12-31T02:35:00Z",
+      "published_at": "2027-01-01T00:07:44Z",
       "date_precision": "time",
-      "first_seen_at": "2026-12-31T06:10:00Z",
-      "updated_at": "2026-12-31T06:10:00Z",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "5d58f6cb6e29a9ab1eee",
+      "headline": "River AI says a four-person team built an open model in about 60 days",
+      "bullets": [
+        "River AI says a four-person team trained an open-weight language model from scratch in about 60 days and that it outperformed the other models the team tested.",
+        "The company says training took a few weeks on hardware costing less than $8 million. Post-training and reinforcement learning are underway, with a larger-compute training run planned."
+      ],
+      "companies": [
+        {
+          "ticker": "",
+          "aliases": [],
+          "name": "River AI"
+        }
+      ],
+      "topic_tier": 3,
+      "topic": "Models",
+      "categories": [
+        "Models"
+      ],
+      "importance": 72,
+      "priority": "High",
+      "score_reason": "A claimed open-model training result with unusually low stated team size, time, and hardware cost.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/zephyr_z9/status/2138715139247632457",
+          "name": "@zephyr_z9",
+          "published_at": "2026-12-31T19:13:19Z"
+        },
+        {
+          "url": "https://twitter.com/ibab/status/2138700042487873969",
+          "name": "twitter.com",
+          "published_at": null
+        },
+        {
+          "url": "https://twitter.com/i/status/2138699333369495631",
+          "name": "twitter.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/zephyr_z9/status/2138715139247632457",
+          "handle": "zephyr_z9",
+          "published_at": "2026-12-31T19:13:19Z"
+        }
+      ],
+      "published_at": "2026-12-31T19:13:19Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "f81dbf397c3c9423d21a",
+      "headline": "Zephyr argues China could accept an AI pause only if its capabilities match the US",
+      "bullets": [
+        "Zephyr argues China might agree to an AI-development pause only if its capabilities were better than, or at least on par with, those of the United States.",
+        "The surrounding commentary disputes claims that coordination on an AI pause is impossible, arguing that political leaders may be more risk-averse than some AI commentators assume."
+      ],
+      "companies": [],
+      "topic_tier": 3,
+      "topic": "Models",
+      "categories": [
+        "Models"
+      ],
+      "importance": 65,
+      "priority": "High",
+      "score_reason": "Substantive commentary on international AI coordination and development pacing.",
+      "verification": "opinion",
+      "sources": [
+        {
+          "url": "https://x.com/zephyr_z9/status/2138831901335183645",
+          "name": "@zephyr_z9",
+          "published_at": "2027-01-01T02:57:17Z"
+        },
+        {
+          "url": "https://twitter.com/corsaren/status/2138799187047461135",
+          "name": "twitter.com",
+          "published_at": null
+        },
+        {
+          "url": "https://twitter.com/kuhhbin/status/2138656793756606738",
+          "name": "twitter.com",
+          "published_at": null
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/zephyr_z9/status/2138831901335183645",
+          "handle": "zephyr_z9",
+          "published_at": "2027-01-01T02:57:17Z"
+        }
+      ],
+      "published_at": "2027-01-01T02:57:17Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
+      "revision": 1,
+      "source_category": "Twitter"
+    },
+    {
+      "id": "db0e7a3116881590c40b",
+      "headline": "Musk says Grok 5 will improve rapidly and claims it ranks first for AI/SI work",
+      "bullets": [
+        "Musk says Grok 5 will continue improving rapidly, potentially almost every day, and that he sees a clear path for it to rank first.",
+        "Musk also claims Grok 5 is not restricted from helping with AI and SI work and scores first globally in that area; the supplied posts provide no benchmark details."
+      ],
+      "companies": [],
+      "topic_tier": 3,
+      "topic": "Models",
+      "categories": [
+        "Models"
+      ],
+      "importance": 64,
+      "priority": "High",
+      "score_reason": "Direct claims about a frontier model’s performance and development pace.",
+      "verification": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/jukan05/status/2138777624914940352",
+          "name": "@jukan05",
+          "published_at": "2026-12-31T23:21:37Z"
+        },
+        {
+          "url": "https://x.com/i/web/status/2138741044728733747",
+          "name": "x.com",
+          "published_at": null
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138784756095648255",
+          "name": "@zephyr_z9",
+          "published_at": "2026-12-31T23:49:57Z"
+        },
+        {
+          "url": "https://twitter.com/elonmusk/status/2138751939575746665",
+          "name": "twitter.com",
+          "published_at": null
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138768201634963659",
+          "name": "@zephyr_z9",
+          "published_at": "2026-12-31T22:44:10Z"
+        }
+      ],
+      "highlights": [
+        {
+          "url": "https://x.com/jukan05/status/2138777624914940352",
+          "handle": "jukan05",
+          "published_at": "2026-12-31T23:21:37Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138784756095648255",
+          "handle": "zephyr_z9",
+          "published_at": "2026-12-31T23:49:57Z"
+        },
+        {
+          "url": "https://x.com/zephyr_z9/status/2138768201634963659",
+          "handle": "zephyr_z9",
+          "published_at": "2026-12-31T22:44:10Z"
+        }
+      ],
+      "published_at": "2026-12-31T23:49:57Z",
+      "date_precision": "time",
+      "first_seen_at": "2027-01-01T06:10:00Z",
+      "updated_at": "2027-01-01T06:10:00Z",
       "revision": 1,
       "source_category": "Twitter"
     }
   ],
   "twitter_window": {
-    "start": "2026-12-30T18:10:00Z",
-    "end": "2026-12-31T06:10:00Z",
+    "start": "2026-12-31T18:10:00Z",
+    "end": "2027-01-01T06:10:00Z",
     "weekend_coverage": false
   },
-  "twitter_published_at": "2026-12-31T06:24:21Z",
-  "weibo_published_at": "2026-12-31T06:24:21Z",
-  "weibo_updated_at": "2026-12-31T06:10:00Z",
+  "twitter_published_at": "2027-01-01T06:21:36Z",
+  "weibo_published_at": "2027-01-01T06:21:36Z",
+  "weibo_updated_at": "2027-01-01T06:10:00Z",
   "weibo_window": {
-    "start": "2026-12-30T06:10:00Z",
-    "end": "2026-12-31T06:10:00Z",
+    "start": "2026-12-31T06:10:00Z",
+    "end": "2027-01-01T06:10:00Z",
     "weekend_coverage": false
   },
   "weibo_schedule": "06:10 Europe/London · Monday–Friday",
-  "social_edition_day": "2026-12-31",
+  "social_edition_day": "2027-01-01",
   "web_edition_day": "2026-12-31",
   "social_story_ids": [
-    "5ce2f9f563c109f3f471",
-    "501be9a731500ea24b77",
-    "94ba31d8a643311a3657",
-    "579c5e39b5769143eb09",
-    "69023cfd58f09a80ef6d",
-    "4d6029c8ffd57d0a5854",
-    "aab312a26d56e7fd6be0",
-    "56bf2460393da1addf83",
-    "9238eb150892b39a240d",
-    "8a07ba8594f41c7be861",
-    "92cff2b18c76c9b1fdb4",
-    "7fd41346e94b6d88544d",
-    "cee1c715b88c3fe0f184",
-    "d2c2e083dc38afed2b60",
-    "40c904155db281f31f4b",
-    "a6591384a2e5ea3631ff",
-    "3fd247f7017bd82433f3",
-    "5e785f078d647ed8248d",
-    "b077cd2a4943e029388b",
-    "827ecd65dcc54d3739c8",
-    "69fabd47299e1489eb10",
-    "48c91081ec29c0577dc1",
-    "1b2567db3556dd810d75",
-    "eb4afb0737d47a7496dd",
-    "d44f9e25ce370bbbfc85",
-    "b48a87f5fc9016372630",
-    "8920816d1a9e53bd3c12",
-    "1888056844c253522c8d"
+    "b3c4615eb240b79ac65d",
+    "213925810d1909dcfb05",
+    "76d3a1243a456b4a180d",
+    "71c73c4428f24756dbec",
+    "0c905afe868093d8b565",
+    "04704be8b1320187e4ec",
+    "106ffd768c0da8a391fc",
+    "5d58f6cb6e29a9ab1eee",
+    "ce20c1704aa0fc087d8d",
+    "9001a46b11dc7c384bda",
+    "f81dbf397c3c9423d21a",
+    "db0e7a3116881590c40b"
   ],
   "current_edition_supplement_ids": [
-    "5ce2f9f563c109f3f471",
-    "501be9a731500ea24b77",
-    "94ba31d8a643311a3657",
-    "579c5e39b5769143eb09",
-    "69023cfd58f09a80ef6d",
-    "4d6029c8ffd57d0a5854",
-    "aab312a26d56e7fd6be0",
-    "56bf2460393da1addf83",
-    "9238eb150892b39a240d",
-    "8a07ba8594f41c7be861",
-    "92cff2b18c76c9b1fdb4",
-    "7fd41346e94b6d88544d",
-    "cee1c715b88c3fe0f184",
-    "d2c2e083dc38afed2b60",
-    "40c904155db281f31f4b",
-    "a6591384a2e5ea3631ff",
-    "3fd247f7017bd82433f3",
-    "5e785f078d647ed8248d",
-    "b077cd2a4943e029388b",
-    "827ecd65dcc54d3739c8",
-    "69fabd47299e1489eb10",
-    "48c91081ec29c0577dc1",
-    "1b2567db3556dd810d75",
-    "eb4afb0737d47a7496dd",
-    "d44f9e25ce370bbbfc85",
-    "b48a87f5fc9016372630",
-    "8920816d1a9e53bd3c12",
-    "1888056844c253522c8d"
+    "b3c4615eb240b79ac65d",
+    "213925810d1909dcfb05",
+    "76d3a1243a456b4a180d",
+    "71c73c4428f24756dbec",
+    "0c905afe868093d8b565",
+    "04704be8b1320187e4ec",
+    "106ffd768c0da8a391fc",
+    "5d58f6cb6e29a9ab1eee",
+    "ce20c1704aa0fc087d8d",
+    "9001a46b11dc7c384bda",
+    "f81dbf397c3c9423d21a",
+    "db0e7a3116881590c40b"
   ],
-  "published_at": "2026-12-31T06:25:47Z"
+  "published_at": "2027-01-01T06:21:36Z"
 }
