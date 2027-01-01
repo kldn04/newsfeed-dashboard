@@ -1,9 +1,9 @@
 {
   "summary": "Collection in progress",
   "state": "running",
-  "message": "OpenAI background job accepted; tracking its saved job ID.",
-  "stage": "summarising",
-  "updated_at": "2027-01-01T06:21:05Z",
+  "message": "OpenAI batch received; applying local format and link checks.",
+  "stage": "validation",
+  "updated_at": "2027-01-01T06:21:35Z",
   "started_at": "2027-01-01T06:10:00Z",
   "counts": {
     "weibo_candidates": 31,
@@ -14,9 +14,9 @@
     "input_tokens_estimated": 18662,
     "input_text_shortened": false,
     "openai_generation_attempts": 1,
-    "openai_tokens": 23076,
-    "openai_input_tokens": 15540,
-    "openai_output_tokens": 7536,
+    "openai_tokens": 39572,
+    "openai_input_tokens": 17804,
+    "openai_output_tokens": 21768,
     "eligible": 12,
     "held": 0
   },
@@ -33,10 +33,6 @@
     "Editorial exclusions": 2275
   },
   "events": [
-    {
-      "at": "2027-01-01T06:19:02Z",
-      "message": "Twitter API: fetching @sssjeffpu in the requested window."
-    },
     {
       "at": "2027-01-01T06:19:02Z",
       "message": "Twitter API: @sssjeffpu returned 0 posts."
@@ -112,6 +108,10 @@
     {
       "at": "2027-01-01T06:19:53Z",
       "message": "OpenAI background job accepted; tracking its saved job ID."
+    },
+    {
+      "at": "2027-01-01T06:21:35Z",
+      "message": "OpenAI batch received; applying local format and link checks."
     }
   ]
 }
