@@ -25655,6 +25655,21 @@
           "at": "2027-01-01T05:32:13Z",
           "stage": "fetch",
           "message": "ijiwei.com: fetch started."
+        },
+        {
+          "at": "2027-01-01T05:32:32Z",
+          "stage": "fetch",
+          "message": "ijiwei.com: HTTP 200, 41608 bytes, 19.0s."
+        },
+        {
+          "at": "2027-01-01T05:32:33Z",
+          "stage": "fetch",
+          "message": "ijiwei.com: direct content incomplete; using Bright Data fallback."
+        },
+        {
+          "at": "2027-01-01T05:32:33Z",
+          "stage": "fetch",
+          "message": "ijiwei.com: fetch started."
         }
       ],
       "usage": [
@@ -25989,9 +26004,16 @@
           "requests": 1,
           "cost_usd": null,
           "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
         }
       ],
-      "updated_at": "2027-01-01T05:32:13Z",
+      "updated_at": "2027-01-01T05:32:33Z",
       "stage": "web_discovery"
     }
   ]
