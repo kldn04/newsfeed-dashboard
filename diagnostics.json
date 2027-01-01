@@ -27161,6 +27161,41 @@
           "at": "2027-01-01T06:10:54Z",
           "stage": "fetch",
           "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2027-01-01T06:11:09Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 65161 bytes, 14.3s."
+        },
+        {
+          "at": "2027-01-01T06:11:09Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: 芯谋研究顾文军 — 1 posts in collection window, 1 new."
+        },
+        {
+          "at": "2027-01-01T06:11:09Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetching 集微网官方微博, page 1."
+        },
+        {
+          "at": "2027-01-01T06:11:09Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
+        },
+        {
+          "at": "2027-01-01T06:11:26Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: HTTP 200, 69107 bytes, 16.7s."
+        },
+        {
+          "at": "2027-01-01T06:11:26Z",
+          "stage": "weibo_discovery",
+          "message": "Weibo: fetching 集微网官方微博, page 2."
+        },
+        {
+          "at": "2027-01-01T06:11:26Z",
+          "stage": "fetch",
+          "message": "m.weibo.cn: fetch started."
         }
       ],
       "usage": [
@@ -27184,9 +27219,23 @@
           "requests": 1,
           "cost_usd": null,
           "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
+        },
+        {
+          "provider": "Bright Data",
+          "component": "Fetch",
+          "requests": 1,
+          "cost_usd": null,
+          "cost_basis": "Account billing required; request cost unavailable."
         }
       ],
-      "updated_at": "2027-01-01T06:10:54Z",
+      "updated_at": "2027-01-01T06:11:26Z",
       "stage": "weibo_discovery"
     }
   ]
